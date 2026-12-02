@@ -1,0 +1,218 @@
+Growing search, 2026-11-26: {'targets': 'A AND NOT B,AND,XOR,NOT,memory', 'K': 2, 'rules': 'pushback,no-pushback-keep,no-pushback-spill', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 1500, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 100, 'pressure': 2.0, 'out': 'results/grow-artificer', 'quiet': False, 'p_cross': 0.5, 'immigrants': 0.03}
+
+A AND NOT B  pushback           hit in 0/6 runs, best scores [0.872, 0.873, 0.882, 0.873, 0.895, 0.875], 9,216,000 graphs, 348.6 s (37.8 us/graph); grew at generations [[67, 145, 247, 307, 367], [63, 123, 183, 273, 333], [64, 128, 188, 303, 363], [66, 151, 211, 280, 340], [75, 162, 282, 342, 436], [67, 180, 240, 300, 360]]
+A AND NOT B  no-pushback-keep   hit in 0/6 runs, best scores [0.867, 0.867, 0.867, 0.867, 0.867, 0.867], 9,216,000 graphs, 327.9 s (35.6 us/graph); grew at generations [[60, 120, 194, 300, 360], [60, 120, 284, 344, 404], [60, 120, 180, 364, 503], [60, 120, 214, 298, 358], [60, 120, 232, 338, 398], [60, 120, 180, 323, 383]]
+A AND NOT B  no-pushback-spill  hit in 0/6 runs, best scores [0.877, 0.89, 0.914, 0.917, 0.916, 0.912], 9,216,000 graphs, 315.0 s (34.2 us/graph); grew at generations [[60, 219, 279, 364, 424], [60, 176, 258, 318, 378], [60, 176, 239, 299, 446], [60, 209, 294, 354, 562], [60, 166, 283, 381, 467], [60, 171, 486, 546, 606]]
+AND          pushback           hit in 0/6 runs, best scores [0.943, 0.943, 0.95, 0.943, 0.95, 0.931], 9,216,000 graphs, 329.4 s (35.7 us/graph); grew at generations [[78, 138, 235, 295, 355], [98, 158, 271, 331, 391], [66, 184, 351, 469, 529], [107, 167, 227, 301, 361], [86, 187, 247, 307, 442], [65, 168, 228, 323, 383]]
+AND          no-pushback-keep   hit in 0/6 runs, best scores [0.865, 0.86, 0.858, 0.86, 0.863, 0.863], 9,216,000 graphs, 324.9 s (35.3 us/graph); grew at generations [[62, 132, 192, 252, 312], [64, 149, 209, 269, 366], [65, 193, 253, 313, 373], [68, 147, 207, 267, 327], [84, 160, 220, 280, 340], [68, 174, 234, 314, 378]]
+AND          no-pushback-spill  hit in 0/6 runs, best scores [0.921, 0.921, 0.904, 0.949, 0.92, 0.955], 9,216,000 graphs, 327.4 s (35.5 us/graph); grew at generations [[61, 142, 202, 262, 322], [66, 153, 254, 361, 434], [73, 141, 226, 286, 400], [60, 125, 198, 285, 345], [78, 147, 207, 297, 357], [63, 138, 198, 258, 424]]
+XOR          pushback           hit in 0/6 runs, best scores [0.849, 0.8, 0.805, 0.785, 0.794, 0.794], 9,216,000 graphs, 337.1 s (36.6 us/graph); grew at generations [[95, 160, 220, 320, 380], [74, 134, 194, 278, 380], [78, 138, 198, 258, 318], [89, 173, 307, 367, 427], [99, 159, 219, 279, 412], [129, 189, 249, 309, 369]]
+XOR          no-pushback-keep   hit in 0/6 runs, best scores [0.789, 0.794, 0.777, 0.794, 0.785, 0.79], 9,216,000 graphs, 329.1 s (35.7 us/graph); grew at generations [[60, 120, 279, 378, 438], [60, 120, 180, 258, 339], [60, 120, 180, 323, 436], [60, 125, 244, 304, 364], [99, 216, 308, 368, 428], [60, 222, 282, 342, 435]]
+XOR          no-pushback-spill  hit in 0/6 runs, best scores [0.954, 0.954, 0.954, 0.954, 0.954, 0.954], 9,216,000 graphs, 327.7 s (35.6 us/graph); grew at generations [[73, 204, 319, 379, 439], [71, 165, 232, 292, 352], [73, 175, 253, 322, 382], [64, 178, 269, 329, 389], [62, 144, 245, 305, 365], [70, 162, 252, 312, 372]]
+NOT          pushback           hit in 0/6 runs, best scores [0.786, 0.75, 0.762, 0.774, 0.762, 0.798], 9,216,000 graphs, 292.0 s (31.7 us/graph); grew at generations [[86, 178, 283, 348, 474], [63, 159, 219, 336, 396], [68, 161, 233, 347, 407], [75, 150, 250, 384, 480], [62, 145, 264, 324, 384], [71, 164, 224, 324, 384]]
+NOT          no-pushback-keep   hit in 0/6 runs, best scores [0.821, 0.821, 0.821, 0.833, 0.774, 0.833], 9,216,000 graphs, 278.8 s (30.3 us/graph); grew at generations [[106, 213, 332, 441, 559], [62, 159, 308, 389, 482], [63, 133, 193, 275, 375], [78, 148, 217, 301, 379], [64, 161, 289, 349, 409], [62, 134, 209, 347, 439]]
+NOT          no-pushback-spill  hit in 0/6 runs, best scores [0.81, 0.786, 0.833, 0.786, 0.798, 0.762], 9,216,000 graphs, 298.0 s (32.3 us/graph); grew at generations [[87, 168, 228, 304, 456], [62, 134, 194, 254, 393], [62, 166, 269, 329, 430], [63, 153, 213, 311, 431], [63, 213, 273, 412, 472], [62, 160, 220, 323, 413]]
+memory       pushback           hit in 0/6 runs, best scores [0.944, 0.944, 0.944, 0.944, 0.944, 0.951], 9,216,000 graphs, 358.8 s (38.9 us/graph); grew at generations [[61, 141, 235, 302], [112, 198, 258, 350], [74, 153, 213, 273], [132, 192, 302, 362], [70, 244, 304, 364], [72, 135, 198, 258]]
+memory       no-pushback-keep   hit in 0/6 runs, best scores [0.906, 0.906, 0.906, 0.911, 0.908, 0.904], 9,216,000 graphs, 341.4 s (37.0 us/graph); grew at generations [[60, 120, 235, 385], [62, 122, 182, 242], [61, 121, 203, 263], [60, 120, 180, 240], [60, 120, 180, 240], [61, 121, 181, 258]]
+memory       no-pushback-spill  hit in 0/6 runs, best scores [0.937, 0.939, 0.934, 0.939, 0.95, 0.934], 9,216,000 graphs, 341.9 s (37.1 us/graph); grew at generations [[89, 160, 220, 280], [102, 175, 235, 295], [62, 141, 247, 307], [85, 158, 218, 330], [133, 197, 257, 317], [85, 152, 212, 272]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+A AND NOT B pushback: score 0.895, 8 nodes, pulse 3
+  A (should answer): 26/29
+  B (should be silent): 30/30
+  AB (should be silent): 17/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 1, 0, 2, 0, 0, 0, 0], to exit 2
+  node 1: to nodes [0, 0, 0, 1, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 1, 0, 1], to exit 0
+  node 4: to nodes [0, 1, 0, 0, 0, 0, 0, 2], to exit 0
+  node 5: to nodes [0, 0, 1, 1, 0, 0, 0, 0], to exit 0
+  node 6: to nodes [0, 0, 1, 2, 1, 0, 0, 0], to exit 0
+  node 7: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+
+A AND NOT B no-pushback-keep: score 0.867, 6 nodes, pulse 2
+  A (should answer): 27/29
+  B (should be silent): 29/30
+  AB (should be silent): 11/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 1, 0, 2, 2, 1], to exit 0
+  node 2: to nodes [2, 0, 0, 0, 0, 0], to exit 2
+  node 3: to nodes [0, 1, 2, 0, 1, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 1, 1, 0, 0, 0], to exit 0
+
+A AND NOT B no-pushback-spill: score 0.917, 7 nodes, pulse 4
+  A (should answer): 27/29
+  B (should be silent): 30/30
+  AB (should be silent): 18/25
+  waits (should be silent): 79/80
+  node 0: to nodes [0, 1, 0, 2, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 2, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 2, 0, 1, 1], to exit 2
+  node 3: to nodes [0, 1, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 1, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 1, 0, 0, 0, 0, 0], to exit 1
+  node 6: to nodes [0, 0, 2, 2, 0, 0, 0], to exit 0
+
+AND pushback: score 0.950, 6 nodes, pulse 3
+  A (should be silent): 29/29
+  B (should be silent): 21/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [1, 0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 1, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 1], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 2, 0, 0, 0], to exit 0
+
+AND no-pushback-keep: score 0.865, 8 nodes, pulse 3
+  A (should be silent): 19/29
+  B (should be silent): 16/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 1, 0, 2, 0, 0, 0], to exit 2
+  node 1: to nodes [2, 0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [1, 0, 0, 1, 2, 0, 0, 1], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 1, 0, 0, 1, 1, 0], to exit 0
+  node 6: to nodes [0, 1, 2, 0, 0, 0, 0, 0], to exit 0
+  node 7: to nodes [0, 0, 0, 0, 0, 1, 0, 0], to exit 0
+
+AND no-pushback-spill: score 0.955, 8 nodes, pulse 4
+  A (should be silent): 25/29
+  B (should be silent): 26/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 1, 0, 2, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 2, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [1, 1, 0, 0, 2, 0, 0, 2], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 2, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 1, 0, 0, 0, 1], to exit 0
+  node 5: to nodes [0, 0, 2, 0, 0, 0, 0, 0], to exit 2
+  node 6: to nodes [0, 0, 0, 2, 0, 0, 0, 0], to exit 0
+  node 7: to nodes [0, 0, 0, 0, 0, 1, 0, 0], to exit 0
+
+XOR pushback: score 0.849, 8 nodes, pulse 2
+  A (should answer): 25/29
+  B (should answer): 28/30
+  AB (should be silent): 15/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 0, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 2, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 2, 0, 1, 0, 1, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0, 0, 1], to exit 1
+  node 4: to nodes [0, 0, 0, 2, 0, 0, 0, 1], to exit 0
+  node 5: to nodes [2, 0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 6: to nodes [0, 0, 0, 2, 1, 0, 0, 1], to exit 0
+  node 7: to nodes [0, 0, 0, 0, 0, 0, 1, 0], to exit 0
+
+XOR no-pushback-keep: score 0.794, 8 nodes, pulse 2
+  A (should answer): 24/29
+  B (should answer): 26/30
+  AB (should be silent): 12/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 0, 2, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 1, 0, 0], to exit 1
+  node 2: to nodes [1, 0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 3: to nodes [0, 1, 1, 2, 1, 1, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 1, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 0, 2], to exit 0
+  node 6: to nodes [0, 1, 0, 0, 0, 0, 0, 0], to exit 0
+  node 7: to nodes [2, 0, 0, 1, 1, 0, 0, 0], to exit 1
+
+XOR no-pushback-spill: score 0.954, 5 nodes, pulse 4
+  A (should answer): 27/29
+  B (should answer): 29/30
+  AB (should be silent): 23/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 2, 2, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 2, 0, 2], to exit 0
+  node 2: to nodes [1, 0, 2, 1, 0], to exit 0
+  node 3: to nodes [0, 0, 2, 0, 0], to exit 1
+  node 4: to nodes [2, 0, 0, 0, 0], to exit 0
+
+NOT pushback: score 0.798, 8 nodes, pulse 1
+  - (should answer): 38/42
+  A (should be silent): 29/42
+  node 0: to nodes [2, 2, 2, 2, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [2, 0, 2, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 1, 2, 0, 0, 1, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 5: to nodes [0, 0, 1, 0, 1, 2, 1, 0], to exit 0
+  node 6: to nodes [0, 1, 0, 0, 0, 0, 0, 0], to exit 1
+  node 7: to nodes [2, 0, 0, 0, 0, 1, 0, 0], to exit 0
+
+NOT no-pushback-keep: score 0.833, 8 nodes, pulse 3
+  - (should answer): 35/42
+  A (should be silent): 35/42
+  node 0: to nodes [0, 2, 0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 0, 0, 0, 0, 0, 1, 0], to exit 2
+  node 3: to nodes [0, 1, 2, 0, 0, 1, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0, 0, 1], to exit 1
+  node 5: to nodes [0, 2, 0, 0, 2, 2, 0, 0], to exit 1
+  node 6: to nodes [0, 0, 0, 0, 2, 1, 0, 0], to exit 0
+  node 7: to nodes [0, 0, 0, 0, 0, 1, 0, 0], to exit 0
+
+NOT no-pushback-spill: score 0.833, 8 nodes, pulse 3
+  - (should answer): 35/42
+  A (should be silent): 35/42
+  node 0: to nodes [2, 2, 0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [2, 0, 0, 2, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 1, 0, 0, 2, 0, 0, 0], to exit 2
+  node 3: to nodes [1, 2, 1, 2, 1, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 1, 2, 0, 0, 0, 0, 2], to exit 0
+  node 5: to nodes [1, 0, 0, 2, 0, 2, 2, 2], to exit 0
+  node 6: to nodes [2, 0, 0, 0, 0, 0, 1, 1], to exit 0
+  node 7: to nodes [0, 1, 0, 0, 0, 1, 1, 0], to exit 0
+
+memory pushback: score 0.951, 6 nodes, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 15/19
+  Rd (should answer): 21/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [2, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [1, 0, 0, 1, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 1, 0], to exit 0
+  node 4: to nodes [0, 1, 0, 0, 0, 2], to exit 1
+  node 5: to nodes [0, 0, 2, 0, 0, 0], to exit 2
+
+memory no-pushback-keep: score 0.911, 8 nodes, pulse 4
+  S (should be silent): 21/25
+  R (should be silent): 18/18
+  Rd (should be silent): 12/19
+  Rd (should answer): 21/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 2, 0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 0, 1, 2, 1, 0, 1, 0], to exit 0
+  node 3: to nodes [0, 0, 2, 0, 0, 0, 1, 0], to exit 0
+  node 4: to nodes [1, 0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 1, 0, 0], to exit 1
+  node 6: to nodes [1, 0, 0, 0, 0, 0, 0, 0], to exit 1
+  node 7: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+
+memory no-pushback-spill: score 0.950, 8 nodes, pulse 4
+  S (should be silent): 19/25
+  R (should be silent): 18/18
+  Rd (should be silent): 16/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 0, 1, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 0, 0, 0, 2, 0, 0, 1], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 1, 2, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [1, 0, 1, 0, 0, 0, 0, 0], to exit 0
+  node 6: to nodes [2, 1, 1, 0, 0, 0, 0, 2], to exit 0
+  node 7: to nodes [1, 0, 0, 0, 0, 1, 0, 0], to exit 0
+
+Hits (pruned to the smallest weights that still pass):

@@ -1,0 +1,607 @@
+[
+ {
+  "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived, with a hand step",
+  "source": {
+   "file": "parts/not-family.json",
+   "hit": 0
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 10,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   12
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 889
+   },
+   "-": {
+    "0": 875
+   }
+  },
+  "drained_idle": {
+   "0": 5302
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap",
+   "rest_phases": 64,
+   "clocks_tried": "1 to 24, official + held-out scripts",
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+   "own_clocks": [
+    12,
+    15,
+    18,
+    21,
+    24
+   ]
+  },
+  "fingerprint": "21f07ed577ad",
+  "derived_from": {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "name": "NOT grow-not-quiet #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "node 0 and port sized to m = 3 (hand)",
+   "well matched to P = 12 (node 1: 1 orb every 4 ticks)"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived, with a hand step",
+  "source": {
+   "file": "parts/not-family.json",
+   "hit": 1
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 15,
+  "delay": 1,
+  "settle_time": 12,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 15,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   15
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 889
+   },
+   "-": {
+    "0": 875
+   }
+  },
+  "drained_idle": {
+   "0": 4046
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap",
+   "rest_phases": 64,
+   "clocks_tried": "1 to 24, official + held-out scripts",
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+   "own_clocks": [
+    12,
+    15,
+    18,
+    21,
+    24
+   ]
+  },
+  "fingerprint": "9198fbfbf259",
+  "derived_from": {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "name": "NOT grow-not-quiet #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "node 0 and port sized to m = 3 (hand)",
+   "well matched to P = 15 (node 1: 1 orb every 5 ticks)"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived, with a hand step",
+  "source": {
+   "file": "parts/not-family.json",
+   "hit": 2
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 18,
+  "delay": 1,
+  "settle_time": 14,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 18,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   18
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 889
+   },
+   "-": {
+    "0": 875
+   }
+  },
+  "drained_idle": {
+   "0": 3229
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap",
+   "rest_phases": 64,
+   "clocks_tried": "1 to 24, official + held-out scripts",
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+   "own_clocks": [
+    12,
+    15,
+    18,
+    21,
+    24
+   ]
+  },
+  "fingerprint": "9ec003d7152c",
+  "derived_from": {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "name": "NOT grow-not-quiet #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "node 0 and port sized to m = 3 (hand)",
+   "well matched to P = 18 (node 1: 1 orb every 6 ticks)"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived, with a hand step",
+  "source": {
+   "file": "parts/not-family.json",
+   "hit": 3
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 21,
+  "delay": 1,
+  "settle_time": 16,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 21,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   21
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 889
+   },
+   "-": {
+    "0": 875
+   }
+  },
+  "drained_idle": {
+   "0": 2694
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap",
+   "rest_phases": 64,
+   "clocks_tried": "1 to 24, official + held-out scripts",
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+   "own_clocks": [
+    12,
+    15,
+    18,
+    21,
+    24
+   ]
+  },
+  "fingerprint": "7f1604cc330a",
+  "derived_from": {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "name": "NOT grow-not-quiet #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "node 0 and port sized to m = 3 (hand)",
+   "well matched to P = 21 (node 1: 1 orb every 7 ticks)"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived, with a hand step",
+  "source": {
+   "file": "parts/not-family.json",
+   "hit": 4
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 24,
+  "delay": 1,
+  "settle_time": 18,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 24,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 889
+   },
+   "-": {
+    "0": 875
+   }
+  },
+  "drained_idle": {
+   "0": 2260
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap",
+   "rest_phases": 64,
+   "clocks_tried": "1 to 24, official + held-out scripts",
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+   "own_clocks": [
+    12,
+    15,
+    18,
+    21,
+    24
+   ]
+  },
+  "fingerprint": "9bf708c4bca6",
+  "derived_from": {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "name": "NOT grow-not-quiet #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "node 0 and port sized to m = 3 (hand)",
+   "well matched to P = 24 (node 1: 1 orb every 8 ticks)"
+  ],
+  "not_test": "quiet"
+ }
+]

@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orb graph viewer</title>
+<!--
+  The orb graph viewer (roadmap step 4, planned with Kayra 2026-12-01). It plays a run file made by
+  tools/orb_run.py, tick by tick or wave by wave. It is read-only and has no rules of its own: every
+  number it shows (orbs stored, packets, refusals, waves, outputs) is read from the run file, which the
+  plain tick (orbgraph/reference.py) made with its recorder listening. Open it by double-clicking a
+  page made with `python tools/orb_run.py PART --html` (the run is built in), or open this file and
+  drop a .run.json onto it. One file, no libraries, works offline.
+-->
+<style>
+:root {
+  --bg: #fbfaf7; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+  --node: #ffffff; --fill: #cfe0f5; --fire: #e8a33d; --packet: #2f6fbf; --echo: #d0662b; --ret: #b33a3a;
+  --well: #3b8f5a; --exit: #7a4fb0; --group: #efece5; --accent: #2f6fbf;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17181a; --panel: #202226; --ink: #ecebe7; --muted: #9a9993; --line: #3a3c41;
+    --node: #26282c; --fill: #2c4a70; --fire: #e8a33d; --packet: #6fa8ef; --echo: #ee8a52; --ret: #e06464;
+    --well: #5cbf80; --exit: #b38be6; --group: #23252a; --accent: #6fa8ef;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17181a; --panel: #202226; --ink: #ecebe7; --muted: #9a9993; --line: #3a3c41;
+  --node: #26282c; --fill: #2c4a70; --fire: #e8a33d; --packet: #6fa8ef; --echo: #ee8a52; --ret: #e06464;
+  --well: #5cbf80; --exit: #b38be6; --group: #23252a; --accent: #6fa8ef;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex; flex-direction: column; }
+header { padding: 10px 16px; border-bottom: 1px solid var(--line); display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+header h1 { font-size: 16px; margin: 0; font-weight: 600; }
+header .sub { color: var(--muted); font-size: 13px; }
+main { flex: 1; display: flex; min-height: 0; }
+#stage { flex: 1; position: relative; min-width: 0; }
+#svg { width: 100%; height: 100%; display: block; touch-action: none; }
+aside { width: 320px; border-left: 1px solid var(--line); background: var(--panel); padding: 12px 14px; overflow: auto; }
+aside h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
+aside h2:first-child { margin-top: 0; }
+#events { margin: 0; padding-left: 16px; font-size: 13px; }
+#events li { margin: 2px 0; }
+#stats { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 13px; font-variant-numeric: tabular-nums; }
+#stats dt { color: var(--muted); }
+#stats dd { margin: 0; }
+pre#text { font: 12px/1.35 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; overflow: auto;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px; max-height: 260px; margin: 0; }
+footer { border-top: 1px solid var(--line); padding: 8px 16px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; background: var(--panel); }
+button, select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button.primary { background: var(--accent); color: #fff; border-color: var(--accent); min-width: 64px; }
+.scrubwrap { flex: 1; min-width: 160px; position: relative; display: flex; align-items: center; }
+#scrub { width: 100%; accent-color: var(--accent); position: relative; z-index: 1; background: transparent; }
+#marks { position: absolute; left: 8px; right: 8px; top: -3px; bottom: -3px; pointer-events: none; }
+#marks i { position: absolute; width: 2px; margin-left: -1px; height: 7px; border-radius: 1px; }
+#marks i.in { top: 0; background: var(--packet); }
+#marks i.out { bottom: 0; background: var(--exit); }
+#fit { position: absolute; right: 10px; top: 10px; z-index: 2; }
+.drainmark line { stroke: var(--muted); stroke-width: 1.6; }
+.drainmark text { fill: var(--echo); font-size: 11px; }
+#svg.panning { cursor: grabbing; }
+#where { font-variant-numeric: tabular-nums; min-width: 220px; }
+.legend { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legend .mk::before { border-radius: 1px; width: 3px; height: 10px; }
+.legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; background: var(--c); }
+#drop { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; text-align: center; color: var(--muted); padding: 24px; }
+#drop.show { display: flex; }
+#drop.over { outline: 2px dashed var(--accent); outline-offset: -12px; }
+/* the drawing */
+.edge { fill: none; stroke: var(--line); stroke-width: 1.6; }
+.edge.hot { stroke: var(--packet); stroke-width: 2.6; }
+.edge.refused { stroke: var(--echo); stroke-dasharray: 5 4; stroke-width: 2.2; }
+.wlabel { font-size: 11px; fill: var(--muted); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+.node circle.body { fill: var(--node); stroke: var(--ink); stroke-width: 1.4; }
+.node.ground circle.body { stroke-dasharray: 3 3; }
+.node.sink circle.body { stroke-dasharray: 1 3; }
+.node .fillpie { fill: var(--fill); }
+.node.fired circle.body { stroke: var(--fire); stroke-width: 4; }
+.node text { fill: var(--ink); font-size: 12px; text-anchor: middle; }
+.node text.count { font-size: 11px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.node text.wellb { fill: var(--well); font-size: 10px; }
+.node { cursor: grab; }
+.inarrow { stroke: var(--muted); stroke-width: 1.4; fill: none; }
+.inarrow.hot { stroke: var(--packet); stroke-width: 2.6; }
+.intext { fill: var(--muted); font-size: 11px; }
+.exitbox rect { fill: var(--node); stroke: var(--exit); stroke-width: 1.4; }
+.exitbox.hot rect { fill: var(--exit); }
+.exitbox text { fill: var(--ink); font-size: 11px; text-anchor: middle; }
+.exitbox.hot text { fill: #fff; }
+.drainbox rect { fill: none; stroke: var(--muted); stroke-dasharray: 3 3; }
+.drainbox text { fill: var(--muted); font-size: 11px; text-anchor: middle; }
+.group rect { fill: var(--group); stroke: var(--line); }
+.group text { fill: var(--muted); font-size: 11px; }
+.orb circle { stroke: var(--bg); stroke-width: 1.5; }
+.orb text { fill: #fff; font-size: 9px; text-anchor: middle; font-weight: 600; pointer-events: none; }
+.orb.packet circle { fill: var(--packet); }
+.orb.echo circle { fill: var(--echo); }
+.orb.return circle { fill: var(--ret); }
+@media (max-width: 760px) {
+  main { flex-direction: column; }
+  #stage { min-height: 220px; flex: none; }
+  aside { width: auto; border-left: 0; border-top: 1px solid var(--line); }
+  #where { min-width: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Orb graph viewer</h1>
+  <span class="sub" id="subtitle"></span>
+</header>
+<main>
+  <div id="stage">
+    <svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <button id="fit" title="Show the whole graph again (F)">Fit</button>
+    <div id="drop"><div>Drop a <b>.run.json</b> file here (made by <code>python tools/orb_run.py PART</code>),<br>
+      or <label style="text-decoration:underline;cursor:pointer">choose one<input id="file" type="file" accept=".json" hidden></label>.</div></div>
+  </div>
+  <aside>
+    <h2>Now</h2>
+    <dl id="stats"></dl>
+    <h2>What happened</h2>
+    <ul id="events"></ul>
+    <h2>Colours</h2>
+    <div class="legend">
+      <span style="--c:var(--packet)">packet</span><span style="--c:var(--echo)">refused, to its rear</span>
+      <span style="--c:var(--ret)">bounce sent home</span><span style="--c:var(--fire)">fired</span>
+      <span style="--c:var(--well)">well</span><span style="--c:var(--exit)">output</span>
+    </div>
+    <h2>Keys</h2>
+    <div class="legend" style="display:block">Space play · ← → tick · ↓ sub-step · N / P next or previous moment
+      (<span class="mk" style="--c:var(--packet)">input event</span> or <span class="mk" style="--c:var(--exit)">output</span>,
+      the marks on the slider) · F fit · wheel or pinch to zoom, drag empty space to pan</div>
+    <h2>The part</h2>
+    <pre id="text"></pre>
+  </aside>
+</main>
+<footer>
+  <button id="back" title="Back one tick (left arrow)">&#9664; Tick</button>
+  <button id="play" class="primary" title="Play or pause (space)">Play</button>
+  <button id="step" title="To the end of the next tick (right arrow)">Tick &#9654;</button>
+  <button id="sub" title="Next wave inside the tick (down arrow)">Sub-step</button>
+  <div class="scrubwrap"><input id="scrub" type="range" min="0" max="0" value="0" aria-label="tick"><div id="marks"></div></div>
+  <span id="where"></span>
+  <select id="speed" aria-label="speed">
+    <option value="1200">slow</option><option value="500" selected>normal</option><option value="150">fast</option>
+  </select>
+  <button id="save" title="Save what you see as an SVG picture">Save picture</button>
+</footer>
+<script id="run-data" type="application/json"></script>
+<script>
+"use strict";
+const NS = "http://www.w3.org/2000/svg";
+const $ = (id) => document.getElementById(id);
+let run = null, layout = null;
+let ti = -1;        // the tick shown (index into run.ticks); -1 = before the first tick
+let si = null;      // null = the end of tick ti; a number = after sub-step si of tick ti (see run.ticks[].subs)
+let playing = false, timer = null, anim = null;
+
+// ---- loading -------------------------------------------------------------------------------
+function load(r) {
+  if (!r || r.format !== "orb graph run file 1") { alert("This isn't an orb graph run file."); return; }
+  run = r;
+  $("drop").classList.remove("show");
+  $("title").textContent = r.name || "orb graph run";
+  const p = r.protocol;
+  $("subtitle").textContent = `${r.target || ""} · ${r.rule_set || ""} · pulse ${p.pulse}` +
+    (p.pulse_from === "part" ? " (the part's own)" : " (--pulse)") + ` · clock ${p.clock} · boot ${p.boot} ticks · ` +
+    `inputs: ${p.script_from} · made by ${r.made_by.tick}`;
+  $("text").textContent = r.text;
+  $("scrub").max = r.ticks.length;
+  layout = makeLayout(r);
+  view = null;
+  fitStage();
+  makeMarks();
+  ti = Math.min(r.ticks.length - 1, p.boot - 1); si = null;   // start at the end of the boot
+  draw();
+}
+
+// ---- layout: layers from the inputs; every node gets a place ----------------------------------
+// links(i, j): i sends orbs to j along an edge, or j's refusals of an edge go to rear node i... both are
+// "orbs can go from i to j", which is all the layout looks at. It never changes the run.
+function linkTable(r) {
+  const N = r.N, W = r.graph.weights, R = r.graph.rears;
+  const L = []; for (let i = 0; i < N; i++) L.push(new Array(N).fill(false));
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) if (W[i][j] > 0) {
+    if (i !== j) L[i][j] = true;
+    if (R[i][j] > 0 && R[i][j] - 1 !== j) L[j][R[i][j] - 1] = true;   // j's refusals land on the rear node
+  }
+  return L;
+}
+// layers(items, seeds, link): seeds are column 0, every item they reach gets its shortest distance.
+// Items they can't reach (a NOT's well-fed clock, say): one that feeds placed items goes one column
+// before the first of them; one fed only by placed items goes one column after the last of its
+// feeders; repeated until nothing changes (at most n rounds: this is drawing, not physics). Anything
+// still without a place gets its own column at the end. Returns {item: column}, columns from 0.
+function layers(items, seeds, link) {
+  const layer = new Map();
+  let queue = seeds.filter((x) => items.includes(x));
+  queue.forEach((x) => layer.set(x, 0));
+  while (queue.length) {
+    const nq = [];
+    for (const i of queue) for (const j of items) if (link(i, j) && !layer.has(j)) { layer.set(j, layer.get(i) + 1); nq.push(j); }
+    queue = nq;
+  }
+  for (let round = 0; round < items.length; round++) {
+    let moved = false;
+    for (const i of items) {
+      if (layer.has(i)) continue;
+      const fed = items.filter((j) => j !== i && layer.has(j) && link(i, j)).map((j) => layer.get(j));
+      if (fed.length) { layer.set(i, Math.min(...fed) - 1); moved = true; continue; }
+      const from = items.filter((j) => j !== i && layer.has(j) && link(j, i)).map((j) => layer.get(j));
+      if (from.length) { layer.set(i, Math.max(...from) + 1); moved = true; }
+    }
+    if (!moved) break;
+  }
+  const placed = [...layer.values()];
+  const loner = placed.length ? Math.max(...placed) + 1 : 0;
+  for (const i of items) if (!layer.has(i)) layer.set(i, loner);
+  const lo = Math.min(...layer.values());
+  for (const i of items) layer.set(i, layer.get(i) - lo);
+  return layer;
+}
+function makeLayout(r) {
+  const N = r.N, E = r.E, L = linkTable(r);
+  const ins = Object.values(r.inputs);
+  // sub-parts of a composed part ("bufA.0" belongs to bufA) are laid out as blocks; a plain part is one block
+  const group = r.names.map((n) => n.includes(".") ? n.split(".")[0] : "");
+  const gnames = [...new Set(group)];
+  const members = (g) => r.names.map((_, i) => i).filter((i) => group[i] === g);
+  const glink = (a, b) => a !== b && members(a).some((i) => members(b).some((j) => L[i][j]));
+  const gseeds = gnames.filter((g) => members(g).some((i) => ins.includes(i)));
+  const gcol = layers(gnames, gseeds, glink);
+  const dx = 140, dy = 92, pad = 46;
+  const blocks = {};
+  for (const g of gnames) {
+    const ms = members(g);
+    let seeds = ms.filter((i) => ins.includes(i) || r.names.some((_, j) => group[j] !== g && L[j][i]));
+    if (!seeds.length) seeds = [ms[0]];
+    const col = layers(ms, seeds, (i, j) => L[i][j]);
+    const ncol = Math.max(...ms.map((i) => col.get(i))) + 1;
+    const cols = []; for (let c = 0; c < ncol; c++) cols.push([]);
+    ms.forEach((i) => cols[col.get(i)].push(i));
+    blocks[g] = { ms, col, cols, w: ncol * dx, h: Math.max(...cols.map((c) => c.length)) * dy };
+  }
+  // order inside each column: a few passes of "near the average of my neighbours"
+  const y = new Array(N).fill(0);
+  for (const g of gnames) blocks[g].cols.forEach((c) => c.forEach((i, k) => y[i] = k));
+  for (let pass = 0; pass < 4; pass++) for (const g of gnames) for (const c of blocks[g].cols) {
+    const key = {};
+    for (const i of c) {
+      const nb = r.names.map((_, j) => j).filter((j) => j !== i && (L[i][j] || L[j][i]) && group[j] === g);
+      key[i] = nb.length ? nb.reduce((a, j) => a + y[j], 0) / nb.length : y[i];
+    }
+    c.sort((a, b) => key[a] - key[b] || a - b);
+    c.forEach((i, k) => y[i] = k);
+  }
+  // blocks: one column of blocks per group column, stacked; then the exits and the drain on the right
+  const ngc = Math.max(...gnames.map((g) => gcol.get(g))) + 1;
+  const xy = [], boxes = {};
+  let x = 100, totalH = 0;
+  const stacks = [];
+  for (let c = 0; c < ngc; c++) {
+    const gs = gnames.filter((g) => gcol.get(g) === c);
+    const w = Math.max(...gs.map((g) => blocks[g].w));
+    let yy = 50;
+    for (const g of gs) {
+      const B = blocks[g];
+      B.cols.forEach((col, k) => col.forEach((i, m) => {
+        xy[i] = { x: x + k * dx + (w - B.w) / 2 + dx / 2 - 30, y: yy + (m + (B.h / dy - col.length) / 2) * dy + dy / 2 };
+      }));
+      boxes[g] = { x: x + (w - B.w) / 2 - 10, y: yy - 4, w: B.w - 20 + 20, h: B.h + 8 };
+      yy += B.h + pad;
+    }
+    stacks.push(yy);
+    x += w + (gnames.length > 1 ? pad : 0);
+  }
+  totalH = Math.max(...stacks, E * dy + 50);
+  const exits = [];
+  for (let e = 0; e < E; e++) exits.push({ x: x + 40, y: totalH / 2 + (e - (E - 1) / 2) * dy - 20 });
+  const drain = { x: x + 40, y: totalH - 10 };
+  return { xy, exits, drain, group, boxes, width: x + 120, height: totalH + 30 };
+}
+
+// ---- where things are ----------------------------------------------------------------------
+function place(p) {          // a node number, "exit e", "drain" or "reservoir" -> {x, y}
+  if (typeof p === "number") return layout.xy[p];
+  if (p.startsWith("exit")) return layout.exits[+p.split(" ")[1]];
+  return layout.drain;
+}
+function radius(p) { return typeof p === "number" ? 23 : 31; }
+function curve(a, b, bend, ra = 0, rb = 0) {  // a gentle arc from a to b, starting ra and ending rb short of
+  // their centres (the node's edge); returns the path and a point at fraction f along it
+  const len0 = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+  if (len0 > ra + rb + 4) {
+    const ux = (b.x - a.x) / len0, uy = (b.y - a.y) / len0;
+    a = { x: a.x + ux * ra, y: a.y + uy * ra }; b = { x: b.x - ux * rb, y: b.y - uy * rb };
+  }
+  const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y;
+  const len = Math.hypot(dx, dy) || 1, cx = mx - dy / len * bend, cy = my + dx / len * bend;
+  return { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, at: (f) => ({
+    x: (1 - f) * (1 - f) * a.x + 2 * (1 - f) * f * cx + f * f * b.x,
+    y: (1 - f) * (1 - f) * a.y + 2 * (1 - f) * f * cy + f * f * b.y }) };
+}
+function loop(a) {            // a self-loop above a node
+  const r = 22;
+  return { d: `M${a.x - 12},${a.y - r} C${a.x - 40},${a.y - 80} ${a.x + 40},${a.y - 80} ${a.x + 12},${a.y - r}`,
+    at: (f) => { const t = f, u = 1 - t; const p0 = [a.x - 12, a.y - r], p1 = [a.x - 40, a.y - 80], p2 = [a.x + 40, a.y - 80], p3 = [a.x + 12, a.y - r];
+      return { x: u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0], y: u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1] }; } };
+}
+function drainPos(i) {        // the small drain mark beside node i (refusals into a drain go there)
+  const a = layout.xy[i];
+  return { x: a.x + 34, y: a.y + 20 };
+}
+function path(from, to) {     // the drawn route between two places (edges bend so i->j and j->i don't overlap)
+  if (from === to && typeof from === "number") return loop(place(from));
+  if (to === "drain" && typeof from === "number") return curve(place(from), drainPos(from), 0, radius(from), 4);
+  return curve(place(from), place(to), 18, radius(from), radius(to));
+}
+
+// ---- what is shown -------------------------------------------------------------------------
+function frame() {           // {stored, reservoir, events, flying, fired:Set, weights, label}
+  const N = run.N;
+  if (ti < 0) return { stored: new Array(N).fill(0), reservoir: 0, events: [], flying: [], weights: run.graph.weights, label: "before tick 0" };
+  const t = run.ticks[ti];
+  const weights = weightsAt(ti);
+  if (si === null) {
+    return { stored: t.stored, reservoir: t.reservoir, events: t.events, flying: t.flying, weights, wave: "end" };
+  }
+  const sub = t.subs[si];
+  const before = ti > 0 ? run.ticks[ti - 1].flying.filter((f) => f.left > 1) : [];
+  const evs = t.events.filter((e) => e.wave === sub.wave);
+  return { stored: sub.stored, reservoir: sub.reservoir, events: evs, flying: before, weights, wave: sub.wave };
+}
+function weightsAt(k) {
+  for (let j = k; j >= 0; j--) if (run.ticks[j].weights) return run.ticks[j].weights;
+  return run.graph.weights;
+}
+function nm(p) { return typeof p === "number" ? run.names[p] : p; }
+function say(e) {            // one event in plain words
+  const n = (x) => `${x} orb${x === 1 ? "" : "s"}`;
+  switch (e.k) {
+    case "fire": return `${nm(e.node)} fired (${n(e.n)})`;
+    case "send": return `${nm(e.from)} sent ${n(e.n)} to ${nm(e.to)}` + (e.delay !== 1 ? `, delay ${e.delay}` : "");
+    case "land": {
+      const src = e.what === "packet" ? `from ${nm(e.from)}` : e.what === "bounce" ? `bounced from ${nm(e.from)}'s edge` :
+        e.what === "returned" ? `back from the edge ${nm(e.edge[0])} → ${nm(e.edge[1])}` : `from ${/^[aeiou]/.test(e.what) ? "an" : "a"} ${e.what}`;
+      if (!e.back) return `${nm(e.node)} took ${n(e.n)} ${src}`;
+      const where = e.to === "reservoir" ? "the reservoir" : e.to === "drain" ? "a drain" : nm(e.to);
+      return `${nm(e.node)} refused ${n(e.back)} ${src}` + (e.took ? ` (took ${e.took})` : "") +
+        ` → ${where}` + (e.ticks > 1 ? `, ${e.ticks} ticks` : "");
+    }
+    case "arrive": return `${n(e.n)} reached ${e.to === "drain" ? "the reservoir (drain)" : e.to}`;
+    case "leak": return `${nm(e.node)} leaked ${n(e.n)}`;
+    case "spill": return `${nm(e.node)} spilled ${n(e.n)}`;
+  }
+  return JSON.stringify(e);
+}
+function waveName(w) { return w === -1 ? "arrivals" : w === "leak" ? "leak" : w === "end" ? "end of tick" :
+  (w % 2 === 0 ? `wave ${w}: firing` : `wave ${w}: delay-0 landing`); }
+
+// ---- drawing -------------------------------------------------------------------------------
+function el(tag, attrs, parent, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function draw(t0) {
+  const svg = $("svg"); svg.innerHTML = "";
+  if (!run) return;
+  const v = view || fullView();
+  svg.setAttribute("viewBox", `${v.x} ${v.y} ${v.w} ${v.h}`);
+  const boxes = [], labels = [];   // what labels must not cover, and the labels still to place
+  const f = frame(), N = run.N, E = run.E, W = f.weights, R = run.graph.rears, D = run.graph.delays, wl = run.graph.wells;
+  const T = W.map((row) => row.reduce((a, b) => a + b, 0));
+  const sinks = new Set(run.waste_sinks || []);  // waste sinks, as the run file names them (orbgraph/sinks.py)
+  const fired = new Set(f.events.filter((e) => e.k === "fire").map((e) => e.node));
+  const hotEdge = new Set(f.events.filter((e) => e.k === "send" || (e.k === "land" && e.what === "packet" && !e.back))
+    .map((e) => e.edge.join(",")));
+  const refusedEdge = new Set(f.events.filter((e) => e.k === "land" && e.back && e.edge).map((e) => e.edge.join(",")));
+  const inputFed = new Set(f.events.filter((e) => e.k === "land" && e.what === "input").map((e) => e.node));
+  const exitHot = new Set(); f.events.forEach((e) => { if ((e.k === "send" && String(e.to).startsWith("exit") && e.delay <= 1) ||
+    (e.k === "arrive" && String(e.to).startsWith("exit"))) exitHot.add(String(e.to)); });
+  // sub-parts of a composed part
+  for (const g in layout.boxes) {
+    if (!g) continue;
+    const bx = layout.boxes[g], G = el("g", { class: "group" }, svg);
+    el("rect", { x: bx.x, y: bx.y, width: bx.w, height: bx.h, rx: 10 }, G);
+    el("text", { x: bx.x + 8, y: bx.y + 14 }, G, g);
+    boxes.push(textBox(g, bx.x + 8, bx.y + 14, "start"));
+  }
+  // edges
+  for (let i = 0; i < N; i++) for (let c = 0; c < N + E; c++) {
+    if (!W[i][c]) continue;
+    const to = c < N ? c : `exit ${c - N}`, key = `${i},${c}`;
+    const p = path(i, to);
+    const cls = "edge" + (refusedEdge.has(key) ? " refused" : hotEdge.has(key) ? " hot" : "");
+    el("path", { d: p.d, class: cls, "marker-end": "url(#arrow)" }, svg);
+    let lab = String(W[i][c]);
+    if (D[i][c] !== 1) lab += ` · d${D[i][c]}`;
+    if (c < N && R[i][c]) lab += ` · rear ${R[i][c] === -1 ? "exit" : R[i][c] === -2 ? "drain" : run.names[R[i][c] - 1]}`;
+    labels.push({ text: lab, cls: "wlabel", order: 3, cands: alongEdge(p) });
+  }
+  // arrow marker
+  const defs = el("defs", {}, svg);
+  const mk = el("marker", { id: "arrow", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 9, markerHeight: 9, markerUnits: "userSpaceOnUse", orient: "auto-start-reverse" }, defs);
+  el("path", { d: "M0,0 L10,5 L0,10 z", fill: "var(--muted)" }, mk);
+  // refusals: a dashed route from the refusing node to where the orbs went; into a drain, a drain mark
+  // beside the node with the refused count (no line across the figure)
+  const drained = {};
+  for (const e of f.events) {
+    if (e.k !== "land" || !e.back || e.to === undefined || e.to === "reservoir") continue;
+    if (e.to === "drain") { drained[e.node] = (drained[e.node] || 0) + e.back; continue; }
+    if (e.to === e.node) continue;
+    const p = curve(place(e.node), place(e.to), -26, radius(e.node), radius(e.to));
+    el("path", { d: p.d, class: "edge refused" }, svg);
+    labels.push({ text: `${e.back} refused`, cls: "wlabel", order: 2, cands: alongEdge(p) });
+  }
+  for (const x of f.flying) if (x.to === "drain" && typeof x.from === "number") drained[x.from] = drained[x.from] || 0;
+  for (const k in drained) {
+    const d = drainPos(+k), g = el("g", { class: "drainmark" }, svg);
+    el("line", { x1: d.x, y1: d.y - 8, x2: d.x, y2: d.y }, g);
+    [[9, 0], [6, 4], [3, 8]].forEach(([w, dy]) => el("line", { x1: d.x - w, y1: d.y + dy, x2: d.x + w, y2: d.y + dy }, g));
+    el("title", {}, g, "drain: back to the reservoir");
+    boxes.push({ x1: d.x - 10, y1: d.y - 9, x2: d.x + 10, y2: d.y + 9 });
+    if (drained[k]) labels.push({ text: `${drained[k]} drained`, cls: "", g, order: 1,
+      cands: [[d.x + 13, d.y + 7, "start"], [d.x, d.y + 22, "middle"], [d.x - 13, d.y + 7, "end"]] });
+  }
+  // inputs: from the upper left, so the arrow never lies on an edge from the column before; from the
+  // lower left when the node has a self-loop (drawn above it), so the two never touch
+  for (const [name, i] of Object.entries(run.inputs)) {
+    const a = layout.xy[i], sy = W[i][i] > 0 ? 1 : -1;
+    el("path", { d: `M${a.x - 52},${a.y + sy * 52} L${a.x - 17},${a.y + sy * 17}`, class: "inarrow" + (inputFed.has(i) ? " hot" : ""),
+      "marker-end": "url(#arrow)" }, svg);
+    const ty = a.y + sy * 56 + (sy > 0 ? 8 : 0);
+    el("text", { x: a.x - 56, y: ty, class: "intext", "text-anchor": "end" }, svg, name);
+    boxes.push({ x1: a.x - 54, y1: Math.min(a.y + sy * 52, a.y + sy * 17), x2: a.x - 17, y2: Math.max(a.y + sy * 52, a.y + sy * 17) });
+    boxes.push(textBox(name, a.x - 56, ty, "end"));
+  }
+  // exits and the drain
+  layout.exits.forEach((p, e) => {
+    const g = el("g", { class: "exitbox" + (exitHot.has(`exit ${e}`) ? " hot" : "") }, svg);
+    el("rect", { x: p.x - 30, y: p.y - 16, width: 60, height: 32, rx: 6 }, g);
+    const out = f.wave === "end" && ti >= 0 ? run.ticks[ti].out[e] : null;
+    el("text", { x: p.x, y: p.y - 2 }, g, `exit ${e}`);
+    el("text", { x: p.x, y: p.y + 11 }, g, out ? `${out} out` : "");
+    boxes.push({ x1: p.x - 32, y1: p.y - 18, x2: p.x + 32, y2: p.y + 18 });
+  });
+  // nodes
+  for (let i = 0; i < N; i++) {
+    const a = layout.xy[i];
+    const g = el("g", { class: "node" + (T[i] === 0 ? " ground" : "") + (sinks.has(i) ? " sink" : "") + (fired.has(i) ? " fired" : ""),
+      "data-node": i }, svg);
+    el("circle", { cx: a.x, cy: a.y, r: 22, class: "body" }, g);
+    const s = f.stored[i];
+    if (T[i] > 0 && s > 0) {
+      const frac = Math.min(s / T[i], 1);
+      const h = 44 * frac;
+      const clipId = `c${i}`;
+      const cp = el("clipPath", { id: clipId }, g);
+      el("circle", { cx: a.x, cy: a.y, r: 21 }, cp);
+      el("rect", { x: a.x - 22, y: a.y + 22 - h, width: 44, height: h, class: "fillpie", "clip-path": `url(#${clipId})` }, g);
+    }
+    el("text", { x: a.x, y: a.y - 1 }, g, run.names[i]);
+    el("text", { x: a.x, y: a.y + 12, class: "count" }, g, T[i] > 0 ? `${s}/${T[i]}` : `${s}`);
+    const notes = [];
+    if (T[i] === 0) notes.push("ground");
+    if (sinks.has(i)) notes.push("waste sink");  // refuses every dump packet; the refused orbs drain
+    if (wl[i][0] > 0) notes.push(`well ${wl[i][0]} every ${wl[i][1]}`);
+    if (notes.length) labels.push({ text: notes.join(" · "), cls: (T[i] === 0 || sinks.has(i)) && !wl[i][0] ? "count" : "wellb", g, order: 0,
+      cands: around(a, 28) });
+    g.addEventListener("pointerdown", (ev) => { ev.stopPropagation(); startDrag(ev, i); });
+  }
+  // labels last, each at the first spot where it covers no node, box or label already placed
+  for (let i = 0; i < N; i++) { const a = layout.xy[i]; boxes.push({ x1: a.x - 24, y1: a.y - 24, x2: a.x + 24, y2: a.y + 24 }); }
+  const orbs = orbSpots(f, t0);
+  for (const o of orbs) boxes.push({ x1: o.p.x - 10, y1: o.p.y - 10, x2: o.p.x + 10, y2: o.p.y + 10 });
+  placeLabels(svg, labels, boxes);
+  // orbs in flight, on top
+  drawOrbs(svg, orbs);
+  // side panel
+  const st = $("stats"); st.innerHTML = "";
+  const boot = run.protocol.boot;
+  const tick = ti < 0 ? null : run.ticks[ti].tick;
+  const rows = [["tick", tick === null ? "before the run" : tick < boot ? `${tick} (boot)` : `${tick} (input tick ${tick - boot})`],
+    ["step", ti < 0 ? "" : waveName(f.wave)],
+    ["out of the reservoir", -f.reservoir], ["stored", f.stored.reduce((a, b) => a + b, 0)],
+    ["in flight", f.flying.reduce((a, x) => a + x.n, 0)]];
+  if (ti >= 0 && si === null) rows.push(["orb count", -f.reservoir === f.stored.reduce((a, b) => a + b, 0) + f.flying.reduce((a, x) => a + x.n, 0) ? "balances" : "OFF"]);
+  const ev = (run.protocol.script || []).filter((s) => boot + s.tick === tick);
+  if (ev.length) rows.push(["input event", ev.map((s) => s.inputs.join("+")).join(", ")]);
+  for (const [k, v] of rows) { const dt = document.createElement("dt"); dt.textContent = k; const dd = document.createElement("dd"); dd.textContent = v; st.append(dt, dd); }
+  const ol = $("events"); ol.innerHTML = "";
+  const shown = f.events.filter((e) => e.k !== "send" || f.wave !== "end");
+  if (!shown.length) { const li = document.createElement("li"); li.textContent = "nothing"; li.style.listStyle = "none"; ol.appendChild(li); }
+  let lastWave = null;
+  for (const e of shown) {
+    if (si === null && e.wave !== lastWave) { const li = document.createElement("li"); li.style.listStyle = "none"; li.style.color = "var(--muted)"; li.textContent = waveName(e.wave); ol.appendChild(li); lastWave = e.wave; }
+    const li = document.createElement("li"); li.textContent = say(e); ol.appendChild(li);
+  }
+  $("scrub").value = ti + 1;
+  $("where").textContent = ti < 0 ? "before the run" : `tick ${tick}` + (si === null ? "" : ` · ${waveName(f.wave)}`) + ` of ${run.ticks.length - 1}`;
+}
+// ---- labels: no label on a node, a box or another label -----------------------------------------
+const measure = document.createElement("canvas").getContext("2d");
+function textBox(text, x, y, anchor, size = 11) {
+  measure.font = `${size}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  const w = measure.measureText(String(text)).width + 4;
+  const x1 = anchor === "middle" ? x - w / 2 : anchor === "end" ? x - w : x;
+  return { x1, y1: y - size + 1, x2: x1 + w, y2: y + 3 };
+}
+function hit(a, b) { return a.x1 < b.x2 && b.x1 < a.x2 && a.y1 < b.y2 && b.y1 < a.y2; }
+function overlap(a, b) { return Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1)) * Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1)); }
+function alongEdge(p) {       // spots along an edge, nearest the middle first, then further to either side
+  const out = [];
+  for (const off of [6, 16, 28, 42]) for (const f of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82]) {
+    const m = p.at(f), m1 = p.at(Math.max(0, f - 0.02)), m2 = p.at(Math.min(1, f + 0.02));
+    let nx = -(m2.y - m1.y), ny = m2.x - m1.x; const len = Math.hypot(nx, ny) || 1; nx /= len; ny /= len;
+    for (const sgn of [-1, 1]) {
+      const x = m.x + sgn * nx * off, y = m.y + sgn * ny * off;
+      const anchor = Math.abs(nx) < 0.5 ? "middle" : (sgn * nx > 0 ? "start" : "end");
+      out.push([x, y + (anchor === "middle" ? (sgn * ny > 0 ? 10 : -2) : 4), anchor]);
+    }
+  }
+  return out;
+}
+function around(a, r0) {      // spots around a node, nearest first
+  const out = [];
+  for (const r of [r0, r0 + 14, r0 + 28]) for (const deg of [90, 270, 180, 0, 135, 45, 225, 315]) {
+    const t = deg * Math.PI / 180, x = a.x + Math.cos(t) * r, y = a.y + Math.sin(t) * r;
+    const anchor = Math.abs(Math.cos(t)) < 0.3 ? "middle" : Math.cos(t) > 0 ? "start" : "end";
+    out.push([x, y + (Math.sin(t) > 0.3 ? 9 : Math.sin(t) < -0.3 ? -1 : 4), anchor]);
+  }
+  return out;
+}
+function placeLabels(svg, labels, boxes) {
+  labels.sort((a, b) => a.order - b.order);
+  for (const L of labels) {
+    let best = null, bestCost = Infinity;
+    for (const [x, y, anchor] of L.cands) {
+      const b = textBox(L.text, x, y, anchor);
+      const cost = boxes.reduce((s, o) => s + overlap(b, o), 0);
+      if (cost < bestCost) { best = [x, y, anchor, b]; bestCost = cost; }
+      if (cost === 0) break;
+    }
+    const [x, y, anchor, b] = best;
+    // the anchor goes in style, which beats the stylesheet (".node text" centres its text)
+    el("text", { x, y, class: L.cls, style: `text-anchor:${anchor}` }, L.g || svg, L.text);
+    boxes.push(b);
+  }
+}
+
+// ---- zoom and pan (the view only; "Save picture" always saves the whole graph) ------------------
+let view = null;              // null = the whole graph; else {x, y, w, h} in drawing units
+function fullView() { return { x: 0, y: 0, w: layout.width, h: layout.height }; }
+function toDrawing(cx, cy) {  // a screen point -> drawing units, through the current view
+  const svg = $("svg"), pt = svg.createSVGPoint(); pt.x = cx; pt.y = cy;
+  return pt.matrixTransform(svg.getScreenCTM().inverse());
+}
+function zoomAt(cx, cy, k) {  // zoom by k (> 1 = closer) around a screen point
+  const v = view || fullView(), p = toDrawing(cx, cy);
+  const full = fullView(), w = Math.min(full.w * 4, Math.max(full.w / 12, v.w / k)), s = w / v.w;
+  view = { x: p.x - (p.x - v.x) * s, y: p.y - (p.y - v.y) * s, w, h: v.h * s };
+  draw();
+}
+function panBy(dxScreen, dyScreen) {
+  const svg = $("svg"), m = svg.getScreenCTM(), v = view || fullView();
+  view = { x: v.x - dxScreen / m.a, y: v.y - dyScreen / m.d, w: v.w, h: v.h };
+  draw();
+}
+const pointers = new Map();
+let pinch = null;
+$("svg").addEventListener("wheel", (e) => { if (!run) return; e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
+$("svg").addEventListener("pointerdown", (e) => {   // on empty space: pan (one pointer) or pinch (two)
+  if (!run) return;
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  try { $("svg").setPointerCapture(e.pointerId); } catch (_) { /* a synthetic pointer has nothing to capture */ }
+  if (pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2 };
+  }
+  $("svg").classList.add("panning");
+});
+$("svg").addEventListener("pointermove", (e) => {
+  const old = pointers.get(e.pointerId);
+  if (!old) return;
+  const now = { x: e.clientX, y: e.clientY };
+  pointers.set(e.pointerId, now);
+  if (pointers.size === 1) panBy(now.x - old.x, now.y - old.y);
+  else if (pointers.size === 2 && pinch) {
+    const [a, b] = [...pointers.values()];
+    const d = Math.hypot(a.x - b.x, a.y - b.y), cx = (a.x + b.x) / 2, cy = (a.y + b.y) / 2;
+    panBy(cx - pinch.cx, cy - pinch.cy);
+    if (pinch.d > 0) zoomAt(cx, cy, d / pinch.d);
+    pinch = { d, cx, cy };
+  }
+});
+const endPointer = (e) => { pointers.delete(e.pointerId); if (pointers.size < 2) pinch = null; if (!pointers.size) $("svg").classList.remove("panning"); };
+$("svg").addEventListener("pointerup", endPointer);
+$("svg").addEventListener("pointercancel", endPointer);
+$("fit").onclick = () => { view = null; if (run) draw(); };
+
+// on a phone the drawing takes the graph's own shape (between 220 px and 70% of the screen), so no
+// space goes to empty bands above and below it
+function fitStage() {
+  const st = $("stage");
+  if (window.innerWidth > 760 || !layout) { st.style.height = ""; return; }
+  const h = st.clientWidth * layout.height / layout.width;
+  st.style.height = `${Math.round(Math.min(window.innerHeight * 0.7, Math.max(220, h)))}px`;
+}
+window.addEventListener("resize", () => { fitStage(); if (run) draw(); });
+
+// ---- marks on the slider: input events and outputs, from the run file -------------------------
+let moments = [];             // tick indexes with an input event or an output, in order
+function makeMarks() {
+  const box = $("marks"); box.innerHTML = "";
+  const max = run.ticks.length, boot = run.protocol.boot, set = new Set();
+  const mark = (t, cls) => { const i = document.createElement("i"); i.className = cls; i.style.left = `${(t + 1) / max * 100}%`;
+    i.title = `${cls === "in" ? "input event" : "output"} at tick ${t}`; box.appendChild(i); set.add(t); };
+  for (const s of run.protocol.script || []) if (boot + s.tick < max) mark(boot + s.tick, "in");
+  run.outputs.forEach((o, t) => { if (o.some((n) => n > 0)) mark(t, "out"); });
+  moments = [...set].sort((a, b) => a - b);
+}
+function jumpMoment(dir) {
+  if (!run || !moments.length) return;
+  stop(); cancelAnimationFrame(anim);
+  const t = dir > 0 ? moments.find((m) => m > ti) : [...moments].reverse().find((m) => m < ti || (m === ti && si !== null));
+  if (t === undefined) return;
+  ti = t; si = null; draw();
+}
+
+function orbAt(x, frac) {     // where an orb in flight is drawn, frac of the way along its route
+  return path(x.from, x.to).at(Math.max(0, Math.min(1, frac)));
+}
+function orbSpots(f, t0) {    // where each orb in flight is drawn: [{x: item, p: point, fade}]
+  const out = [];
+  // f.flying: paused, an orb with `left` of `total` ticks to go rests (total - left + 1) / (total + 1) of
+  // its way along, so it never sits on a node (a packet that just left is halfway along a 1-tick edge).
+  // During an animation (t0 in 0..1) it moves from where it rested a tick earlier (a new orb: from its
+  // start) to its new resting spot.
+  for (const x of f.flying) {
+    const done = (x.total - x.left + 1) / (x.total + 1);
+    const was = (x.total - x.left) / (x.total + 1);
+    out.push({ x, p: orbAt(x, t0 === undefined ? done : was + (done - was) * t0), fade: 1 });
+  }
+  // during an animation, orbs that arrive this tick finish their way and fade
+  if (t0 !== undefined && si === null && ti > 0) {
+    for (const x of run.ticks[ti - 1].flying) {
+      if (x.left !== 1) continue;
+      out.push({ x, p: orbAt(x, x.total / (x.total + 1) + t0 / (x.total + 1)), fade: 1 - t0 * 0.6 });
+    }
+  }
+  return out;
+}
+function drawOrbs(svg, orbs) {
+  const g = el("g", {}, svg);
+  for (const { x, p, fade } of orbs) {
+    const o = el("g", { class: `orb ${x.kind}`, opacity: fade }, g);
+    el("circle", { cx: p.x, cy: p.y, r: 9 }, o);
+    el("text", { x: p.x, y: p.y + 3 }, o, x.n);
+    el("title", {}, o, `${x.kind} of ${x.n}, edge ${x.edge ? nm(x.edge[0]) + " → " + (x.edge[1] < run.N ? nm(x.edge[1]) : "exit " + (x.edge[1] - run.N)) : "none"}, ${x.left} of ${x.total} ticks left`);
+  }
+}
+
+// ---- moving through the run ------------------------------------------------------------------
+function animateTo(newTi) {
+  ti = newTi; si = null;
+  const ms = Math.min(+$("speed").value * 0.8, 600);
+  cancelAnimationFrame(anim);
+  const start = performance.now();
+  const stepA = (now) => {
+    const t0 = Math.min(1, (now - start) / ms);
+    draw(t0);
+    if (t0 < 1) anim = requestAnimationFrame(stepA); else draw();
+  };
+  anim = requestAnimationFrame(stepA);
+}
+function stepTick() {         // a plain step jumps to the end of the next tick
+  if (!run) return false;
+  if (si !== null) { si = null; draw(); return true; }
+  if (ti >= run.ticks.length - 1) return false;
+  animateTo(ti + 1); return true;
+}
+function backTick() { if (!run) return; stop(); cancelAnimationFrame(anim); if (si !== null) si = null; else if (ti > -1) ti--; draw(); }
+function subStep() {          // one wave at a time: arrivals, wave 0, wave 1, ..., end of tick
+  if (!run) return; stop(); cancelAnimationFrame(anim);
+  if (si === null) { if (ti >= run.ticks.length - 1) return; ti++; si = 0; }
+  else if (si < run.ticks[ti].subs.length - 1) si++;
+  else si = null;
+  draw();
+}
+function play() { if (!run) return; playing = true; $("play").textContent = "Pause"; tickLoop(); }
+function stop() { playing = false; $("play").textContent = "Play"; clearTimeout(timer); }
+function tickLoop() { if (!playing) return; if (!stepTick()) { stop(); return; } timer = setTimeout(tickLoop, +$("speed").value); }
+$("play").onclick = () => playing ? stop() : play();
+$("step").onclick = () => { stop(); stepTick(); };
+$("back").onclick = backTick;
+$("sub").onclick = subStep;
+$("scrub").oninput = (e) => { stop(); cancelAnimationFrame(anim); ti = +e.target.value - 1; si = null; draw(); };
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  if (e.key === " ") { e.preventDefault(); playing ? stop() : play(); }
+  else if (e.key === "ArrowRight") { stop(); stepTick(); }
+  else if (e.key === "ArrowLeft") backTick();
+  else if (e.key === "ArrowDown") { e.preventDefault(); subStep(); }
+  else if (e.key === "n" || e.key === "N") jumpMoment(1);
+  else if (e.key === "p" || e.key === "P") jumpMoment(-1);
+  else if (e.key === "f" || e.key === "F") { view = null; if (run) draw(); }
+});
+
+// ---- dragging nodes (not saved: positions are a decided design, not built yet) ----------------
+let drag = null;
+function startDrag(ev, i) {
+  const svg = $("svg"); const pt = svg.createSVGPoint();
+  const toSvg = (e) => { pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); };
+  const p0 = toSvg(ev), a0 = { ...layout.xy[i] };
+  drag = { i, move: (e) => { const p = toSvg(e); layout.xy[i] = { x: a0.x + p.x - p0.x, y: a0.y + p.y - p0.y }; draw(); } };
+  const up = () => { window.removeEventListener("pointermove", drag.move); window.removeEventListener("pointerup", up); drag = null; };
+  window.addEventListener("pointermove", drag.move); window.addEventListener("pointerup", up);
+  ev.preventDefault();
+}
+
+// ---- saving a picture ------------------------------------------------------------------------
+$("save").onclick = () => {
+  if (!run) return;
+  const svg = $("svg").cloneNode(true);
+  const cs = getComputedStyle(document.documentElement);
+  let css = "";
+  for (const sheet of document.styleSheets) for (const rule of sheet.cssRules) if (rule.selectorText && /^\.|^\.?[a-z]+ ?\./.test(rule.selectorText)) css += rule.cssText + "\n";
+  css = css.replace(/var\((--[a-z]+)\)/g, (_, v) => cs.getPropertyValue(v).trim());
+  svg.innerHTML = svg.innerHTML.replace(/var\((--[a-z]+)\)/g, (_, v) => cs.getPropertyValue(v).trim());
+  const style = document.createElementNS(NS, "style"); style.textContent = css + `text{font-family:system-ui,sans-serif}`;
+  svg.insertBefore(style, svg.firstChild);
+  const bg = document.createElementNS(NS, "rect");
+  bg.setAttribute("width", "100%"); bg.setAttribute("height", "100%"); bg.setAttribute("fill", cs.getPropertyValue("--bg").trim());
+  svg.insertBefore(bg, style.nextSibling);
+  svg.setAttribute("viewBox", `0 0 ${layout.width} ${layout.height}`);   // the whole graph, whatever the zoom
+  svg.setAttribute("width", layout.width); svg.setAttribute("height", layout.height);
+  const blob = new Blob([new XMLSerializer().serializeToString(svg)], { type: "image/svg+xml" });
+  const a = document.createElement("a");
+  const tick = ti < 0 ? "start" : run.ticks[ti].tick;
+  a.href = URL.createObjectURL(blob); a.download = `${(run.name || "run").replace(/[^A-Za-z0-9]+/g, "-").slice(0, 40)}-tick-${tick}.svg`;
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+// ---- opening a file --------------------------------------------------------------------------
+function readFile(file) { file.text().then((t) => load(JSON.parse(t))).catch((e) => alert("Couldn't read that file: " + e.message)); }
+$("file").onchange = (e) => e.target.files[0] && readFile(e.target.files[0]);
+const stage = $("stage");
+stage.addEventListener("dragover", (e) => { e.preventDefault(); $("drop").classList.add("show", "over"); });
+stage.addEventListener("dragleave", () => $("drop").classList.remove("over"));
+stage.addEventListener("drop", (e) => { e.preventDefault(); $("drop").classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); });
+const built = $("run-data").textContent.trim();
+if (built) load(JSON.parse(built)); else $("drop").classList.add("show");
+</script>
+</body>
+</html>

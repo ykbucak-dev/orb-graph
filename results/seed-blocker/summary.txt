@@ -1,0 +1,104 @@
+Growing search, 2026-11-26: {'targets': 'A AND NOT B,memory', 'K': 2, 'rules': 'no-pushback-spill+leak4-all,no-pushback-spill+leak4-one', 'runs': 2, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': ['blocker'], 'seed_share': 0.5, 'seed_noise': 2, 'out': 'results/seed-blocker', 'quiet': True, 'p_cross': 0.5, 'immigrants': 0.03}
+
+A AND NOT B  no-pushback-spill+leak4-all hit in 2/2 runs, best scores [1.0, 1.0], 2,048 graphs, 4.9 s (2379.2 us/graph); grew at generations [[], []]
+A AND NOT B  no-pushback-spill+leak4-one hit in 2/2 runs, best scores [1.0, 1.0], 2,048 graphs, 1.2 s (590.3 us/graph); grew at generations [[], []]
+memory       no-pushback-spill+leak4-all hit in 0/2 runs, best scores [0.875, 0.875], 614,400 graphs, 58.9 s (95.9 us/graph); grew at generations [[], []]
+memory       no-pushback-spill+leak4-one hit in 0/2 runs, best scores [0.875, 0.875], 614,400 graphs, 45.2 s (73.5 us/graph); grew at generations [[], []]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+memory no-pushback-spill+leak4-all: score 0.875, 4 nodes, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 0/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0], to exit 2
+  node 3: to nodes [0, 0, 1, 0], to exit 0
+
+memory no-pushback-spill+leak4-one: score 0.875, 4 nodes, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 0/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0], to exit 2
+  node 3: to nodes [0, 0, 1, 0], to exit 0
+
+Hits (pruned to the smallest weights that still pass):
+
+A AND NOT B N=7 no-pushback-spill+leak4-all pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2
+
+A AND NOT B N=7 no-pushback-spill+leak4-all pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2
+
+A AND NOT B N=7 no-pushback-spill+leak4-all pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 1, 0, 0, 0, 0, 0], to exit 1
+
+A AND NOT B N=7 no-pushback-spill+leak4-all pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 1, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2
+
+A AND NOT B N=7 no-pushback-spill+leak4-one pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2
+
+A AND NOT B N=7 no-pushback-spill+leak4-one pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2
+
+A AND NOT B N=7 no-pushback-spill+leak4-one pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 1, 0, 0, 0, 0, 0], to exit 1
+
+A AND NOT B N=7 no-pushback-spill+leak4-one pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 1, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0, 1], to exit 0
+  node 6: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 2

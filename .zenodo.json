@@ -1,0 +1,19 @@
+{
+  "title": "orb graph",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "description": "A tick-by-tick simulator of conserved orbs firing through weighted directed graphs, with a frozen v1 rule set, file format and a library of digital logic parts.",
+  "creators": [
+    {
+      "name": "Bucak, Yusuf Kayra"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "chip-firing",
+    "sandpile",
+    "unconventional computing",
+    "digital logic",
+    "simulation"
+  ]
+}

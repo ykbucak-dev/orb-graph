@@ -1,0 +1,12 @@
+Chains of library parts on a clock of 12, official + held-out scripts; part delays: xor 1, anb 2, relay 0, not 1
+
+xor -> anb (copy, 7 nodes): expected delay 4 | window reading: meets | pipelined: MEETS, delay 4, settle 5 (every part inside)
+anb x4 (copy, 16 nodes): expected delay 11 | window reading: misses | pipelined: MEETS, delay 11, settle 5 (every part inside)
+anb x6 (copy, 24 nodes): expected delay 17 (more than one period: 2 events in flight) | window reading: misses | pipelined: MEETS, delay 17, settle 5 (every part inside)
+xor x10 (copy, 30 nodes): expected delay 19 (more than one period: 2 events in flight) | window reading: misses | pipelined: MEETS, delay 19, settle 3 (every part inside)
+anb -> xor -> relay -> anb -> xor -> anb -> xor (copy, 22 nodes): expected delay 15 (more than one period: 2 events in flight) | window reading: misses | pipelined: MEETS, delay 15, settle 5 (every part inside)
+anb x12 (copy, 48 nodes): expected delay 35 (more than one period: 3 events in flight) | window reading: misses | pipelined: MEETS, delay 35, settle 5 (every part inside)
+not -> relay x10 -> not (copy, 16 nodes): expected delay 13 (more than one period: 2 events in flight) | window reading: misses | pipelined: MEETS, delay 13, settle 11 (every part inside)
+not -> relay x9 -> not (copy, 15 nodes): expected delay 12 (more than one period: 2 events in flight) | window reading: misses | pipelined: MEETS, delay 13, settle 12 (every part inside)
+not -> relay x11 -> not (copy, 17 nodes): expected delay 14 (more than one period: 2 events in flight) | window reading: misses | pipelined: misses clean reset, delay 25
+xor -> not (NOT, 6 nodes): expected delay 3 | window reading: misses | pipelined: misses clean reset, delay 13

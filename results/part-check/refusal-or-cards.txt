@@ -1,0 +1,1 @@
+OR by refusal (Kayra's design) | OR | hand-built | 4 nodes | m 3 | clock 12 | delay 2 | settle 3 | cycle 3 | clocks that work: 3-24 | checks: all six | library part: yes | inputs at rest: all taken | blind-controlled (orbs fed) | pushback+fit+inlet | drained per event: B 0, AB 3, A 0; idle 0 per period | orbs spent: A 0, B 0, AB 3, idle 0 per period

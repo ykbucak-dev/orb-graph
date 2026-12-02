@@ -1,0 +1,1 @@
+AND by refusal (hand) | AND | hand-built | 5 nodes | m 3 | clock 12 | delay 2 | settle 4 | cycle 4 | clocks that work: 4-24 | checks: all six | library part: yes | inputs at rest: all taken | blind-controlled (orbs fed) | pushback+fit+inlet | sinks: S (kept their state) | drained per event: B 3, AB 3, A 3; idle 0 per period | orbs spent: A 3, B 3, AB 3, idle 0 per period

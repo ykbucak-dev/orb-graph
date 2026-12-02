@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "about": "The gain-2 buffer with node 1 (B's node) removed, checked as copy (Kayra, 2026-11-30). It fails: node 1 is fed by nodes 0 and 2 and fires. Not library parts. Made by tools/derive_fanout.py.",
+  "library_m": 3
+ },
+ "hits": [
+  {
+   "target": "copy",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     3,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "B never wired (checked as copy)",
+    "node 1 (B's node) removed"
+   ],
+   "name": "buffer without B's node: hit 4 minus node 1, 6 out"
+  },
+  {
+   "target": "copy",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     3,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "B never wired (checked as copy)",
+    "node 1 (B's node) removed",
+    "output cut into 3 + 3 (two exits)"
+   ],
+   "name": "buffer without B's node: hit 4 minus node 1, 3 + 3",
+   "outputs": [
+    "copy",
+    "copy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+format 1
+part "half adder by refusal (Kayra's design)"
+function XOR
+origin hand-built
+designed "2026-12-02, Kayra's design (README, The half adder by refusal)"
+rules pushback+fit+inlet
+m 3
+label blind-controlled orbs-fed
+meta runs_on_wells false
+
+nodes A B C S K
+inputs A B
+exit 0 target XOR
+exit 1 target AND
+# thresholds: A 3, B 3, C 3, S 3, K 3
+# The OR by refusal's collision node with its two answers kept apart. A and B each fire 3 into C (room 3).
+# A lone packet fits: C fires it into the sum port S, which fires 3 out of exit 0 (sum = A XOR B). Two
+# packets together don't fit, so fit refuses both: A's echo goes to the carry port K (its rear), which
+# fires 3 out of exit 1 (carry = A AND B); B's drains. No wells.
+
+A  3-> C        rear K
+B  3-> C        rear drain
+C  3-> S
+S  3-> exit 0
+K  3-> exit 1
+
+card   # written from the checker's card file; edits here are overwritten
+  fingerprint       0bfae150f65f
+  from              results/part-check/sum-carry-cards.json
+  target            XOR
+  outputs           XOR, AND
+  checks            all six
+  library part      yes
+  m                 3
+  clock             12
+  delay             2
+  settle            3
+  cycle             3
+  clocks that work  3-24
+  inputs at rest    all taken
+  drained           B 0, AB 3, A 0; idle 0 per period
+  rules             pushback+fit+inlet
+  protocol          boot 64, window 12, official + held-out 20 + 100 fresh (waits up to 99, seed 9000), pipelined reading

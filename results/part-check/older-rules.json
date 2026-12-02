@@ -1,0 +1,7243 @@
+{
+ "protocol": {
+  "boot": 64,
+  "fresh": 100,
+  "wait_max": 99,
+  "seed": 9000,
+  "window": 12
+ },
+ "parts": [
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 0,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 1,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 2,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 3,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 4,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 5,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 6,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 7,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 1,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 8,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 9,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 10,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 11,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 12,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "2": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 2,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 13,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 14,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 15,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 16,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 17,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 18,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 19,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 20,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 21,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 22,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 23,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 24,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 25,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 26,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 27,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "3": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 28,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 29,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 30,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 31,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 32,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 33,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 34,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 35,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 36,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 37,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 38,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 39,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 40,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 1,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 41,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 42,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 43,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 44,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 45,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "2": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 2,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 46,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 47,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 48,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 49,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 50,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 51,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 52,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 53,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 54,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 55,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 56,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 57,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 58,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 59,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 60,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "3": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 61,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 62,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 63,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 64,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 65,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 66,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 67,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 68,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1174,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 69,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 70,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 71,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1174,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 72,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 73,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 1,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 74,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 75,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 76,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 77,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1764
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "2": 590
+    },
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 2,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 78,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 79,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 80,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1174,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 81,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 82,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 83,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1764
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 84,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 85,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 86,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 87,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 88,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 89,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 90,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 91,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 92,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 93,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 94,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 95,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 96,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 97,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 98,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 99,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 100,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 101,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 102,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 103,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 104,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 105,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 106,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 107,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 108,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 109,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 110,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 111,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 112,
+   "rule_set": "pushback",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 113,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 114,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 115,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 116,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 117,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 118,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 119,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 120,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 121,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "3": 1174,
+    "6": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 122,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 123,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 124,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "2": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 125,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 126,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 127,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 128,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 1174,
+    "4": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 129,
+   "rule_set": "no-pushback-keep",
+   "rules": {
+    "pushback": false,
+    "keep_excess": true
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 590,
+   "spread": 1764,
+   "unclean": 0,
+   "out_sizes": {
+    "4": 1174,
+    "8": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 130,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 131,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 132,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 133,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 134,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1174,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 135,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 136,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 137,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1764
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 138,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 139,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1764
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 140,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 0,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 141,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "0": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 142,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 2,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1174,
+   "spread": 590,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1174,
+    "2": 590
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "0": 590
+    },
+    "A": {
+     "0": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/evolve-small/hits.json",
+   "hit": 143,
+   "rule_set": "no-pushback-spill",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false
+   },
+   "target": "OR",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 1764,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 1764,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 1764
+   },
+   "delays": {
+    "B": {
+     "1": 583
+    },
+    "AB": {
+     "1": 590
+    },
+    "A": {
+     "1": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 1,
+   "meets": false
+  },
+  {
+   "file": "results/grow-fit-anotb/hits.json",
+   "hit": 0,
+   "rule_set": "pushback+fit",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "overflow": "fit"
+   },
+   "target": "A AND NOT B",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 241,
+   "spread": 350,
+   "unclean": 1764,
+   "out_sizes": {
+    "2": 241,
+    "4": 350
+   },
+   "delays": {
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false
+   },
+   "delay": 2,
+   "meets": false
+  },
+  {
+   "file": "results/grow-fit-anotb/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "overflow": "fit"
+   },
+   "target": "A AND NOT B",
+   "pulse": 4,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 268,
+   "spread": 323,
+   "unclean": 1764,
+   "out_sizes": {
+    "2": 268,
+    "4": 323
+   },
+   "delays": {
+    "A": {
+     "2": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false
+   },
+   "delay": 2,
+   "meets": false
+  },
+  {
+   "file": "results/grow-fit-not-memory/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "overflow": "fit"
+   },
+   "target": "memory",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 29,
+   "events": 1764,
+   "on_answers": 353,
+   "wrong_answers": 245,
+   "loud_waits": 0,
+   "not_m": 353,
+   "spread": 90,
+   "unclean": 1682,
+   "out_sizes": {
+    "2": 263,
+    "4": 49,
+    "6": 41
+   },
+   "delays": {
+    "Rd": {
+     "1": 343,
+     "2": 10
+    }
+   },
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/grow-fit-not-memory/hits.json",
+   "hit": 2,
+   "rule_set": "pushback+fit",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "overflow": "fit"
+   },
+   "target": "memory",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 26,
+   "events": 1764,
+   "on_answers": 350,
+   "wrong_answers": 229,
+   "loud_waits": 0,
+   "not_m": 350,
+   "spread": 44,
+   "unclean": 1648,
+   "out_sizes": {
+    "2": 306,
+    "4": 44
+   },
+   "delays": {
+    "Rd": {
+     "1": 305,
+     "3": 28,
+     "5": 17
+    }
+   },
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false
+   },
+   "delay": null,
+   "meets": false
+  },
+  {
+   "file": "results/gradual-repair/hits.json",
+   "hit": 0,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/gradual-repair/hits.json",
+   "hit": 1,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/plain-repair/hits.json",
+   "hit": 0,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/plain-repair/hits.json",
+   "hit": 1,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 0,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 1,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 2,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 3,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 4,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 5,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 6,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "1": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker/hits.json",
+   "hit": 7,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise4/hits.json",
+   "hit": 0,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise4/hits.json",
+   "hit": 1,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise4/hits.json",
+   "hit": 2,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise4/hits.json",
+   "hit": 3,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise6/hits.json",
+   "hit": 0,
+   "rule_set": "no-pushback-spill+leak4-all",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "all"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise6/hits.json",
+   "hit": 1,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  },
+  {
+   "file": "results/seed-blocker-noise6/hits.json",
+   "hit": 2,
+   "rule_set": "no-pushback-spill+leak4-one",
+   "rules": {
+    "pushback": false,
+    "keep_excess": false,
+    "leak": 4,
+    "leak_mode": "one"
+   },
+   "target": "A AND NOT B",
+   "pulse": 3,
+   "scripts": 126,
+   "scripts_right": 126,
+   "events": 1764,
+   "on_answers": 591,
+   "wrong_answers": 0,
+   "loud_waits": 0,
+   "not_m": 591,
+   "spread": 0,
+   "unclean": 0,
+   "out_sizes": {
+    "2": 591
+   },
+   "delays": {
+    "A": {
+     "4": 591
+    }
+   },
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true
+   },
+   "delay": 4,
+   "meets": false
+  }
+ ]
+}

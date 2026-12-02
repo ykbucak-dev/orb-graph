@@ -1,0 +1,50 @@
+Growing search, 2026-11-26: {'targets': 'A AND NOT B,memory', 'K': 2, 'rules': 'no-pushback-spill+leak4-all,no-pushback-spill+leak4-one', 'runs': 2, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'out': 'results/seed-none', 'quiet': True, 'p_cross': 0.5, 'immigrants': 0.03}
+
+A AND NOT B  no-pushback-spill+leak4-all hit in 0/2 runs, best scores [0.833, 0.833], 614,400 graphs, 41.2 s (67.0 us/graph); grew at generations [[60, 120, 180, 240], [60, 120, 180, 240]]
+A AND NOT B  no-pushback-spill+leak4-one hit in 0/2 runs, best scores [0.833, 0.833], 614,400 graphs, 20.1 s (32.8 us/graph); grew at generations [[60, 120, 180, 240], [60, 120, 180, 240]]
+memory       no-pushback-spill+leak4-all hit in 0/2 runs, best scores [0.875, 0.875], 614,400 graphs, 21.6 s (35.2 us/graph); grew at generations [[60, 120, 180, 240], [60, 120, 180, 240]]
+memory       no-pushback-spill+leak4-one hit in 0/2 runs, best scores [0.875, 0.875], 614,400 graphs, 24.0 s (39.1 us/graph); grew at generations [[60, 120, 180, 240], [60, 120, 180, 240]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+A AND NOT B no-pushback-spill+leak4-all: score 0.833, 3 nodes, pulse 3
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0], to exit 2
+  node 1: to nodes [0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0], to exit 0
+
+A AND NOT B no-pushback-spill+leak4-one: score 0.833, 3 nodes, pulse 3
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0], to exit 2
+  node 1: to nodes [0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0], to exit 0
+
+memory no-pushback-spill+leak4-all: score 0.875, 4 nodes, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 0/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0], to exit 2
+  node 3: to nodes [0, 0, 1, 0], to exit 0
+
+memory no-pushback-spill+leak4-one: score 0.875, 4 nodes, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 0/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0], to exit 2
+  node 3: to nodes [0, 0, 1, 0], to exit 0
+
+Hits (pruned to the smallest weights that still pass):

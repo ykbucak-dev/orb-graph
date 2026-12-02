@@ -1,0 +1,38 @@
+Output ports with a delay-0 edge in (tools/delay_port.py, 2026-11-30)
+
+memory cell, output port (clock 12, fed by a bounce only):
+  before: meets True, delay 2, settle 4
+  after:  meets True, delay 2, settle 4
+A AND NOT B grow-wells-small/on #0, output port, scaled x3 (clock 12, fed by a bounce only):
+  before: meets True, delay 2, settle 6
+  after:  meets True, delay 2, settle 6
+A AND NOT B grow-wells-small/on #1, output port, scaled x3 (clock 12, fed by a bounce only):
+  before: meets True, delay 3, settle 9
+  after:  meets True, delay 3, settle 9
+A AND NOT B grow-wells-small/on #2, output port, scaled x3 (clock 12, fed by a bounce only):
+  before: meets True, delay 2, settle 4
+  after:  meets True, delay 2, settle 4
+NOT grow-not-quiet #4, output port (clock 12, fed by a bounce only):
+  before: meets False, delay None, settle 6
+  after:  meets False, delay None, settle 6, fails right, exact_m, one_tick, fixed_delay
+NOT grow-not-quiet #4, output port, well retuned for P = 12 (clock 12, fed by a bounce only):
+  before: meets True, delay 1, settle 8
+  after:  meets True, delay 1, settle 8
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand) (clock 12, fed by a bounce only):
+  before: meets True, delay 1, settle 10
+  after:  meets True, delay 1, settle 10
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12 (clock 12, fed by a bounce only):
+  before: meets True, delay 1, settle 10
+  after:  meets True, delay 1, settle 10
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15 (clock 15, fed by a bounce only):
+  before: meets True, delay 1, settle 12
+  after:  meets True, delay 1, settle 12
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18 (clock 18, fed by a bounce only):
+  before: meets True, delay 1, settle 14
+  after:  meets True, delay 1, settle 14
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21 (clock 21, fed by a bounce only):
+  before: meets True, delay 1, settle 16
+  after:  meets True, delay 1, settle 16
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24 (clock 24, fed by a bounce only):
+  before: meets True, delay 1, settle 18
+  after:  meets True, delay 1, settle 18

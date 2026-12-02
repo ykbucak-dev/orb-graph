@@ -1,0 +1,88 @@
+Window reading vs pipelined reading, each part on its clock (default 12), official + held-out scripts
+
+parts/hand-built.json #0: memory cell | clock 12 | window: misses, delay 1, settle 4 | pipelined: misses, delay 1, settle 4 (the whole part) | same
+parts/derived.json #0: memory cell, output port | clock 12 | window: meets, delay 2, settle 4 | pipelined: meets, delay 2, settle 4 (the whole part) | same
+    clocks that work: window 4-24 | pipelined 4-24
+parts/derived.json #1: A AND NOT B grow-wells-small/on #0, output port, scaled x3 | clock 12 | window: meets, delay 2, settle 6 | pipelined: meets, delay 2, settle 6 (the whole part) | same
+    clocks that work: window 6, 8, 10, 12, 14, 16, 18, 20, 22, 24 | pipelined 6, 8, 10, 12, 14, 16, 18, 20, 22, 24
+parts/derived.json #2: A AND NOT B grow-wells-small/on #1, output port, scaled x3 | clock 12 | window: meets, delay 3, settle 9 | pipelined: meets, delay 3, settle 9 (the whole part) | same
+    clocks that work: window 9-24 | pipelined 9-24
+parts/derived.json #3: A AND NOT B grow-wells-small/on #2, output port, scaled x3 | clock 12 | window: meets, delay 2, settle 4 | pipelined: meets, delay 2, settle 4 (the whole part) | same
+    clocks that work: window 4-24 | pipelined 4-24
+parts/derived.json #4: A AND NOT B grow-wells-small/on #4, scaled x3 | clock 12 | window: meets, delay 2, settle 6 | pipelined: meets, delay 2, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/derived.json #5: XOR grow-wells-boot/xor-on #1, scaled x3 | clock 12 | window: meets, delay 1, settle 9 | pipelined: meets, delay 1, settle 9 (the whole part) | same
+    clocks that work: window 10, 12-24 | pipelined 10, 12-24
+parts/derived.json #6: XOR grow-wells-boot/xor-on #3, scaled x3 | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/derived.json #7: XOR grow-wells-boot/xor-on #4, scaled x3 | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/derived.json #8: XOR grow-wells-boot/xor-on #6, scaled x3 | clock 12 | window: meets, delay 1, settle 2 | pipelined: meets, delay 1, settle 2 (the whole part) | same
+    clocks that work: window 2-24 | pipelined 2-24
+parts/derived.json #9: XOR grow-wells-boot/xor-off #5, scaled x3 | clock 12 | window: meets, delay 1, settle 2 | pipelined: meets, delay 1, settle 2 (the whole part) | same
+    clocks that work: window 2-24 | pipelined 2-24
+parts/derived.json #10: NOT grow-not-quiet #4, output port | clock 12 | window: misses, delay None, settle 6 | pipelined: misses, delay None, settle 6 (the whole part) | CHANGED (exact_m)
+parts/derived.json #11: NOT grow-not-quiet #4, output port, well retuned for P = 12 | clock 12 | window: meets, delay 1, settle 8 | pipelined: meets, delay 1, settle 8 (the whole part) | same
+    clocks that work: window 12 | pipelined 12
+parts/derived.json #12: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand) | clock 12 | window: meets, delay 1, settle 10 | pipelined: meets, delay 1, settle 10 (the whole part) | same
+    clocks that work: window 12 | pipelined 12
+parts/fanout.json #0: splitter: A AND NOT B #4, output cut into 3 + 3 | clock 12 | window: meets, delay 2, settle 6 | pipelined: meets, delay 2, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/fanout.json #1: gain-2 buffer: A AND NOT B #4 with B never wired, 6 out | clock 12 | window: meets, delay 2, settle 6 | pipelined: meets, delay 2, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/fanout.json #2: gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3 | clock 12 | window: meets, delay 2, settle 6 | pipelined: meets, delay 2, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+parts/not-family.json #0: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12 | clock 12 | window: meets, delay 1, settle 10 | pipelined: meets, delay 1, settle 10 (the whole part) | same
+parts/not-family.json #1: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15 | clock 15 | window: meets, delay 1, settle 12 | pipelined: meets, delay 1, settle 12 (the whole part) | same
+parts/not-family.json #2: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18 | clock 18 | window: meets, delay 1, settle 14 | pipelined: meets, delay 1, settle 14 (the whole part) | same
+parts/not-family.json #3: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21 | clock 21 | window: meets, delay 1, settle 16 | pipelined: meets, delay 1, settle 16 (the whole part) | same
+parts/not-family.json #4: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24 | clock 24 | window: meets, delay 1, settle 18 | pipelined: meets, delay 1, settle 18 (the whole part) | same
+parts/composed.json #0: composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay) | clock 12 | window: meets, delay 6, settle 8 | pipelined: meets, delay 6, settle 6 (every part inside) | CHANGED (clocks that work)
+    clocks that work: window 8-24 | pipelined 6-24
+results/grow-standard-small/hits.json #0 as found | clock 12 | window: misses, delay 1, settle 4 | pipelined: misses, delay 1, settle 4 (the whole part) | same
+results/grow-standard-small/hits.json #0 library | clock 12 | window: meets, delay 2, settle 4 | pipelined: meets, delay 2, settle 4 (the whole part) | same
+    clocks that work: window 9-24 | pipelined 9-24
+results/grow-standard-small/hits.json #1 as found | clock 12 | window: misses, delay 1, settle 4 | pipelined: misses, delay 1, settle 4 (the whole part) | same
+results/grow-standard-small/hits.json #1 library | clock 12 | window: meets, delay 2, settle 4 | pipelined: meets, delay 2, settle 4 (the whole part) | same
+    clocks that work: window 9-24 | pipelined 9-24
+results/grow-standard-small/hits.json #2 as found | clock 12 | window: misses, delay 1, settle None | pipelined: misses, delay 1, settle None (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #2 library | clock 12 | window: misses, delay 2, settle None | pipelined: misses, delay 2, settle None (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #3 as found | clock 12 | window: misses, delay 1, settle 4 | pipelined: misses, delay 1, settle 4 (the whole part) | same
+results/grow-standard-small/hits.json #4 as found | clock 12 | window: misses, delay 1, settle None | pipelined: misses, delay 1, settle None (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #4 library | clock 12 | window: misses, delay 1, settle None | pipelined: misses, delay 1, settle None (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #5 as found | clock 12 | window: meets, delay 1, settle 9 | pipelined: meets, delay 1, settle 9 (the whole part) | same
+    clocks that work: window 10, 12-24 | pipelined 10, 12-24
+results/grow-standard-small/hits.json #5 library | clock 12 | window: meets, delay 1, settle 9 | pipelined: meets, delay 1, settle 9 (the whole part) | same
+    clocks that work: window 10, 12-24 | pipelined 10, 12-24
+results/grow-standard-small/hits.json #6 as found | clock 12 | window: misses, delay 1, settle 8 | pipelined: misses, delay 1, settle 8 (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #6 library | clock 12 | window: misses, delay 1, settle 8 | pipelined: misses, delay 1, settle 8 (the whole part) | CHANGED (right, exact_m)
+results/grow-standard-small/hits.json #7 as found | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+results/grow-standard-small/hits.json #7 library | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+results/grow-standard-small/hits.json #8 as found | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+results/grow-standard-small/hits.json #8 library | clock 12 | window: meets, delay 1, settle 6 | pipelined: meets, delay 1, settle 6 (the whole part) | same
+    clocks that work: window 6-24 | pipelined 6-24
+results/grow-standard-small/hits.json #9 as found | clock 12 | window: misses, delay 0, settle 5 | pipelined: misses, delay 0, settle 5 (the whole part) | CHANGED (right)
+results/grow-standard-small/hits.json #9 not recipe | clock 12 | window: meets, delay 1, settle 10 | pipelined: meets, delay 1, settle 10 (the whole part) | same
+    clocks that work: window 12 | pipelined 12
+results/grow-standard-small/hits.json #10 as found | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle None (the whole part) | CHANGED (right)
+results/grow-standard-small/hits.json #10 not recipe | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle None (the whole part) | CHANGED (one_tick)
+results/grow-standard-small/hits.json #11 as found | clock 12 | window: misses, delay None, settle 8 | pipelined: misses, delay None, settle 8 (the whole part) | same
+results/grow-standard-small/hits.json #11 not recipe | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle None (the whole part) | CHANGED (one_tick)
+results/grow-standard-small/hits.json #12 as found | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle 40 (the whole part) | CHANGED (right, one_tick)
+results/grow-standard-small/hits.json #12 library | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle 40 (the whole part) | CHANGED (right, one_tick)
+results/grow-standard-small/hits.json #13 as found | clock 12 | window: misses, delay 1, settle 10 | pipelined: misses, delay 1, settle 10 (the whole part) | same
+results/grow-standard-small/hits.json #13 library | clock 12 | window: meets, delay 2, settle 10 | pipelined: meets, delay 2, settle 10 (the whole part) | same
+    clocks that work: window 10-24 | pipelined 10-24
+results/grow-standard-small/hits.json #14 as found | clock 12 | window: misses, delay 1, settle 3 | pipelined: misses, delay 1, settle 3 (the whole part) | same
+results/grow-standard-small/hits.json #14 library | clock 12 | window: meets, delay 2, settle 3 | pipelined: meets, delay 2, settle 3 (the whole part) | same
+    clocks that work: window 3, 6-24 | pipelined 3, 6-24
+results/grow-standard-small/hits.json #15 as found | clock 12 | window: misses, delay 1, settle 4 | pipelined: misses, delay 1, settle 4 (the whole part) | same
+results/grow-standard-small/hits.json #15 library | clock 12 | window: meets, delay 2, settle 4 | pipelined: meets, delay 2, settle 4 (the whole part) | same
+    clocks that work: window 4-24 | pipelined 4-24
+results/grow-standard-small/hits.json #16 as found | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle None (the whole part) | CHANGED (right, one_tick)
+results/grow-standard-small/hits.json #16 library | clock 12 | window: misses, delay None, settle None | pipelined: misses, delay None, settle None (the whole part) | CHANGED (right, one_tick)
+
+16 of 56 results change; 33 meet the window reading, 33 the pipelined one

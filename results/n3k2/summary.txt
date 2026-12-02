@@ -1,0 +1,257 @@
+orb graph, exhaustive run: N=3 nodes, weights 0..2, one exit (the output)
+89,694 graphs after skipping relabelled copies. Protocol is PROVISIONAL (see catalogue meta).
+
+== rules pushback {'pushback': True, 'keep_excess': True}
+   time: 170.8 s wall; cpu by protocol {'single_input': 50.8, 'gates': 165.3, 'not': 117.8, 'power_signal': 159.1, 'memory': 116.8, 'counter': 57.9}
+   behaviour classes (single input, 5 schedules): 15,095
+   hits (one graph with one choice of input nodes and pulse size) and distinct behaviours:
+   amplifier: 32,321 hits, 352 distinct behaviours
+   clock: 188,077 hits, 1,841 distinct behaviours
+   counter: 101,825 hits, 93 distinct behaviours
+   gate OR: 113,774 hits, 4 distinct behaviours
+   biggest classes:
+      22,140  steady: dead; every2: dead; every3: dead; every4: dead; pulse4: dead   (e.g. graph 0, input node 0)
+      17,020  steady: cycle 1; every2: cycle 0 1; every3: cycle 0 0 1; every4: cycle 0 0 0 1; pulse4: cycle 0   (e.g. graph 1, input node 2)
+      13,449  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: cycle 0   (e.g. graph 2, input node 2)
+      12,725  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 260, input node 1)
+       9,681  steady: cycle 1; every2: cycle 0 1; every3: cycle 0 0 1; every4: cycle 0 0 0 1; pulse4: dead   (e.g. graph 268, input node 1)
+       3,641  steady: cycle 0 2 1; every2: cycle 0 0 0 0 2 1; every3: cycle 0 0 0 0 0 0 0 2 1; every4: cycle 0 0 0 0 0 0 0 0 0 0 2 1; pulse4: dead   (e.g. graph 98, input node 2)
+       2,831  steady: cycle 1; every2: cycle 0 0 1 1; every3: cycle 0 0 0 0 1 1; every4: cycle 0 0 0 0 0 0 1 1; pulse4: dead   (e.g. graph 106, input node 2)
+       2,570  steady: cycle 1; every2: cycle 0 0 1 1; every3: cycle 0 0 0 0 1 1; every4: cycle 0 0 0 0 0 0 1 1; pulse4: cycle 0   (e.g. graph 91, input node 2)
+   smallest example of each kind (fewest total weight):
+     amplifier: graph [[0, 0, 0, 0], [0, 2, 0, 1], [1, 2, 0, 0]] {'gain': 1.5, 'inputs': {'P': 2, 'A': 1}, 'pulse': 2, 'power_period': 2, 'falls_back_shifted': True}
+     clock period 10: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 10, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 11: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 11, 'orbs_per_period': 10, 'pattern': [0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 12: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 12, 'orbs_per_period': 10, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0]}
+     clock period 13: graph [[0, 0, 1, 1], [0, 0, 1, 1], [1, 2, 0, 0]] {'inputs': {'In': 2}, 'period': 13, 'orbs_per_period': 13, 'pattern': [0, 2, 0, 2, 0, 1, 2, 1, 2, 0, 2, 0, 1]}
+     clock period 14: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 14, 'orbs_per_period': 12, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0]}
+     clock period 15: graph [[0, 0, 0, 0], [1, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 15, 'orbs_per_period': 8, 'pattern': [2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 16: graph [[0, 0, 0, 0], [1, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 16, 'orbs_per_period': 10, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 17: graph [[0, 0, 1, 1], [1, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 17, 'orbs_per_period': 17, 'pattern': [1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 2, 1, 0, 1, 0, 1, 2]}
+     clock period 18: graph [[0, 0, 0, 2], [0, 0, 1, 2], [1, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 18, 'orbs_per_period': 18, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 19: graph [[0, 0, 1, 1], [0, 0, 1, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'period': 19, 'orbs_per_period': 19, 'pattern': [1, 1, 3, 0, 1, 0, 3, 0, 1, 1, 0, 3, 0, 1, 0, 1, 0, 3, 0]}
+     clock period 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'period': 2, 'orbs_per_period': 2, 'pattern': [0, 2]}
+     clock period 20: graph [[0, 0, 0, 2], [1, 0, 1, 2], [2, 0, 0, 1]] {'inputs': {'In': 1}, 'period': 20, 'orbs_per_period': 20, 'pattern': [0, 0, 0, 2, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 0, 2, 3, 2, 0, 2]}
+     clock period 21: graph [[0, 0, 1, 1], [0, 0, 2, 1], [1, 2, 0, 0]] {'inputs': {'In': 1}, 'period': 21, 'orbs_per_period': 21, 'pattern': [0, 1, 2, 1, 2, 1, 2, 1, 2, 0, 1, 0, 2, 0, 1, 0, 2, 0, 1, 0, 2]}
+     clock period 22: graph [[0, 0, 1, 1], [1, 1, 1, 0], [0, 2, 0, 1]] {'inputs': {'In': 2}, 'period': 22, 'orbs_per_period': 22, 'pattern': [0, 2, 1, 0, 2, 0, 1, 0, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]}
+     clock period 23: graph [[0, 0, 1, 1], [0, 1, 1, 1], [1, 2, 0, 0]] {'inputs': {'In': 1}, 'period': 23, 'orbs_per_period': 23, 'pattern': [2, 0, 1, 2, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 0, 2, 0, 1, 0, 2, 0, 1, 0]}
+     clock period 24: graph [[0, 0, 1, 2], [0, 0, 1, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 24, 'orbs_per_period': 24, 'pattern': [0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0]}
+     clock period 25: graph [[0, 0, 1, 2], [0, 0, 2, 1], [1, 2, 0, 0]] {'inputs': {'In': 1}, 'period': 25, 'orbs_per_period': 25, 'pattern': [0, 1, 0, 3, 0, 1, 0, 1, 0, 3, 0, 1, 0, 1, 0, 3, 0, 1, 1, 3, 1, 1, 3, 0, 1]}
+     clock period 26: graph [[0, 0, 1, 2], [0, 0, 2, 2], [1, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 26, 'orbs_per_period': 26, 'pattern': [0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 4, 1, 2, 0]}
+     clock period 27: graph [[0, 0, 1, 2], [0, 0, 2, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 27, 'orbs_per_period': 27, 'pattern': [0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 0]}
+     clock period 28: graph [[0, 0, 1, 2], [1, 0, 2, 0], [0, 2, 0, 1]] {'inputs': {'In': 2}, 'period': 28, 'orbs_per_period': 28, 'pattern': [0, 1, 0, 3, 0, 1, 0, 1, 0, 3, 0, 1, 0, 1, 0, 3, 1, 1, 1, 0, 3, 1, 1, 1, 0, 3, 1, 1]}
+     clock period 29: graph [[0, 0, 1, 2], [0, 0, 2, 0], [1, 2, 0, 1]] {'inputs': {'In': 2}, 'period': 29, 'orbs_per_period': 29, 'pattern': [1, 2, 1, 0, 1, 0, 1, 3, 1, 1, 2, 1, 0, 1, 2, 1, 0, 1, 0, 1, 3, 1, 0, 1, 2, 1, 0, 1, 0]}
+     clock period 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 3, 'orbs_per_period': 2, 'pattern': [0, 2, 0]}
+     clock period 30: graph [[0, 0, 0, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 30, 'orbs_per_period': 30, 'pattern': [0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 4, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2]}
+     clock period 31: graph [[0, 0, 1, 2], [2, 0, 0, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 31, 'orbs_per_period': 31, 'pattern': [2, 2, 3, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 32: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 32, 'orbs_per_period': 32, 'pattern': [0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0]}
+     clock period 33: graph [[0, 0, 2, 1], [1, 0, 1, 2], [1, 2, 1, 2]] {'inputs': {'In': 1}, 'period': 33, 'orbs_per_period': 33, 'pattern': [2, 0, 0, 0, 2, 3, 2, 0, 0, 0, 2, 1, 2, 2, 1, 0, 0, 2, 2, 2, 1, 0, 0, 2, 0, 0, 0, 2, 2, 3, 0, 0, 0]}
+     clock period 34: graph [[0, 0, 1, 2], [1, 0, 1, 0], [0, 2, 0, 1]] {'inputs': {'In': 2}, 'period': 34, 'orbs_per_period': 34, 'pattern': [0, 1, 0, 1, 0, 3, 1, 0, 1, 0, 3, 0, 1, 0, 1, 0, 3, 1, 1, 1, 2, 1, 0, 3, 0, 1, 0, 1, 0, 3, 1, 1, 0, 3]}
+     clock period 35: graph [[0, 0, 1, 2], [2, 0, 1, 2], [1, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 35, 'orbs_per_period': 35, 'pattern': [2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0]}
+     clock period 36: graph [[0, 0, 1, 2], [2, 0, 2, 0], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 36, 'orbs_per_period': 36, 'pattern': [0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2]}
+     clock period 37: graph [[0, 0, 1, 2], [1, 0, 2, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 37, 'orbs_per_period': 37, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0]}
+     clock period 38: graph [[0, 0, 1, 2], [0, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 38, 'orbs_per_period': 38, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0]}
+     clock period 39: graph [[0, 0, 1, 2], [2, 0, 1, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 39, 'orbs_per_period': 39, 'pattern': [0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2]}
+     clock period 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 4, 'orbs_per_period': 2, 'pattern': [0, 0, 0, 2]}
+     clock period 40: graph [[0, 0, 1, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 40, 'orbs_per_period': 40, 'pattern': [2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 41: graph [[0, 1, 2, 1], [2, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 41, 'orbs_per_period': 41, 'pattern': [1, 0, 0, 0, 1, 2, 3, 0, 0, 1, 0, 0, 0, 1, 4, 1, 0, 0, 1, 4, 1, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1, 2, 3, 0, 1, 2, 1, 2, 1, 2, 0]}
+     clock period 42: graph [[0, 0, 1, 2], [2, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 42, 'orbs_per_period': 42, 'pattern': [2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 44: graph [[0, 0, 2, 2], [1, 0, 2, 1], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 44, 'orbs_per_period': 44, 'pattern': [0, 2, 2, 2, 1, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 1, 4, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2, 0, 0]}
+     clock period 46: graph [[0, 1, 1, 2], [2, 0, 1, 1], [2, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 46, 'orbs_per_period': 46, 'pattern': [0, 0, 0, 2, 2, 3, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2, 1, 2, 0, 0, 0, 2, 2, 3, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 1, 4, 0, 2, 1, 2, 0, 0, 0, 2]}
+     clock period 47: graph [[0, 0, 1, 2], [2, 0, 2, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 47, 'orbs_per_period': 47, 'pattern': [0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 2, 2, 0, 0, 2]}
+     clock period 48: graph [[0, 0, 1, 2], [1, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 48, 'orbs_per_period': 48, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 2, 2, 0, 0]}
+     clock period 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 5, 'orbs_per_period': 2, 'pattern': [2, 0, 0, 0, 0]}
+     clock period 50: graph [[0, 0, 1, 2], [2, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 50, 'orbs_per_period': 50, 'pattern': [0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 2, 2]}
+     clock period 52: graph [[0, 1, 1, 2], [2, 0, 1, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 52, 'orbs_per_period': 52, 'pattern': [0, 0, 0, 2, 1, 4, 0, 2, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 2, 1, 2, 0, 0, 0, 2, 2, 2, 1, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 3, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2]}
+     clock period 54: graph [[0, 1, 2, 2], [2, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 54, 'orbs_per_period': 54, 'pattern': [4, 2, 0, 0, 2, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 2, 4, 0, 0, 2, 2, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2]}
+     clock period 55: graph [[0, 1, 2, 2], [2, 0, 2, 2], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 55, 'orbs_per_period': 55, 'pattern': [0, 2, 1, 2, 2, 1, 0, 2, 2, 0, 2, 1, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 3, 2, 0, 0, 2, 1, 4, 0, 0, 2, 1, 2, 0, 0, 0, 0, 2, 2, 1, 2, 0, 0, 0, 0, 2, 1, 4, 1, 2, 0, 0, 0]}
+     clock period 58: graph [[0, 0, 1, 2], [2, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 58, 'orbs_per_period': 58, 'pattern': [0, 0, 2, 2, 4, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 6, 'orbs_per_period': 6, 'pattern': [0, 2, 2, 0, 2, 0]}
+     clock period 7: graph [[0, 0, 0, 0], [0, 0, 1, 1], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 7, 'orbs_per_period': 5, 'pattern': [1, 0, 2, 0, 0, 0, 2]}
+     clock period 8: graph [[0, 0, 0, 0], [0, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 8, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 9: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 9, 'orbs_per_period': 8, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     counter every 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 2, 'out_per_count': 2}
+     counter every 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 3, 'out_per_count': 2}
+     counter every 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 4, 'out_per_count': 2}
+     counter every 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 5, 'out_per_count': 2}
+     counter every 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 6, 'out_per_count': 2}
+     counter every 7: graph [[0, 0, 0, 0], [0, 0, 2, 1], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 7, 'out_per_count': 1}
+     counter every 8: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 8, 'out_per_count': 2}
+     gate OR: graph [[0, 0, 0, 0], [0, 0, 0, 1], [0, 0, 0, 1]] {'inputs': {'A': 1, 'B': 2}, 'pulse': 1}
+
+== rules no-pushback-keep {'pushback': False, 'keep_excess': True}
+   time: 88.6 s wall; cpu by protocol {'single_input': 30.6, 'gates': 77.4, 'not': 54.4, 'power_signal': 93.4, 'memory': 55.5, 'counter': 25.4}
+   behaviour classes (single input, 5 schedules): 10,529
+   hits (one graph with one choice of input nodes and pulse size) and distinct behaviours:
+   amplifier: 40,213 hits, 328 distinct behaviours
+   clock: 169,878 hits, 3,811 distinct behaviours
+   counter: 112,181 hits, 92 distinct behaviours
+   gate OR: 112,189 hits, 4 distinct behaviours
+   biggest classes:
+      22,140  steady: dead; every2: dead; every3: dead; every4: dead; pulse4: dead   (e.g. graph 0, input node 0)
+      12,856  steady: cycle 1; every2: cycle 0 1; every3: cycle 0 0 1; every4: cycle 0 0 0 1; pulse4: cycle 0   (e.g. graph 1, input node 2)
+      12,440  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: cycle 0   (e.g. graph 2, input node 2)
+       9,957  steady: no-repeat; every2: no-repeat; every3: no-repeat; every4: no-repeat; pulse4: dead   (e.g. graph 746, input node 2)
+       5,350  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 260, input node 2)
+       3,786  steady: no-repeat; every2: no-repeat; every3: no-repeat; every4: no-repeat; pulse4: cycle 0   (e.g. graph 327, input node 1)
+       3,361  steady: no-repeat; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 260, input node 1)
+       2,353  steady: cycle 1; every2: cycle 0 0 1 1; every3: cycle 0 0 0 0 1 1; every4: cycle 0 0 0 0 0 0 1 1; pulse4: cycle 0   (e.g. graph 91, input node 2)
+   smallest example of each kind (fewest total weight):
+     amplifier: graph [[0, 0, 0, 0], [0, 0, 2, 0], [0, 0, 1, 2]] {'gain': 2.0, 'inputs': {'P': 1, 'A': 2}, 'pulse': 1, 'power_period': 2, 'falls_back_shifted': False}
+     clock period 10: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 10, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 11: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 11, 'orbs_per_period': 10, 'pattern': [0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 12: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 12, 'orbs_per_period': 10, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0]}
+     clock period 13: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 13, 'orbs_per_period': 12, 'pattern': [0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 14: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 14, 'orbs_per_period': 12, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0]}
+     clock period 15: graph [[0, 0, 0, 0], [1, 0, 0, 2], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 15, 'orbs_per_period': 10, 'pattern': [2, 0, 0, 0, 0, 2, 2, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 16: graph [[0, 0, 0, 0], [1, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 16, 'orbs_per_period': 10, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 17: graph [[0, 0, 1, 1], [1, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 17, 'orbs_per_period': 17, 'pattern': [1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 2, 1, 0, 1, 0, 1, 2]}
+     clock period 18: graph [[0, 0, 0, 2], [1, 0, 2, 0], [2, 0, 0, 1]] {'inputs': {'In': 1}, 'period': 18, 'orbs_per_period': 18, 'pattern': [2, 0, 2, 0, 0, 1, 2, 0, 3, 2, 0, 0, 0, 0, 3, 2, 0, 1]}
+     clock period 19: graph [[0, 0, 0, 0], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 19, 'orbs_per_period': 12, 'pattern': [2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0]}
+     clock period 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'period': 2, 'orbs_per_period': 2, 'pattern': [0, 2]}
+     clock period 20: graph [[0, 0, 0, 2], [1, 0, 2, 0], [2, 1, 0, 1]] {'inputs': {'In': 2}, 'period': 20, 'orbs_per_period': 20, 'pattern': [2, 0, 0, 1, 2, 0, 0, 1, 2, 1, 2, 0, 0, 1, 2, 0, 0, 1, 2, 3]}
+     clock period 21: graph [[0, 0, 1, 2], [0, 0, 1, 2], [0, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 21, 'orbs_per_period': 21, 'pattern': [0, 2, 1, 2, 2, 0, 0, 2, 1, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 2, 0]}
+     clock period 22: graph [[0, 0, 0, 2], [1, 0, 1, 2], [2, 1, 0, 0]] {'inputs': {'In': 1}, 'period': 22, 'orbs_per_period': 22, 'pattern': [0, 0, 2, 2, 2, 2, 0, 0, 0, 2, 2, 0, 0, 2, 0, 2, 2, 2, 0, 0, 2, 0]}
+     clock period 23: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 23, 'orbs_per_period': 23, 'pattern': [2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1]}
+     clock period 24: graph [[0, 0, 0, 2], [1, 0, 1, 2], [2, 0, 0, 1]] {'inputs': {'In': 1}, 'period': 24, 'orbs_per_period': 24, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 3, 2, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 1, 2, 0, 2]}
+     clock period 25: graph [[0, 0, 1, 2], [1, 0, 0, 2], [0, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 25, 'orbs_per_period': 25, 'pattern': [2, 0, 0, 2, 1, 2, 2, 0, 2, 0, 0, 2, 1, 2, 2, 0, 2, 0, 0, 2, 1, 0, 2, 0, 0]}
+     clock period 26: graph [[0, 0, 1, 2], [1, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 26, 'orbs_per_period': 26, 'pattern': [0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 2, 0, 0, 2, 2, 0, 2]}
+     clock period 27: graph [[0, 0, 1, 2], [0, 0, 1, 2], [1, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 27, 'orbs_per_period': 27, 'pattern': [0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 0, 2, 0, 0, 2, 1, 4, 0, 0, 2, 0]}
+     clock period 28: graph [[0, 0, 0, 2], [1, 0, 1, 2], [1, 2, 0, 1]] {'inputs': {'In': 1}, 'period': 28, 'orbs_per_period': 28, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 3, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 1, 4, 0, 0, 0, 2]}
+     clock period 29: graph [[0, 0, 1, 2], [1, 0, 0, 2], [2, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 29, 'orbs_per_period': 29, 'pattern': [0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2]}
+     clock period 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 3, 'orbs_per_period': 2, 'pattern': [0, 2, 0]}
+     clock period 30: graph [[0, 0, 0, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 30, 'orbs_per_period': 30, 'pattern': [0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 4, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2]}
+     clock period 31: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 31, 'orbs_per_period': 31, 'pattern': [1, 4, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 32: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 32, 'orbs_per_period': 32, 'pattern': [0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0]}
+     clock period 33: graph [[0, 0, 1, 2], [0, 0, 1, 2], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 33, 'orbs_per_period': 33, 'pattern': [2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 0]}
+     clock period 34: graph [[0, 0, 1, 2], [1, 0, 0, 2], [0, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 34, 'orbs_per_period': 34, 'pattern': [0, 2, 0, 0, 2, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 2, 0]}
+     clock period 35: graph [[0, 0, 1, 2], [1, 0, 1, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 35, 'orbs_per_period': 35, 'pattern': [2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 36: graph [[0, 0, 0, 2], [1, 0, 1, 2], [2, 2, 0, 1]] {'inputs': {'In': 1}, 'period': 36, 'orbs_per_period': 36, 'pattern': [0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 3, 4, 0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 1, 4, 2, 0, 0, 2, 0, 0]}
+     clock period 37: graph [[0, 0, 1, 2], [1, 0, 0, 2], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 37, 'orbs_per_period': 37, 'pattern': [2, 1, 4, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 38: graph [[0, 0, 0, 2], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 38, 'orbs_per_period': 38, 'pattern': [2, 0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 4, 2, 2, 0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0]}
+     clock period 39: graph [[0, 0, 1, 2], [2, 0, 1, 1], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 39, 'orbs_per_period': 39, 'pattern': [0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2]}
+     clock period 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 4, 'orbs_per_period': 2, 'pattern': [0, 0, 0, 2]}
+     clock period 40: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 40, 'orbs_per_period': 40, 'pattern': [0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0]}
+     clock period 41: graph [[0, 0, 1, 2], [1, 0, 2, 2], [1, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 41, 'orbs_per_period': 41, 'pattern': [1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 42: graph [[0, 0, 1, 2], [2, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 42, 'orbs_per_period': 42, 'pattern': [2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 43: graph [[0, 0, 1, 2], [1, 0, 2, 2], [2, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 43, 'orbs_per_period': 43, 'pattern': [2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 44: graph [[0, 0, 1, 2], [1, 0, 1, 2], [2, 2, 0, 1]] {'inputs': {'In': 1}, 'period': 44, 'orbs_per_period': 44, 'pattern': [0, 2, 0, 0, 0, 2, 2, 1, 2, 2, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2, 2, 0, 0, 2, 0, 0, 0, 2, 1, 4, 0, 0, 0, 2, 2, 0, 0, 2, 1, 4, 0, 0]}
+     clock period 45: graph [[0, 0, 1, 2], [1, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 45, 'orbs_per_period': 45, 'pattern': [0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 2, 2, 0, 2]}
+     clock period 46: graph [[0, 0, 0, 2], [1, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 46, 'orbs_per_period': 46, 'pattern': [2, 2, 0, 0, 0, 2, 2, 2, 0, 2, 2, 0, 0, 0, 2, 0, 0, 0, 0, 2, 4, 2, 0, 2, 0, 0, 0, 0, 2, 4, 2, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0, 2, 2, 2, 0]}
+     clock period 47: graph [[0, 0, 1, 2], [2, 0, 1, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 47, 'orbs_per_period': 47, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 2, 0, 0, 2, 2, 2]}
+     clock period 48: graph [[0, 0, 1, 2], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 48, 'orbs_per_period': 48, 'pattern': [2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 49: graph [[0, 0, 1, 2], [2, 0, 2, 1], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 49, 'orbs_per_period': 49, 'pattern': [1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 3, 2, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 3, 2, 0, 2]}
+     clock period 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 5, 'orbs_per_period': 2, 'pattern': [2, 0, 0, 0, 0]}
+     clock period 50: graph [[0, 0, 1, 2], [1, 0, 2, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 50, 'orbs_per_period': 50, 'pattern': [2, 0, 0, 0, 0, 2, 4, 0, 0, 0, 2, 4, 0, 0, 0, 2, 2, 2, 0, 0, 2, 2, 0, 0, 0, 2, 2, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 0, 0, 2, 2, 2, 0, 0, 2, 2, 2, 0, 0]}
+     clock period 51: graph [[0, 0, 1, 2], [1, 0, 2, 2], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 51, 'orbs_per_period': 51, 'pattern': [0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 0]}
+     clock period 52: graph [[0, 0, 1, 2], [2, 0, 2, 2], [2, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 52, 'orbs_per_period': 52, 'pattern': [2, 1, 2, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4]}
+     clock period 53: graph [[0, 1, 1, 2], [1, 0, 2, 2], [2, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 53, 'orbs_per_period': 53, 'pattern': [2, 0, 0, 0, 2, 1, 4, 0, 0, 2, 1, 2, 0, 0, 0, 2, 2, 1, 2, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2, 0, 0, 2, 1, 2, 2, 0, 2, 1, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 1, 2, 0]}
+     clock period 54: graph [[0, 0, 1, 2], [2, 0, 1, 1], [2, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 54, 'orbs_per_period': 54, 'pattern': [0, 1, 2, 0, 0, 1, 2, 3, 2, 0, 0, 1, 0, 0, 0, 1, 2, 2, 3, 0, 0, 1, 2, 0, 0, 1, 2, 2, 1, 2, 0, 1, 2, 0, 0, 1, 0, 0, 0, 1, 4, 3, 0, 0, 0, 1, 2, 0, 0, 1, 4, 1, 2, 0]}
+     clock period 55: graph [[0, 0, 1, 2], [2, 0, 1, 2], [2, 2, 0, 1]] {'inputs': {'In': 0}, 'period': 55, 'orbs_per_period': 55, 'pattern': [2, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4, 2, 0, 2, 0, 0, 2, 1, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 1, 4]}
+     clock period 56: graph [[0, 0, 1, 2], [1, 0, 2, 2], [1, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 56, 'orbs_per_period': 56, 'pattern': [2, 4, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 57: graph [[0, 0, 1, 2], [2, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 57, 'orbs_per_period': 57, 'pattern': [0, 0, 2, 2, 3, 2, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 58: graph [[0, 0, 1, 2], [2, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 58, 'orbs_per_period': 58, 'pattern': [0, 0, 2, 2, 4, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 6, 'orbs_per_period': 6, 'pattern': [0, 2, 2, 0, 2, 0]}
+     clock period 60: graph [[0, 0, 1, 2], [2, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 60, 'orbs_per_period': 60, 'pattern': [0, 2, 2, 4, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0]}
+     clock period 61: graph [[0, 1, 2, 1], [1, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 61, 'orbs_per_period': 61, 'pattern': [0, 0, 0, 1, 4, 1, 0, 0, 1, 2, 1, 2, 2, 1, 0, 1, 0, 0, 0, 1, 2, 3, 2, 1, 0, 0, 1, 0, 0, 0, 1, 4, 1, 2, 1, 0, 0, 1, 2, 2, 1, 0, 1, 2, 1, 2, 0, 1, 2, 1, 0, 0, 0, 1, 2, 3, 0, 0, 1, 2, 1]}
+     clock period 62: graph [[0, 0, 2, 2], [2, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 62, 'orbs_per_period': 62, 'pattern': [2, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 2, 2, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 0]}
+     clock period 63: graph [[0, 1, 1, 2], [1, 0, 2, 2], [2, 2, 0, 1]] {'inputs': {'In': 2}, 'period': 63, 'orbs_per_period': 63, 'pattern': [4, 1, 0, 0, 0, 0, 1, 4, 1, 2, 2, 1, 0, 0, 0, 1, 2, 2, 1, 2, 0, 1, 2, 0, 1, 2, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1, 4, 1, 0, 0, 0, 0, 1, 4, 1, 2, 0, 0, 1, 2, 0, 1, 2, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1]}
+     clock period 64: graph [[0, 0, 1, 2], [2, 0, 2, 1], [2, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 64, 'orbs_per_period': 64, 'pattern': [2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 2, 0, 0, 2, 2, 2, 0, 2, 0, 0]}
+     clock period 7: graph [[0, 0, 0, 0], [0, 0, 1, 1], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 7, 'orbs_per_period': 6, 'pattern': [2, 1, 1, 0, 1, 0, 1]}
+     clock period 8: graph [[0, 0, 0, 0], [0, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 8, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 9: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 9, 'orbs_per_period': 8, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     counter every 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 2, 'out_per_count': 2}
+     counter every 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 3, 'out_per_count': 2}
+     counter every 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 4, 'out_per_count': 2}
+     counter every 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 5, 'out_per_count': 2}
+     counter every 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 6, 'out_per_count': 2}
+     counter every 7: graph [[0, 0, 0, 0], [0, 0, 2, 1], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 7, 'out_per_count': 1}
+     counter every 8: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 8, 'out_per_count': 2}
+     gate OR: graph [[0, 0, 0, 0], [0, 0, 0, 1], [0, 0, 0, 1]] {'inputs': {'A': 1, 'B': 2}, 'pulse': 1}
+
+== rules no-pushback-spill {'pushback': False, 'keep_excess': False}
+   time: 107.0 s wall; cpu by protocol {'single_input': 37.3, 'gates': 86.5, 'not': 64.8, 'power_signal': 128.8, 'memory': 64.0, 'counter': 31.1}
+   behaviour classes (single input, 5 schedules): 11,560
+   hits (one graph with one choice of input nodes and pulse size) and distinct behaviours:
+   amplifier: 7,202 hits, 189 distinct behaviours
+   clock: 233,311 hits, 3,058 distinct behaviours
+   counter: 251,178 hits, 128 distinct behaviours
+   gate OR: 93,942 hits, 4 distinct behaviours
+   biggest classes:
+      22,140  steady: dead; every2: dead; every3: dead; every4: dead; pulse4: dead   (e.g. graph 0, input node 0)
+      11,126  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: cycle 0   (e.g. graph 2, input node 2)
+      10,296  steady: cycle 1; every2: cycle 0 1; every3: cycle 0 0 1; every4: cycle 0 0 0 1; pulse4: cycle 0   (e.g. graph 1, input node 2)
+       2,852  steady: cycle 0 2; every2: cycle 0 0 0 2; every3: cycle 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 171, input node 2)
+       2,528  steady: cycle 0 0 2; every2: cycle 0 0 0 0 0 2; every3: cycle 0 0 0 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 17, input node 2)
+       2,190  steady: cycle 0 1; every2: cycle 0 0 0 1; every3: cycle 0 0 0 0 0 1; every4: cycle 0 0 0 0 0 0 0 1; pulse4: cycle 0   (e.g. graph 10, input node 2)
+       1,771  steady: cycle 0 1; every2: cycle 0 0 0 1; every3: cycle 0 0 0 0 0 1; every4: cycle 0 0 0 0 0 0 0 1; pulse4: dead   (e.g. graph 268, input node 2)
+       1,651  steady: cycle 0 0 0 2; every2: cycle 0 0 0 0 0 0 0 2; every3: cycle 0 0 0 0 0 0 0 0 0 0 0 2; every4: cycle 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2; pulse4: dead   (e.g. graph 23, input node 2)
+   smallest example of each kind (fewest total weight):
+     amplifier: graph [[0, 0, 1, 1], [0, 0, 1, 2], [0, 2, 0, 0]] {'gain': 2.0, 'inputs': {'P': 0, 'A': 1}, 'pulse': 1, 'power_period': 6, 'falls_back_shifted': True}
+     clock period 10: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 10, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 11: graph [[0, 0, 0, 0], [0, 0, 1, 2], [0, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 11, 'orbs_per_period': 10, 'pattern': [0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 12: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 12, 'orbs_per_period': 10, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0]}
+     clock period 13: graph [[0, 0, 0, 0], [0, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 13, 'orbs_per_period': 7, 'pattern': [0, 0, 2, 1, 0, 2, 0, 0, 0, 0, 2, 0, 0]}
+     clock period 14: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 14, 'orbs_per_period': 12, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0]}
+     clock period 15: graph [[0, 0, 0, 0], [1, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 15, 'orbs_per_period': 8, 'pattern': [2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 16: graph [[0, 0, 0, 0], [1, 0, 1, 2], [2, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 16, 'orbs_per_period': 10, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 17: graph [[0, 0, 1, 1], [1, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 17, 'orbs_per_period': 17, 'pattern': [1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 2, 1, 0, 1, 0, 1, 2]}
+     clock period 18: graph [[0, 0, 0, 2], [0, 0, 1, 2], [1, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 18, 'orbs_per_period': 18, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 19: graph [[0, 0, 0, 0], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 19, 'orbs_per_period': 12, 'pattern': [2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0]}
+     clock period 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'period': 2, 'orbs_per_period': 2, 'pattern': [0, 2]}
+     clock period 20: graph [[0, 0, 0, 0], [2, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 20, 'orbs_per_period': 10, 'pattern': [2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0]}
+     clock period 21: graph [[0, 0, 1, 2], [0, 0, 1, 2], [1, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 21, 'orbs_per_period': 21, 'pattern': [0, 0, 2, 1, 4, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2]}
+     clock period 22: graph [[0, 0, 0, 2], [0, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 22, 'orbs_per_period': 22, 'pattern': [0, 0, 2, 2, 4, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 23: graph [[0, 0, 1, 1], [1, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 23, 'orbs_per_period': 20, 'pattern': [0, 1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1]}
+     clock period 24: graph [[0, 0, 1, 2], [0, 0, 1, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 24, 'orbs_per_period': 24, 'pattern': [0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0]}
+     clock period 25: graph [[0, 0, 1, 1], [0, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 25, 'orbs_per_period': 23, 'pattern': [2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 26: graph [[0, 0, 1, 1], [0, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 26, 'orbs_per_period': 20, 'pattern': [0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 2, 0, 1, 0, 1, 2, 1]}
+     clock period 27: graph [[0, 0, 1, 2], [1, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 27, 'orbs_per_period': 26, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 28: graph [[0, 0, 0, 2], [1, 0, 1, 2], [1, 2, 0, 1]] {'inputs': {'In': 1}, 'period': 28, 'orbs_per_period': 28, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2, 3, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 1, 4, 0, 0, 0, 2]}
+     clock period 29: graph [[0, 0, 1, 1], [1, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 29, 'orbs_per_period': 23, 'pattern': [0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 3, 1, 0, 1]}
+     clock period 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 3, 'orbs_per_period': 2, 'pattern': [0, 2, 0]}
+     clock period 30: graph [[0, 0, 0, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 30, 'orbs_per_period': 30, 'pattern': [0, 0, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 4, 0, 2, 2, 0, 0, 2, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2]}
+     clock period 31: graph [[0, 0, 1, 1], [2, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 31, 'orbs_per_period': 26, 'pattern': [3, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2]}
+     clock period 32: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 32, 'orbs_per_period': 32, 'pattern': [0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0]}
+     clock period 33: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 1}, 'period': 33, 'orbs_per_period': 32, 'pattern': [0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0]}
+     clock period 34: graph [[0, 0, 1, 2], [1, 0, 2, 2], [1, 1, 0, 1]] {'inputs': {'In': 0}, 'period': 34, 'orbs_per_period': 33, 'pattern': [0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 4, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2, 0, 0, 2, 1, 2, 0, 0, 2]}
+     clock period 35: graph [[0, 0, 1, 1], [2, 0, 2, 0], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 35, 'orbs_per_period': 26, 'pattern': [1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0]}
+     clock period 36: graph [[0, 0, 1, 2], [1, 0, 0, 2], [0, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 36, 'orbs_per_period': 34, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 37: graph [[0, 0, 1, 1], [2, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 37, 'orbs_per_period': 31, 'pattern': [1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0]}
+     clock period 38: graph [[0, 0, 1, 2], [0, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 38, 'orbs_per_period': 38, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0]}
+     clock period 39: graph [[0, 0, 1, 2], [0, 0, 1, 2], [1, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 39, 'orbs_per_period': 36, 'pattern': [2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0]}
+     clock period 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 4, 'orbs_per_period': 2, 'pattern': [0, 0, 0, 2]}
+     clock period 40: graph [[0, 0, 1, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 40, 'orbs_per_period': 40, 'pattern': [2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     clock period 41: graph [[0, 0, 1, 2], [1, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 41, 'orbs_per_period': 38, 'pattern': [0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 42: graph [[0, 0, 1, 2], [1, 0, 0, 2], [1, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 42, 'orbs_per_period': 40, 'pattern': [0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0]}
+     clock period 43: graph [[0, 0, 1, 1], [2, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 43, 'orbs_per_period': 36, 'pattern': [1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 3, 1, 2, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0]}
+     clock period 44: graph [[0, 0, 1, 2], [1, 0, 2, 2], [2, 2, 0, 2]] {'inputs': {'In': 0}, 'period': 44, 'orbs_per_period': 40, 'pattern': [0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2]}
+     clock period 45: graph [[0, 0, 1, 1], [2, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 45, 'orbs_per_period': 34, 'pattern': [1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 2, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0]}
+     clock period 46: graph [[0, 1, 1, 1], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 46, 'orbs_per_period': 41, 'pattern': [2, 1, 2, 1, 0, 0, 1, 2, 1, 0, 0, 1, 2, 1, 2, 1, 0, 0, 1, 0, 0, 1, 2, 3, 0, 1, 0, 0, 1, 0, 0, 1, 4, 1, 0, 0, 1, 0, 0, 1, 2, 3, 1, 0, 0, 1]}
+     clock period 47: graph [[0, 0, 1, 1], [2, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 47, 'orbs_per_period': 36, 'pattern': [1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 3, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0]}
+     clock period 48: graph [[0, 0, 1, 2], [1, 0, 0, 2], [2, 2, 0, 2]] {'inputs': {'In': 1}, 'period': 48, 'orbs_per_period': 46, 'pattern': [0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 2, 2, 0, 2, 0, 0, 2, 0]}
+     clock period 49: graph [[0, 0, 1, 2], [1, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 49, 'orbs_per_period': 45, 'pattern': [2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 0, 2, 0, 0, 2]}
+     clock period 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'period': 5, 'orbs_per_period': 2, 'pattern': [2, 0, 0, 0, 0]}
+     clock period 50: graph [[0, 0, 1, 2], [0, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 50, 'orbs_per_period': 46, 'pattern': [2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 0, 2, 0, 0]}
+     clock period 51: graph [[0, 0, 1, 2], [2, 0, 1, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 51, 'orbs_per_period': 47, 'pattern': [0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 0]}
+     clock period 52: graph [[0, 0, 1, 2], [1, 0, 1, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 52, 'orbs_per_period': 48, 'pattern': [0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2]}
+     clock period 53: graph [[0, 0, 2, 2], [1, 0, 1, 2], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 53, 'orbs_per_period': 50, 'pattern': [2, 0, 0, 0, 2, 4, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 2, 2, 0, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 2, 2, 0, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0]}
+     clock period 54: graph [[0, 0, 1, 2], [2, 0, 0, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 54, 'orbs_per_period': 50, 'pattern': [0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 4, 2, 0, 0, 2, 0]}
+     clock period 55: graph [[0, 0, 1, 1], [2, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 55, 'orbs_per_period': 42, 'pattern': [1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 1, 0, 1, 0, 1, 0, 1, 0, 1, 2, 3, 1, 0]}
+     clock period 56: graph [[0, 1, 1, 2], [2, 0, 1, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 56, 'orbs_per_period': 54, 'pattern': [0, 0, 0, 2, 0, 0, 0, 2, 1, 4, 0, 2, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 2, 1, 2, 0, 0, 0, 2, 2, 2, 1, 2, 0, 0, 0, 2, 0, 0, 0, 2, 2, 3, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 3, 2]}
+     clock period 58: graph [[0, 0, 1, 2], [2, 0, 2, 2], [1, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 58, 'orbs_per_period': 58, 'pattern': [0, 0, 2, 2, 4, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2]}
+     clock period 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 6, 'orbs_per_period': 6, 'pattern': [0, 2, 2, 0, 2, 0]}
+     clock period 62: graph [[0, 0, 1, 2], [2, 0, 2, 1], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 62, 'orbs_per_period': 57, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 3, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0]}
+     clock period 63: graph [[0, 0, 1, 2], [1, 0, 2, 2], [2, 1, 0, 2]] {'inputs': {'In': 0}, 'period': 63, 'orbs_per_period': 58, 'pattern': [2, 0, 0, 2, 0, 0, 2, 2, 4, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0]}
+     clock period 7: graph [[0, 0, 0, 0], [0, 0, 1, 1], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 7, 'orbs_per_period': 5, 'pattern': [1, 0, 2, 0, 0, 0, 2]}
+     clock period 8: graph [[0, 0, 0, 0], [0, 0, 0, 2], [1, 1, 0, 2]] {'inputs': {'In': 2}, 'period': 8, 'orbs_per_period': 6, 'pattern': [2, 0, 0, 2, 0, 0, 0, 2]}
+     clock period 9: graph [[0, 0, 0, 0], [0, 0, 1, 2], [1, 0, 0, 2]] {'inputs': {'In': 1}, 'period': 9, 'orbs_per_period': 8, 'pattern': [0, 2, 0, 0, 2, 0, 0, 2, 2]}
+     counter every 2: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 2, 'out_per_count': 2}
+     counter every 3: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 1, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 3, 'out_per_count': 2}
+     counter every 4: graph [[0, 0, 0, 0], [0, 0, 0, 0], [0, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 4, 'out_per_count': 2}
+     counter every 5: graph [[0, 0, 0, 0], [0, 0, 0, 0], [1, 2, 0, 2]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 5, 'out_per_count': 2}
+     counter every 6: graph [[0, 0, 0, 0], [0, 0, 0, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 6, 'out_per_count': 2}
+     counter every 7: graph [[0, 0, 0, 0], [0, 0, 2, 1], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 7, 'out_per_count': 1}
+     counter every 8: graph [[0, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 0]] {'inputs': {'In': 2}, 'pulse': 1, 'every': 8, 'out_per_count': 2}
+     gate OR: graph [[0, 0, 0, 0], [0, 0, 0, 1], [0, 0, 0, 1]] {'inputs': {'A': 1, 'B': 2}, 'pulse': 1}
+

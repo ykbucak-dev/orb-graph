@@ -1,0 +1,489 @@
+{
+ "meta": {
+  "format": 1,
+  "about": "The NOT family: the library NOT with its well matched to the clock (1 orb every k ticks on P = 3k), each part checked on its own clock. Made by tools/derive_parts.py.",
+  "library_m": 3
+ },
+ "hits": [
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)",
+    "well matched to P = 12 (node 1: 1 orb every 4 ticks)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12",
+   "clock": 12
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)",
+    "well matched to P = 15 (node 1: 1 orb every 5 ticks)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15",
+   "clock": 15
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)",
+    "well matched to P = 18 (node 1: 1 orb every 6 ticks)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18",
+   "clock": 18
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)",
+    "well matched to P = 21 (node 1: 1 orb every 7 ticks)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21",
+   "clock": 21
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)",
+    "well matched to P = 24 (node 1: 1 orb every 8 ticks)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24",
+   "clock": 24
+  }
+ ]
+}

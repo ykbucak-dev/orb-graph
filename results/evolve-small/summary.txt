@@ -1,0 +1,1438 @@
+Evolutionary search, 2026-11-25: {'targets': 'OR,AND,XOR,A AND NOT B,NOT,memory', 'N': '5,6', 'K': 2, 'rules': 'pushback,no-pushback-keep,no-pushback-spill', 'runs': 3, 'pop': 512, 'gens': 300, 'seed': 0, 'out': 'results/evolve-small', 'quiet': True}
+
+OR           N=5 pushback           hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 11.7 s (7593.4 us/graph)
+OR           N=5 no-pushback-keep   hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 5.8 s (3806.7 us/graph)
+OR           N=5 no-pushback-spill  hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 6.0 s (3888.7 us/graph)
+OR           N=6 pushback           hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 7.6 s (4926.0 us/graph)
+OR           N=6 no-pushback-keep   hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 3.1 s (2001.6 us/graph)
+OR           N=6 no-pushback-spill  hit in 3/3 runs, best scores [1.0, 1.0, 1.0], 1,536 graphs, 2.7 s (1777.0 us/graph)
+AND          N=5 pushback           hit in 0/3 runs, best scores [0.876, 0.876, 0.906], 460,800 graphs, 7.5 s (16.4 us/graph)
+AND          N=5 no-pushback-keep   hit in 0/3 runs, best scores [0.848, 0.849, 0.848], 460,800 graphs, 7.1 s (15.3 us/graph)
+AND          N=5 no-pushback-spill  hit in 0/3 runs, best scores [0.898, 0.903, 0.893], 460,800 graphs, 7.2 s (15.6 us/graph)
+AND          N=6 pushback           hit in 0/3 runs, best scores [0.876, 0.875, 0.876], 460,800 graphs, 9.7 s (21.0 us/graph)
+AND          N=6 no-pushback-keep   hit in 0/3 runs, best scores [0.857, 0.857, 0.848], 460,800 graphs, 8.5 s (18.5 us/graph)
+AND          N=6 no-pushback-spill  hit in 0/3 runs, best scores [0.897, 0.893, 0.897], 460,800 graphs, 7.9 s (17.2 us/graph)
+XOR          N=5 pushback           hit in 0/3 runs, best scores [0.766, 0.766, 0.766], 460,800 graphs, 8.7 s (18.8 us/graph)
+XOR          N=5 no-pushback-keep   hit in 0/3 runs, best scores [0.754, 0.754, 0.754], 460,800 graphs, 6.8 s (14.9 us/graph)
+XOR          N=5 no-pushback-spill  hit in 0/3 runs, best scores [0.936, 0.894, 0.946], 460,800 graphs, 7.1 s (15.5 us/graph)
+XOR          N=6 pushback           hit in 0/3 runs, best scores [0.754, 0.794, 0.764], 460,800 graphs, 8.4 s (18.1 us/graph)
+XOR          N=6 no-pushback-keep   hit in 0/3 runs, best scores [0.754, 0.754, 0.754], 460,800 graphs, 7.3 s (15.8 us/graph)
+XOR          N=6 no-pushback-spill  hit in 0/3 runs, best scores [0.754, 0.903, 0.791], 460,800 graphs, 7.8 s (16.8 us/graph)
+A AND NOT B  N=5 pushback           hit in 0/3 runs, best scores [0.868, 0.866, 0.866], 460,800 graphs, 7.6 s (16.4 us/graph)
+A AND NOT B  N=5 no-pushback-keep   hit in 0/3 runs, best scores [0.833, 0.833, 0.833], 460,800 graphs, 7.3 s (15.9 us/graph)
+A AND NOT B  N=5 no-pushback-spill  hit in 0/3 runs, best scores [0.833, 0.833, 0.833], 460,800 graphs, 7.0 s (15.2 us/graph)
+A AND NOT B  N=6 pushback           hit in 0/3 runs, best scores [0.868, 0.862, 0.875], 460,800 graphs, 9.0 s (19.5 us/graph)
+A AND NOT B  N=6 no-pushback-keep   hit in 0/3 runs, best scores [0.833, 0.833, 0.833], 460,800 graphs, 7.4 s (16.0 us/graph)
+A AND NOT B  N=6 no-pushback-spill  hit in 0/3 runs, best scores [0.833, 0.833, 0.833], 460,800 graphs, 7.7 s (16.7 us/graph)
+NOT          N=5 pushback           hit in 0/3 runs, best scores [0.679, 0.679, 0.714], 460,800 graphs, 7.0 s (15.2 us/graph)
+NOT          N=5 no-pushback-keep   hit in 0/3 runs, best scores [0.69, 0.726, 0.667], 460,800 graphs, 6.2 s (13.4 us/graph)
+NOT          N=5 no-pushback-spill  hit in 0/3 runs, best scores [0.679, 0.714, 0.714], 460,800 graphs, 5.5 s (12.0 us/graph)
+NOT          N=6 pushback           hit in 0/3 runs, best scores [0.702, 0.714, 0.738], 460,800 graphs, 8.5 s (18.5 us/graph)
+NOT          N=6 no-pushback-keep   hit in 0/3 runs, best scores [0.702, 0.738, 0.738], 460,800 graphs, 6.1 s (13.3 us/graph)
+NOT          N=6 no-pushback-spill  hit in 0/3 runs, best scores [0.738, 0.774, 0.738], 460,800 graphs, 6.2 s (13.4 us/graph)
+memory       N=5 pushback           hit in 0/3 runs, best scores [0.931, 0.938, 0.902], 460,800 graphs, 8.1 s (17.5 us/graph)
+memory       N=5 no-pushback-keep   hit in 0/3 runs, best scores [0.895, 0.895, 0.895], 460,800 graphs, 5.6 s (12.1 us/graph)
+memory       N=5 no-pushback-spill  hit in 0/3 runs, best scores [0.916, 0.916, 0.928], 460,800 graphs, 6.6 s (14.3 us/graph)
+memory       N=6 pushback           hit in 0/3 runs, best scores [0.944, 0.895, 0.895], 460,800 graphs, 7.7 s (16.8 us/graph)
+memory       N=6 no-pushback-keep   hit in 0/3 runs, best scores [0.895, 0.895, 0.895], 460,800 graphs, 6.6 s (14.3 us/graph)
+memory       N=6 no-pushback-spill  hit in 0/3 runs, best scores [0.906, 0.906, 0.906], 460,800 graphs, 6.8 s (14.8 us/graph)
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+AND N=5 pushback: score 0.906, pulse 4
+  A (should be silent): 29/29
+  B (should be silent): 13/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [1, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 1, 0, 0, 0], to exit 2
+
+AND N=5 no-pushback-keep: score 0.849, pulse 4
+  A (should be silent): 26/29
+  B (should be silent): 6/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 1, 0, 1, 2], to exit 0
+  node 1: to nodes [0, 0, 2, 0, 1], to exit 2
+  node 2: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+AND N=5 no-pushback-spill: score 0.903, pulse 4
+  A (should be silent): 17/29
+  B (should be silent): 25/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 2, 1], to exit 0
+  node 1: to nodes [1, 0, 0, 0, 2], to exit 0
+  node 2: to nodes [0, 0, 0, 1, 0], to exit 2
+  node 3: to nodes [0, 0, 0, 2, 0], to exit 0
+  node 4: to nodes [0, 1, 1, 1, 0], to exit 0
+
+AND N=6 pushback: score 0.876, pulse 2
+  A (should be silent): 19/29
+  B (should be silent): 18/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 0, 1], to exit 2
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [2, 0, 0, 0, 0, 1], to exit 0
+
+AND N=6 no-pushback-keep: score 0.857, pulse 3
+  A (should be silent): 10/29
+  B (should be silent): 24/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 1, 1, 0, 0], to exit 2
+  node 1: to nodes [1, 0, 2, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 1, 2, 1, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+AND N=6 no-pushback-spill: score 0.897, pulse 4
+  A (should be silent): 15/29
+  B (should be silent): 26/30
+  AB (should answer): 25/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 1, 0, 2, 0], to exit 2
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 2, 2, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 2, 0, 0], to exit 0
+
+XOR N=5 pushback: score 0.766, pulse 3
+  A (should answer): 26/29
+  B (should answer): 29/30
+  AB (should be silent): 5/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 0, 0], to exit 0
+  node 1: to nodes [1, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [1, 1, 2, 0, 1], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 2, 0, 0], to exit 2
+
+XOR N=5 no-pushback-keep: score 0.754, pulse 4
+  A (should answer): 27/29
+  B (should answer): 29/30
+  AB (should be silent): 3/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 1, 2, 1, 0], to exit 2
+  node 2: to nodes [0, 2, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 1, 2], to exit 0
+  node 4: to nodes [1, 0, 2, 0, 0], to exit 0
+
+XOR N=5 no-pushback-spill: score 0.946, pulse 4
+  A (should answer): 26/29
+  B (should answer): 29/30
+  AB (should be silent): 23/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 2, 0], to exit 0
+  node 1: to nodes [2, 0, 0, 2, 0], to exit 0
+  node 2: to nodes [0, 2, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 1, 0, 1, 1], to exit 0
+  node 4: to nodes [0, 0, 0, 2, 0], to exit 1
+
+XOR N=6 pushback: score 0.794, pulse 2
+  A (should answer): 24/29
+  B (should answer): 26/30
+  AB (should be silent): 12/25
+  waits (should be silent): 80/80
+  node 0: to nodes [1, 1, 1, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 2, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 2], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 2, 0], to exit 0
+  node 4: to nodes [1, 0, 0, 2, 0, 0], to exit 2
+  node 5: to nodes [0, 2, 0, 2, 0, 1], to exit 1
+
+XOR N=6 no-pushback-keep: score 0.754, pulse 4
+  A (should answer): 27/29
+  B (should answer): 29/30
+  AB (should be silent): 3/25
+  waits (should be silent): 80/80
+  node 0: to nodes [1, 1, 0, 1, 2, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 2, 2, 0], to exit 0
+  node 2: to nodes [1, 1, 0, 0, 1, 2], to exit 0
+  node 3: to nodes [0, 2, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 2
+  node 5: to nodes [0, 0, 1, 0, 1, 2], to exit 0
+
+XOR N=6 no-pushback-spill: score 0.903, pulse 4
+  A (should answer): 26/29
+  B (should answer): 29/30
+  AB (should be silent): 19/25
+  waits (should be silent): 79/80
+  node 0: to nodes [0, 1, 0, 1, 2, 0], to exit 0
+  node 1: to nodes [1, 0, 2, 0, 2, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 2, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 1, 0, 0], to exit 1
+  node 4: to nodes [2, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 2, 0, 0, 0, 0], to exit 0
+
+A AND NOT B N=5 pushback: score 0.868, pulse 2
+  A (should answer): 26/29
+  B (should be silent): 30/30
+  AB (should be silent): 13/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 2
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 2], to exit 0
+  node 3: to nodes [0, 1, 2, 0, 2], to exit 0
+  node 4: to nodes [0, 0, 0, 1, 1], to exit 0
+
+A AND NOT B N=5 no-pushback-keep: score 0.833, pulse 3
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 2, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 2, 0, 2], to exit 0
+  node 4: to nodes [2, 0, 0, 0, 0], to exit 0
+
+A AND NOT B N=5 no-pushback-spill: score 0.833, pulse 3
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 2, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 2, 0, 2], to exit 0
+  node 4: to nodes [2, 0, 0, 0, 0], to exit 0
+
+A AND NOT B N=6 pushback: score 0.875, pulse 3
+  A (should answer): 26/29
+  B (should be silent): 30/30
+  AB (should be silent): 14/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 1, 0, 2, 0, 1], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 1, 0], to exit 0
+  node 2: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 0, 0, 1], to exit 0
+  node 4: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+A AND NOT B N=6 no-pushback-keep: score 0.833, pulse 4
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 2, 0, 0, 0, 1], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [2, 0, 0, 2, 0, 0], to exit 1
+
+A AND NOT B N=6 no-pushback-spill: score 0.833, pulse 4
+  A (should answer): 29/29
+  B (should be silent): 30/30
+  AB (should be silent): 0/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 2, 0, 0, 0, 1], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [2, 0, 0, 2, 0, 0], to exit 1
+
+NOT N=5 pushback: score 0.714, pulse 3
+  - (should answer): 33/42
+  A (should be silent): 27/42
+  node 0: to nodes [0, 1, 2, 0, 2], to exit 0
+  node 1: to nodes [0, 0, 0, 2, 0], to exit 0
+  node 2: to nodes [2, 1, 2, 1, 0], to exit 2
+  node 3: to nodes [0, 0, 0, 0, 2], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+NOT N=5 no-pushback-keep: score 0.726, pulse 4
+  - (should answer): 24/42
+  A (should be silent): 37/42
+  node 0: to nodes [1, 2, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [1, 2, 0, 2, 2], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 1], to exit 1
+  node 4: to nodes [1, 2, 0, 0, 0], to exit 0
+
+NOT N=5 no-pushback-spill: score 0.714, pulse 2
+  - (should answer): 37/42
+  A (should be silent): 23/42
+  node 0: to nodes [1, 2, 2, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [1, 2, 0, 1, 2], to exit 0
+  node 3: to nodes [0, 1, 0, 1, 1], to exit 2
+  node 4: to nodes [0, 2, 0, 0, 1], to exit 2
+
+NOT N=6 pushback: score 0.738, pulse 2
+  - (should answer): 34/42
+  A (should be silent): 28/42
+  node 0: to nodes [0, 1, 2, 2, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 2, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [2, 1, 0, 2, 1, 1], to exit 1
+  node 4: to nodes [1, 0, 0, 0, 1, 2], to exit 0
+  node 5: to nodes [0, 0, 2, 0, 0, 0], to exit 0
+
+NOT N=6 no-pushback-keep: score 0.738, pulse 4
+  - (should answer): 29/42
+  A (should be silent): 33/42
+  node 0: to nodes [0, 2, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 1, 0, 1, 1, 1], to exit 0
+  node 3: to nodes [1, 1, 0, 0, 1, 1], to exit 0
+  node 4: to nodes [1, 0, 0, 0, 0, 1], to exit 1
+  node 5: to nodes [0, 0, 1, 2, 1, 0], to exit 1
+
+NOT N=6 no-pushback-spill: score 0.774, pulse 3
+  - (should answer): 33/42
+  A (should be silent): 32/42
+  node 0: to nodes [1, 0, 1, 0, 2, 2], to exit 0
+  node 1: to nodes [0, 1, 0, 1, 1, 0], to exit 0
+  node 2: to nodes [0, 1, 0, 0, 1, 0], to exit 2
+  node 3: to nodes [1, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [2, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+
+memory N=5 pushback: score 0.938, pulse 4
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 13/19
+  Rd (should answer): 21/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [2, 0, 0, 2, 1], to exit 0
+  node 3: to nodes [0, 0, 0, 1, 2], to exit 1
+  node 4: to nodes [0, 0, 0, 2, 2], to exit 2
+
+memory N=5 no-pushback-keep: score 0.895, pulse 1
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 10/19
+  Rd (should answer): 20/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 2, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 2], to exit 1
+  node 3: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 2, 0, 0], to exit 0
+
+memory N=5 no-pushback-spill: score 0.928, pulse 4
+  S (should be silent): 23/25
+  R (should be silent): 18/18
+  Rd (should be silent): 13/19
+  Rd (should answer): 21/22
+  waits (should be silent): 82/82
+  node 0: to nodes [0, 1, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 1, 2, 2], to exit 0
+  node 3: to nodes [0, 0, 2, 1, 0], to exit 1
+  node 4: to nodes [2, 0, 0, 1, 0], to exit 2
+
+memory N=6 pushback: score 0.944, pulse 4
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 14/19
+  Rd (should answer): 21/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [2, 1, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [1, 0, 1, 0, 2, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 2, 0, 1], to exit 0
+  node 4: to nodes [0, 2, 0, 0, 0, 1], to exit 2
+  node 5: to nodes [0, 1, 0, 1, 0, 0], to exit 0
+
+memory N=6 no-pushback-keep: score 0.895, pulse 3
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 10/19
+  Rd (should answer): 20/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 2, 0, 2, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 2, 0, 0, 1], to exit 0
+  node 3: to nodes [1, 2, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 2, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 2, 0, 0, 2], to exit 2
+
+memory N=6 no-pushback-spill: score 0.906, pulse 3
+  S (should be silent): 22/25
+  R (should be silent): 18/18
+  Rd (should be silent): 7/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [2, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [1, 0, 0, 0, 1, 1], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 2], to exit 0
+
+Hits (pruned to the smallest weights that still pass):
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 1, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 1, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [1, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 1, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 1, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [1, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 1, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 1, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 1
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [1, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=5 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 pushback pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-keep pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 1, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 1, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 3 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 1: to nodes [1, 0, 0, 0, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+
+OR N=6 no-pushback-spill pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 1: to nodes [0, 0, 0, 1, 0, 0], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 0, 0, 0, 0], to exit 1
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 0, 0, 0, 0, 0], to exit 0

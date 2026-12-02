@@ -1,0 +1,372 @@
+{
+ "meta": {
+  "format": 1,
+  "about": "Fan-out parts from the gain-2 A AND NOT B (hit 4, scaled x3): the splitter (output cut into 3 + 3 on two exits) and the gain-2 buffer (B never wired, checked as copy). Made by tools/derive_fanout.py.",
+  "library_m": 3
+ },
+ "hits": [
+  {
+   "target": "A AND NOT B",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "output cut into 3 + 3 (two exits)"
+   ],
+   "name": "splitter: A AND NOT B #4, output cut into 3 + 3",
+   "outputs": [
+    "A AND NOT B",
+    "A AND NOT B"
+   ]
+  },
+  {
+   "target": "copy",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "B never wired (checked as copy)"
+   ],
+   "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 6 out"
+  },
+  {
+   "target": "copy",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "B never wired (checked as copy)",
+    "output cut into 3 + 3 (two exits)"
+   ],
+   "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3",
+   "outputs": [
+    "copy",
+    "copy"
+   ]
+  }
+ ]
+}

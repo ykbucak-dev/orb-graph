@@ -1,0 +1,291 @@
+Growing search, 2026-11-30: {'targets': 'A AND NOT B,XOR,NOT,AND', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 24, 'seed': 1000, 'pop': 1024, 'gens': 75, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.3, 'well_k': 4, 'out': 'results/grow-base-rate-restarts', 'quiet': True, 'boot': 64, 'not_test': 'quiet', 'no_standard': False, 'clock': 12, 'standard_fresh': 20, 'workers': 4, 'p_cross': 0.5}
+
+A AND NOT B  pushback+fit+inlet hit in 10/24 runs, best scores [0.96, 1.0, 1.0, 0.885, 0.94, 1.0, 1.0, 0.877, 1.0, 0.956, 0.889, 1.0, 1.0, 0.945, 0.887, 0.977, 1.0, 0.869, 0.933, 0.856, 1.0, 0.96, 0.883, 1.0], 1,400,832 graphs, 156.0 s (111.4 us/graph); grew at generations [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+XOR          pushback+fit+inlet hit in 23/24 runs, best scores [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.813, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], 459,776 graphs, 68.0 s (147.8 us/graph); grew at generations [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+NOT          pushback+fit+inlet hit in 10/24 runs, best scores [0.881, 0.881, 0.881, 1.0, 0.94, 1.0, 0.881, 0.726, 0.833, 1.0, 0.714, 0.798, 0.893, 1.0, 0.893, 0.905, 0.881, 1.0, 1.0, 0.726, 1.0, 1.0, 1.0, 1.0], 1,498,112 graphs, 109.1 s (72.8 us/graph); grew at generations [[], [], [], [], [67], [], [73], [], [], [], [71], [], [], [], [68], [63], [], [], [], [74], [], [], [], []]
+AND          pushback+fit+inlet hit in 19/24 runs, best scores [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.994, 0.914, 1.0, 1.0, 1.0, 0.928, 1.0, 1.0, 1.0, 1.0, 1.0, 0.91, 1.0, 1.0, 0.972, 1.0, 1.0, 1.0], 879,616 graphs, 105.9 s (120.4 us/graph); grew at generations [[], [], [], [], [], [], [], [], [], [], [], [64], [], [], [], [], [], [], [], [], [], [], [], []]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+The signal standard (clock 12; library candidate = output port if needed, scaled to m = 3, gain k if seen; cards in cards.txt):
+hit 0 (A AND NOT B, 3 nodes, m 1): as found misses exactly m out, drain outputs; library candidate (output port, scaled x3, gain 2): READY TO CHAIN, delay 2, cycle 4, clocks that work 4-24
+hit 1 (A AND NOT B, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 4, clocks that work 4-24
+hit 2 (A AND NOT B, 3 nodes, m 2): as found meets all six checks; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole)
+hit 3 (A AND NOT B, 3 nodes, m 1): as found misses exactly m out, drain outputs; library candidate (output port, scaled x3, gain 2): READY TO CHAIN, delay 2, cycle 11, clocks that work 12-24
+hit 4 (A AND NOT B, 3 nodes, m 2): as found misses drain outputs; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole)
+hit 5 (A AND NOT B, 3 nodes, m 1): as found misses right answers, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, clean reset
+hit 6 (A AND NOT B, 3 nodes, m 1): as found misses exactly m out, drain outputs; library candidate (output port, scaled x3, gain 2): READY TO CHAIN, delay 2, cycle 8, clocks that work 4, 8-24
+hit 7 (A AND NOT B, 3 nodes, m 2): as found misses exactly m out, drain outputs; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole)
+hit 8 (A AND NOT B, 3 nodes, m 1): as found misses right answers, exactly m out, in one tick, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, exactly m out, in one tick, clean reset
+hit 9 (A AND NOT B, 3 nodes, m 1): as found misses exactly m out, fixed delay, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, exactly m out, in one tick, fixed delay, clean reset
+hit 10 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, fixed delay, drain outputs; library candidate (output port, scaled x3): misses exactly m out, in one tick, fixed delay
+hit 11 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset (same graph found in runs 1, 3, 4, 5, 9, 13, 14, 15, 16, 19, 22, 23)
+hit 12 (XOR, 3 nodes, m 1): as found meets all six checks; library candidate (scaled x3): READY TO CHAIN, delay 1, cycle 2, clocks that work 2-24
+hit 13 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset
+hit 14 (XOR, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 4, cycle 8, clocks that work 8, 12, 16, 20, 24
+hit 15 (XOR, 3 nodes, m 1): as found meets all six checks; library candidate (scaled x3): READY TO CHAIN, delay 1, cycle 9, clocks that work 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24
+hit 16 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset
+hit 17 (XOR, 3 nodes, m 1): as found meets all six checks; library candidate (scaled x3): READY TO CHAIN, delay 1, cycle 5, clocks that work 5-24
+hit 18 (XOR, 3 nodes, m 1): as found meets all six checks; library candidate (scaled x3): READY TO CHAIN, delay 1, cycle 3, clocks that work 3-24
+hit 19 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset (same graph found in runs 11, 17)
+hit 20 (XOR, 3 nodes, m 1): as found misses fixed delay, drain outputs; library candidate (output port, scaled x3): misses fixed delay
+hit 21 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset (same graph found in runs 14, 22)
+hit 22 (XOR, 3 nodes, m 2): as found misses exactly m out, in one tick, clean reset; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole) (same graph found in runs 18, 21)
+hit 23 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, exactly m out, in one tick, fixed delay, clean reset
+hit 24 (XOR, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset; library candidate (scaled x3): misses exactly m out, in one tick, clean reset
+hit 25 (NOT, 2 nodes, m 2): as found misses right answers, exactly m out, in one tick, drain outputs; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole); NOT recipe: PASSES, delay 1, settle 10, clocks that work 12 (same graph found in runs 3, 5, 13, 17, 18, 20, 21, 23)
+hit 26 (NOT, 2 nodes, m 2): as found misses exactly m out, in one tick, fixed delay, clean reset, drain outputs; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole); NOT recipe: misses right answers, fixed delay, clean reset (same graph found in runs 9, 20)
+hit 27 (NOT, 2 nodes, m 2): as found misses right answers, exactly m out, in one tick, fixed delay, drain outputs; no library candidate: m = 2 can't be scaled to m = 3 (3 / 2 isn't whole); NOT recipe: misses right answers, fixed delay, clean reset
+hit 28 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 11, clocks that work 12, 15, 18, 21, 24
+hit 29 (AND, 3 nodes, m 1): as found misses exactly m out, in one tick, drain outputs; library candidate (output port, scaled x3): misses exactly m out, in one tick
+hit 30 (AND, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset, drain outputs; library candidate (output port, scaled x3): misses exactly m out, in one tick, clean reset
+hit 31 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 6, clocks that work 3, 6-24
+hit 32 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 11, clocks that work 12, 15, 18, 21, 24 (same graph found in runs 4, 8)
+hit 33 (AND, 3 nodes, m 1): as found misses fixed delay, clean reset, drain outputs; library candidate (output port, scaled x3): misses fixed delay, clean reset
+hit 34 (AND, 3 nodes, m 1): as found misses exactly m out, in one tick, drain outputs; library candidate (output port, scaled x3): misses exactly m out, in one tick
+hit 35 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 4, clocks that work 4-24
+hit 36 (AND, 3 nodes, m 1): as found misses right answers, exactly m out, in one tick, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, exactly m out, in one tick, clean reset
+hit 37 (AND, 3 nodes, m 1): as found misses exactly m out, drain outputs; library candidate (output port, scaled x3, gain 2): READY TO CHAIN, delay 3, cycle 8, clocks that work 8-24
+hit 38 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 10, clocks that work 10-24
+hit 39 (AND, 3 nodes, m 1): as found misses exactly m out, in one tick, clean reset, drain outputs; library candidate (output port, scaled x3): misses exactly m out, in one tick, clean reset
+hit 40 (AND, 3 nodes, m 1): as found misses clean reset, drain outputs; library candidate (output port, scaled x3): misses clean reset
+hit 41 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 10, clocks that work 4, 8, 12, 16, 20, 24
+hit 42 (AND, 3 nodes, m 1): as found misses fixed delay, clean reset, drain outputs; library candidate (output port, scaled x3): misses fixed delay, clean reset
+hit 43 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 8, clocks that work 4, 8-24
+hit 44 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 10, clocks that work 4, 8, 12, 16, 20, 24
+hit 45 (AND, 3 nodes, m 1): as found misses right answers, exactly m out, in one tick, fixed delay, clean reset, drain outputs; library candidate (output port, scaled x3): misses right answers, exactly m out, in one tick, fixed delay, clean reset
+18 of 46 hits are ready to chain (their library candidate meets the standard at m = 3); 5 meet the six checks as found
+NOT recipe (its own attempt, not counted above): 1 of 3 NOT hits pass
+A AND NOT B pushback+fit+inlet: 4 of 24 runs gave a part ready to chain (10 distinct hits)
+XOR pushback+fit+inlet: 4 of 24 runs gave a part ready to chain (15 distinct hits)
+NOT pushback+fit+inlet: 0 of 24 runs gave a part ready to chain (3 distinct hits); 8 of 24 gave a NOT that passes with the NOT recipe
+AND pushback+fit+inlet: 10 of 24 runs gave a part ready to chain (18 distinct hits)
+
+Hits (pruned to the smallest weights that still pass):
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'exit', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'sender', 'sender']
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 0], to exit 0, rears ['sender', 'exit', 'sender']
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'node 2', 'sender'], well 1 orb every 1 tick
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 2) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'drain'], well 2 orbs every 1 tick
+  node 1: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'drain']
+  node 2: to nodes [0, 0, 0], to exit 2, rears ['sender', 'sender', 'sender'], well 2 orbs every 1 tick
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'exit', 'sender'], well 2 orbs every 3 ticks
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 0], to exit 0, rears ['sender', 'exit', 'sender']
+  node 1: to nodes [0, 2, 2], to exit 0, rears ['sender', 'node 2', 'sender'], well 2 orbs every 1 tick
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=False boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'drain', 'sender'], well 2 orbs every 3 ticks
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['drain', 'exit', 'sender'], well 1 orb every 1 tick
+  node 2: to nodes [2, 1, 0], to exit 0, rears ['sender', 'drain', 'sender'], well 2 orbs every 2 ticks
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'exit', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['node 1', 'sender', 'sender'], well 2 orbs every 4 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 1], to exit 0, rears ['sender', 'exit', 'sender']
+  node 1: to nodes [0, 2, 0], to exit 0, rears ['sender', 'node 2', 'sender'], well 1 orb every 4 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=False boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 1, 0], to exit 0, rears ['exit', 'drain', 'sender']
+  node 1: to nodes [2, 0, 1], to exit 0, rears ['node 0', 'sender', 'sender'], well 1 orb every 2 ticks
+  node 2: to nodes [0, 2, 0], to exit 0, rears ['sender', 'drain', 'sender'], well 1 orb every 2 ticks
+
+A AND NOT B N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['drain', 'sender', 'drain'], well 2 orbs every 1 tick
+  node 1: to nodes [2, 0, 1], to exit 0, rears ['node 0', 'sender', 'sender']
+  node 2: to nodes [2, 2, 0], to exit 0, rears ['drain', 'exit', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 1, 2], to exit 0, rears ['node 2', 'sender', 'drain'], well 2 orbs every 1 tick
+  node 1: to nodes [2, 0, 1], to exit 0, rears ['sender', 'sender', 'exit'], well 2 orbs every 1 tick
+  node 2: to nodes [0, 2, 2], to exit 0, rears ['sender', 'sender', 'drain'], well 1 orb every 1 tick
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it uses no wells)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it uses no wells)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 2], to exit 1, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 1) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 0], to exit 0, rears ['sender', 'sender', 'sender'], well 1 orb every 2 ticks
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'exit']
+  node 2: to nodes [2, 0, 0], to exit 0, rears ['drain', 'sender', 'sender'], well 2 orbs every 4 ticks
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 2: to nodes [2, 0, 0], to exit 1, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 3) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'sender', 'drain'], well 2 orbs every 1 tick
+  node 2: to nodes [2, 2, 0], to exit 1, rears ['sender', 'node 0', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 4) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'sender', 'drain'], well 2 orbs every 1 tick
+  node 2: to nodes [1, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 2, 1], to exit 0, rears ['sender', 'sender', 'drain'], well 2 orbs every 2 ticks
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it uses no wells)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 1], to exit 0, rears ['sender', 'exit', 'sender']
+  node 1: to nodes [1, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+  node 2: to nodes [2, 0, 0], to exit 0, rears ['drain', 'sender', 'sender'], well 2 orbs every 4 ticks
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 2], to exit 1, rears ['sender', 'sender', 'sender'], well 2 orbs every 3 ticks
+
+XOR N=3 pushback+fit+inlet pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it uses no wells)
+  node 0: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 0], to exit 2, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [2, 0, 0], to exit 1, rears ['exit', 'sender', 'sender'], well 2 orbs every 3 ticks
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [1, 1, 0], to exit 1, rears ['sender', 'sender', 'sender'], well 2 orbs every 4 ticks
+
+NOT N=2 pushback+fit+inlet pulse 2 inputs {'A': 0} official=True held_out=True boot 64 (orbs out during it: 13) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [2, 0], to exit 0, rears ['drain', 'sender']
+  node 1: to nodes [1, 0], to exit 0, rears ['exit', 'sender'], well 1 orb every 4 ticks
+
+NOT N=2 pushback+fit+inlet pulse 2 inputs {'A': 0} official=True held_out=False boot 64 (orbs out during it: 5) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [2, 0], to exit 0, rears ['drain', 'sender']
+  node 1: to nodes [1, 1], to exit 0, rears ['node 1', 'exit'], well 1 orb every 4 ticks
+
+NOT N=2 pushback+fit+inlet pulse 2 inputs {'A': 0} official=True held_out=False boot 64 (orbs out during it: 7) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2], to exit 0, rears ['sender', 'node 0'], well 1 orb every 4 ticks
+  node 1: to nodes [2, 1], to exit 0, rears ['drain', 'exit'], well 1 orb every 4 ticks
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 1, 0], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+  node 1: to nodes [1, 1, 0], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=False boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [2, 2, 0], to exit 0, rears ['drain', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 1: to nodes [1, 1, 0], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=False boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'exit']
+  node 1: to nodes [1, 0, 2], to exit 0, rears ['sender', 'sender', 'node 2'], well 2 orbs every 4 ticks
+  node 2: to nodes [0, 2, 0], to exit 0, rears ['sender', 'drain', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 1, 0], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['node 2', 'sender', 'sender'], well 2 orbs every 4 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'node 2', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [1, 1, 0], to exit 0, rears ['drain', 'exit', 'sender']
+  node 2: to nodes [2, 2, 0], to exit 0, rears ['sender', 'drain', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 1], to exit 0, rears ['sender', 'drain', 'drain']
+  node 1: to nodes [1, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+  node 2: to nodes [2, 2, 0], to exit 0, rears ['exit', 'sender', 'sender'], well 2 orbs every 4 ticks
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 2 ticks
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'drain', 'node 2'], well 2 orbs every 1 tick
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['drain', 'exit', 'node 2'], well 2 orbs every 1 tick
+  node 2: to nodes [2, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'node 0', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [0, 1, 1], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [2, 0, 0], to exit 0, rears ['drain', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1], to exit 0, rears ['sender', 'node 2', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [1, 1, 2], to exit 0, rears ['sender', 'exit', 'sender'], well 2 orbs every 1 tick
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['sender', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['drain', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 2: to nodes [1, 2, 0], to exit 0, rears ['exit', 'drain', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['node 1', 'sender', 'sender'], well 2 orbs every 4 ticks
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'node 2', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [1, 1, 0], to exit 0, rears ['sender', 'exit', 'sender']
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['sender', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['node 2', 'sender', 'sender'], well 2 orbs every 3 ticks
+  node 2: to nodes [1, 2, 0], to exit 0, rears ['exit', 'drain', 'sender']

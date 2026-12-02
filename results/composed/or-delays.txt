@@ -1,0 +1,98 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay): OR, 17 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 6 (583x); AB: 6 (590x); A: 6 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 7 (all answers right from a gap of 7; wrong at gaps 1-6)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 6; LIBRARY PART (m = 3)
+
+composed OR with delays: XOR wire delay 2, wire out of AND's port delay 0, no relay: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (590 wrong answers, 590 noisy waits)
+  'on' answers: 1174 (each should be 3 orbs); sizes out: 3 orbs (1174x); spread over more than one tick: 590
+  delay of the first orb out: B: 6 (583x); A: 6 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 7 (all answers right from a gap of 7; wrong at gaps 1-6)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: right answers, in one tick, fixed delay
+  note: wrong answers on the clock of 12
+
+composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 6 (583x); AB: 6 (590x); A: 6 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 7 (all answers right from a gap of 7; wrong at gaps 1-6)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 6; LIBRARY PART (m = 3)
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 5 (583x); AB: 5 (590x); A: 5 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 6; wrong at gaps 1-5)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 5; LIBRARY PART (m = 3)
+
+composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay, buffer-to-gate wires delay 0: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 5 (583x); AB: 5 (590x); A: 5 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 6; wrong at gaps 1-5)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 5; LIBRARY PART (m = 3)
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, buffer-to-gate wires delay 0: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 4 (583x); AB: 4 (590x); A: 4 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 4; LIBRARY PART (m = 3)
+
+composed OR with delays: XOR wire delay 0, wire out of AND's port delay 1, no relay, buffer-to-gate wires delay 0: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (590 wrong answers, 590 noisy waits)
+  'on' answers: 1174 (each should be 3 orbs); sizes out: 3 orbs (1174x); spread over more than one tick: 590
+  delay of the first orb out: B: 3 (583x); A: 3 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 6; wrong at gaps 1-5)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: right answers, in one tick, fixed delay
+  note: wrong answers on the clock of 12
+
+composed OR with delays: XOR wire delay 0, wire out of AND's port delay 0, no relay, buffer-to-gate wires delay 0: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (590 wrong answers, 590 noisy waits)
+  'on' answers: 1174 (each should be 3 orbs); sizes out: 3 orbs (1174x); spread over more than one tick: 590
+  delay of the first orb out: B: 3 (583x); A: 3 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: right answers, in one tick, fixed delay
+  note: wrong answers on the clock of 12
+
+5 of 8 parts meet the standard: composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay); composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay; composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay; composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay, buffer-to-gate wires delay 0; composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, buffer-to-gate wires delay 0
+parts passing each check: right answers 5, exactly m out 8, in one tick 5, fixed delay 5, clean reset 8, drain outputs 8
+library parts (all six checks, m = 3): 5 of 8: composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay); composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay; composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay; composed OR with delays: XOR wire delay 2, wire out of AND's port delay 1, no relay, buffer-to-gate wires delay 0; composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, buffer-to-gate wires delay 0
+clock periods (1-24) that work for every library part: 6-24
+inputs taken at rest by every input: 8 of 8 (information only)

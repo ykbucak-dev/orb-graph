@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "rules": "each part's own (pushback+fit+inlet)",
+  "scripts": "official + held-out",
+  "change": "every edge into the output port (last node) gets delay 0, every other delay 1"
+ },
+ "parts": [
+  {
+   "name": "memory cell, output port",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 2,
+    "settle": 4
+   },
+   "after": {
+    "meets": true,
+    "delay": 2,
+    "settle": 4,
+    "failed": []
+   }
+  },
+  {
+   "name": "A AND NOT B grow-wells-small/on #0, output port, scaled x3",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 2,
+    "settle": 6
+   },
+   "after": {
+    "meets": true,
+    "delay": 2,
+    "settle": 6,
+    "failed": []
+   }
+  },
+  {
+   "name": "A AND NOT B grow-wells-small/on #1, output port, scaled x3",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 3,
+    "settle": 9
+   },
+   "after": {
+    "meets": true,
+    "delay": 3,
+    "settle": 9,
+    "failed": []
+   }
+  },
+  {
+   "name": "A AND NOT B grow-wells-small/on #2, output port, scaled x3",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 2,
+    "settle": 4
+   },
+   "after": {
+    "meets": true,
+    "delay": 2,
+    "settle": 4,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": false,
+    "delay": null,
+    "settle": 6
+   },
+   "after": {
+    "meets": false,
+    "delay": null,
+    "settle": 6,
+    "failed": [
+     "right",
+     "exact_m",
+     "one_tick",
+     "fixed_delay"
+    ]
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, well retuned for P = 12",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 8
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 8,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand)",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 10
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 10,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12",
+   "clock": 12,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 10
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 10,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15",
+   "clock": 15,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 12
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 12,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18",
+   "clock": 18,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 14
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 14,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21",
+   "clock": 21,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 16
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 16,
+    "failed": []
+   }
+  },
+  {
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24",
+   "clock": 24,
+   "edges_into_port": [],
+   "before": {
+    "meets": true,
+    "delay": 1,
+    "settle": 18
+   },
+   "after": {
+    "meets": true,
+    "delay": 1,
+    "settle": 18,
+    "failed": []
+   }
+  }
+ ]
+}

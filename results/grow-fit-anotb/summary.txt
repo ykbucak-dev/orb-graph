@@ -1,0 +1,19 @@
+Growing search, 2026-11-26: {'targets': 'A AND NOT B', 'K': 2, 'rules': 'pushback+fit', 'runs': 3, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'out': 'results/grow-fit-anotb', 'quiet': True, 'p_cross': 0.5}
+
+A AND NOT B  pushback+fit       hit in 2/3 runs, best scores [1.0, 1.0, 0.98], 699,392 graphs, 95.8 s (136.9 us/graph); grew at generations [[145], [128, 188], [92, 152, 212, 272]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+Hits (pruned to the smallest weights that still pass):
+
+A AND NOT B N=4 pushback+fit pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 0, 2, 2], to exit 0, rears ['sender', 'sender', 'sender', 'sender']
+  node 1: to nodes [0, 1, 1, 0], to exit 0, rears ['sender', 'drain', 'drain', 'sender']
+  node 2: to nodes [1, 2, 0, 0], to exit 0, rears ['sender', 'drain', 'sender', 'sender']
+  node 3: to nodes [0, 0, 2, 0], to exit 0, rears ['sender', 'sender', 'exit', 'sender']
+
+A AND NOT B N=4 pushback+fit pulse 4 inputs {'A': 0, 'B': 1} official=True held_out=True
+  node 0: to nodes [0, 2, 0, 2], to exit 0, rears ['sender', 'sender', 'sender', 'sender']
+  node 1: to nodes [0, 1, 2, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender']
+  node 2: to nodes [0, 0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender']
+  node 3: to nodes [0, 2, 0, 0], to exit 0, rears ['sender', 'exit', 'sender', 'sender']

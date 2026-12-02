@@ -1,0 +1,39 @@
+format 1
+part "OR by refusal (Kayra's design)"
+function OR
+origin hand-built
+designed "2026-12-02, Kayra's design (README, Orbs spent per operation: an OR with no copies)"
+rules pushback+fit+inlet
+m 3
+label blind-controlled orbs-fed
+meta runs_on_wells false
+
+nodes A B C P
+inputs A B
+# thresholds: A 3, B 3, C 3, P 3 (A and B are Kayra's input ports IA and IB)
+# IA and IB each fire 3 into C (room 3). A lone packet fits: C fires it into the port P, which fires 3
+# to the exit. Two packets together don't fit, so fit refuses both: A's echo goes to P (its rear) and
+# reaches P the same tick C's packet would have; B's drains. No wells: A and B alone spend nothing,
+# A with B spends B's 3 (the floor).
+
+A  3-> C        rear P
+B  3-> C        rear drain
+C  3-> P
+P  3-> exit
+
+card   # written from the checker's card file; edits here are overwritten
+  fingerprint       6dae495df2dd
+  from              results/part-check/refusal-or-cards.json
+  target            OR
+  checks            all six
+  library part      yes
+  m                 3
+  clock             12
+  delay             2
+  settle            3
+  cycle             3
+  clocks that work  3-24
+  inputs at rest    all taken
+  drained           B 0, AB 3, A 0; idle 0 per period
+  rules             pushback+fit+inlet
+  protocol          boot 64, window 12, official + held-out 20 + 100 fresh (waits up to 99, seed 9000), pipelined reading

@@ -1,0 +1,25 @@
+Growing search, 2026-11-26: {'targets': 'NOT', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.3, 'well_k': 4, 'out': 'results/grow-wells-boot/not-on', 'quiet': True, 'boot': 64, 'p_cross': 0.5}
+
+NOT          pushback+fit+inlet hit in 3/6 runs, best scores [1.0, 0.881, 0.929, 1.0, 1.0, 0.94], 1,505,280 graphs, 116.9 s (77.6 us/graph); grew at generations [[], [91, 164, 224, 284], [88, 148, 269], [89, 179, 258], [69], [173, 257]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+Hits (pruned to the smallest weights that still pass):
+
+NOT N=3 pushback+fit+inlet pulse 2 inputs {'P': 0, 'A': 1} official=True held_out=True boot 64 (orbs out during it: 16) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 1, 0], to exit 0, rears ['sender', 'exit', 'sender'], well 1 orb every 2 ticks
+  node 1: to nodes [1, 0, 2], to exit 0, rears ['node 0', 'sender', 'drain'], well 2 orbs every 4 ticks
+  node 2: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0'], well 1 orb every 4 ticks
+
+NOT N=5 pushback+fit+inlet pulse 1 inputs {'P': 0, 'A': 1} official=True held_out=False boot 64 (orbs out during it: 5) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 2, 1, 1, 2], to exit 0, rears ['sender', 'sender', 'drain', 'sender', 'sender']
+  node 1: to nodes [2, 0, 2, 0, 0], to exit 0, rears ['node 4', 'sender', 'drain', 'sender', 'sender'], well 1 orb every 4 ticks
+  node 2: to nodes [1, 1, 2, 2, 0], to exit 0, rears ['node 2', 'exit', 'sender', 'sender', 'sender'], well 1 orb every 1 tick
+  node 3: to nodes [0, 0, 0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender']
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender']
+
+NOT N=4 pushback+fit+inlet pulse 1 inputs {'P': 0, 'A': 1} official=True held_out=False boot 64 (orbs out during it: 52) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender']
+  node 1: to nodes [1, 1, 0, 0], to exit 1, rears ['drain', 'drain', 'sender', 'sender'], well 2 orbs every 1 tick
+  node 2: to nodes [0, 2, 0, 1], to exit 0, rears ['sender', 'drain', 'sender', 'sender']
+  node 3: to nodes [1, 1, 1, 0], to exit 0, rears ['drain', 'drain', 'sender', 'sender']

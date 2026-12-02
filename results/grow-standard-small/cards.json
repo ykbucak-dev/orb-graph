@@ -1,0 +1,3272 @@
+[
+ {
+  "name": "A AND NOT B grow-standard-small #0",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 0
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "7b9b160ef1cb",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #0, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 0
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "2908f0aff0e7",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 0,
+   "name": "A AND NOT B grow-standard-small #0",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #1",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 1
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "b4f6759fedb9",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #1, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 1
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "0a1c72a68590",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 1,
+   "name": "A AND NOT B grow-standard-small #1",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #2",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 2
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 66,
+    "2": 143
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "443a09a07ac3",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #2, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 2
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 66,
+    "6": 143
+   },
+   "AB": {
+    "6": 212
+   },
+   "A": {
+    "6": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "b5110e8cb1ae",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 2,
+   "name": "A AND NOT B grow-standard-small #2",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-standard-small #3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 3
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "2": 209
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "214750a524d0",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #4",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 4
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "a1deaaae6f9e",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #4, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 4
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "5ce26ae0cf72",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 4,
+   "name": "XOR grow-standard-small #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #5",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 5
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 9,
+  "cycle_time": 11,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 1,
+     "wells": 0,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0,
+     "spent": 0
+    },
+    "B": {
+     "inputs": 1,
+     "wells": 0,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0,
+     "spent": 0
+    },
+    "AB": {
+     "inputs": 2,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "ea41a4e0d06f",
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #5, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 5
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 9,
+  "cycle_time": 11,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 3,
+     "wells": 0,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0,
+     "spent": 0
+    },
+    "B": {
+     "inputs": 3,
+     "wells": 0,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0,
+     "spent": 0
+    },
+    "AB": {
+     "inputs": 6,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "6": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "a21277c84e24",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 5,
+   "name": "XOR grow-standard-small #5",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #6",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 6
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 8,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "3": 209
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "606e33ae668a",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #6, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 6
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 8,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "9": 209
+   },
+   "AB": {
+    "6": 212
+   },
+   "A": {
+    "6": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "5b187f1ecbea",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 6,
+   "name": "XOR grow-standard-small #6",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #7",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 7
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 1,
+     "wells": 2,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    },
+    "B": {
+     "inputs": 1,
+     "wells": 2,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    },
+    "AB": {
+     "inputs": 2,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "2": 209
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "626625963afe",
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #7, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 7
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 3,
+     "wells": 6,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    },
+    "B": {
+     "inputs": 3,
+     "wells": 6,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    },
+    "AB": {
+     "inputs": 6,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "6": 209
+   },
+   "AB": {
+    "6": 212
+   },
+   "A": {
+    "6": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "a4ec74bb1f2b",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 7,
+   "name": "XOR grow-standard-small #7",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #8",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 8
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 1,
+     "wells": 2,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    },
+    "B": {
+     "inputs": 1,
+     "wells": 2,
+     "answer": 1,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    },
+    "AB": {
+     "inputs": 2,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 2,
+     "elsewhere": 0,
+     "spent": 2
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "2": 209
+   },
+   "AB": {
+    "2": 212
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "5f1ede6b13df",
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-standard-small #8, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 8
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 3,
+     "wells": 6,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    },
+    "B": {
+     "inputs": 3,
+     "wells": 6,
+     "answer": 3,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    },
+    "AB": {
+     "inputs": 6,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 6,
+     "elsewhere": 0,
+     "spent": 6
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 0,
+    "answer": 0,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "6": 209
+   },
+   "AB": {
+    "6": 212
+   },
+   "A": {
+    "6": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "9c18d2de1ec2",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 8,
+   "name": "XOR grow-standard-small #8",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "NOT grow-standard-small #9",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 9
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": 0,
+  "settle_time": 5,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "2": 329
+   },
+   "-": {
+    "0": 315
+   }
+  },
+  "drained_idle": {
+   "0": 1160
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "1386ad882018",
+  "not_test": "quiet",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-standard-small #9, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 9
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 10,
+  "cycle_time": null,
+  "orbs_spent": {
+   "clock": 12,
+   "per_event": {
+    "A": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": -3,
+     "grounds": 0,
+     "drained": 3,
+     "elsewhere": 0,
+     "spent": 3
+    }
+   },
+   "idle_per_period": 0.0,
+   "idle": {
+    "inputs": 0,
+    "wells": 72,
+    "answer": 72,
+    "grounds": 0,
+    "drained": 0,
+    "elsewhere": 0
+   },
+   "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+  },
+  "clocks_that_work": [
+   12
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 329
+   },
+   "-": {
+    "0": 315
+   }
+  },
+  "drained_idle": {
+   "0": 1160
+  },
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "21f07ed577ad",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 9,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-standard-small #10",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 10
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "2": 329
+   },
+   "-": {
+    "0": 315
+   }
+  },
+  "drained_idle": {
+   "0": 1160
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "08e5b1966132",
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-standard-small #10, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 10
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "3": 329
+   },
+   "-": {
+    "0": 315
+   }
+  },
+  "drained_idle": {
+   "0": 1160
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "304acc22a7e8",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 10,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "NOT grow-standard-small #11",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 11
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": null,
+  "settle_time": 8,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "2": 158,
+    "4": 171
+   },
+   "-": {
+    "0": 315
+   }
+  },
+  "drained_idle": {
+   "0": 1160
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "6fbded684822",
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-standard-small #11, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 11
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "A": {
+    "4": 171,
+    "6": 158
+   },
+   "-": {
+    "2": 171,
+    "4": 144
+   }
+  },
+  "drained_idle": {
+   "2": 572,
+   "4": 588
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "bc088401b2fc",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 11,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #12",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 12
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": 112,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 112,
+    "2": 97
+   },
+   "AB": {
+    "2": 98,
+    "4": 114
+   },
+   "A": {
+    "2": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "f421f6edd663",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #12, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 12
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": 112,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 112,
+    "6": 97
+   },
+   "AB": {
+    "6": 98,
+    "12": 114
+   },
+   "A": {
+    "6": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "0d0d8bf00f0b",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 12,
+   "name": "AND grow-standard-small #12",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #13",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 13
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "3c9ce1064272",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #13, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 13
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "a788da1ff32d",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 13,
+   "name": "AND grow-standard-small #13",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #14",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 14
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "c0d1aa9487e1",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #14, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 14
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "23856719dd1a",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 14,
+   "name": "AND grow-standard-small #14",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #15",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 15
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "a0fa8f4ee18d",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain",
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #15, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 15
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "0": 209
+   },
+   "AB": {
+    "0": 212
+   },
+   "A": {
+    "0": 223
+   }
+  },
+  "drained_idle": {
+   "0": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "eade186dfd5a",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 15,
+   "name": "AND grow-standard-small #15",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "ground nodes ['n2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #16",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 16
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "12": 209
+   },
+   "AB": {
+    "10": 212
+   },
+   "A": {
+    "10": 132,
+    "12": 91
+   }
+  },
+  "drained_idle": {
+   "12": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "d6b38c85804c",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-standard-small #16, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 16
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "orbs_spent": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "waste_sinks": [],
+  "sink_filled": 0,
+  "busy_sinks": [],
+  "drained": {
+   "B": {
+    "36": 209
+   },
+   "AB": {
+    "30": 212
+   },
+   "A": {
+    "30": 132,
+    "36": 91
+   }
+  },
+  "drained_idle": {
+   "36": 1268
+  },
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "grounds_in_twin": true,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01). Only for parts that meet the checks.",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3,
+   "reading": "pipelined: the answer is what comes out exactly at the fixed delay d (d may be longer than P); a composed part is clean when every part inside settles within P (Kayra, 2026-11-30)"
+  },
+  "fingerprint": "c9223601a24a",
+  "derived_from": {
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 16,
+   "name": "AND grow-standard-small #16",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ }
+]

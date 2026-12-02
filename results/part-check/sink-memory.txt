@@ -1,0 +1,21 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+memory cell, busy sink (hand): memory, 7 nodes, m 3, rules pushback+fit+inlet, hand-built, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 438 (each should be 3 orbs); sizes out: 3 orbs (438x); spread over more than one tick: 0
+  delay of the first orb out: Rd: 2 (438x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: yes
+  cycle time: 4 (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): 4-24
+  sinks: busy sinks K (rhythm 2) (must keep their rhythm); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): Rd: 0 (438x), 3 (444x); R: 3 (215x), 5 (199x); S: 1 (263x), 3 (205x); per empty period of a wait: 0 (5455x)
+  orbs spent per event (clock 12, information only): S on 0 3, S on 1 3, R on 0 3, R on 1 3, Rd on 0 3, Rd on 1 0, idle 0 per period
+  inputs taken at rest (phases): bit 0: S 64/64, R 64/64, Rd 64/64; bit 1: S 64/64, R 64/64, Rd 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 2; LIBRARY PART (m = 3)
+
+1 of 1 parts meet the standard: memory cell, busy sink (hand)
+parts passing each check: right answers 1, exactly m out 1, in one tick 1, fixed delay 1, clean reset 1, drain outputs 1
+library parts (all six checks, m = 3): 1 of 1: memory cell, busy sink (hand)
+clock periods (1-24) that work for every library part: 4-24
+inputs taken at rest by every input: 1 of 1 (information only)

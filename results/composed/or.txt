@@ -1,0 +1,63 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay): OR, 17 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 6 (583x); AB: 6 (590x); A: 6 (591x)
+  clean reset within the clock period: 1386/1764 events; settle time never (378 events never settled); keeps orbs in ground nodes n4, n7, n13 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 7; wrong at gaps 1-6)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): B: 0 (583x); AB: 6 (590x); A: 0 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 18, B 12, AB 33, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['bufA.3', 'bufB.3', 'and.2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 5 (583x); AB: 5 (590x); A: 5 (591x)
+  clean reset within the clock period: 1386/1764 events; settle time never (378 events never settled); keeps orbs in ground nodes n4, n7, n13 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 6; wrong at gaps 1-5)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): B: 0 (583x); AB: 6 (590x); A: 0 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 18, B 12, AB 33, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['bufA.3', 'bufB.3', 'and.2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, buffer-to-gate wires delay 0: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 4 (583x); AB: 4 (590x); A: 4 (591x)
+  clean reset within the clock period: 1386/1764 events; settle time never (378 events never settled); keeps orbs in ground nodes n4, n7, n13 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): B: 0 (583x); AB: 6 (590x); A: 0 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 18, B 12, AB 33, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['bufA.3', 'bufB.3', 'and.2'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks: OR, 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1764 (each should be 3 orbs); sizes out: 3 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 5 (583x); AB: 5 (590x); A: 5 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 6; wrong at gaps 1-5)
+  clocks that work (1-24): 6-24
+  sinks: waste sinks bufA.3, bufB.3, and.2 (must stay empty); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): B: 12 (583x); AB: 33 (590x); A: 18 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 18, B 12, AB 33, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 5; LIBRARY PART (m = 3)
+
+1 of 4 parts meet the standard: composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks
+parts passing each check: right answers 4, exactly m out 4, in one tick 4, fixed delay 4, clean reset 1, drain outputs 4
+library parts (all six checks, m = 3): 1 of 4: composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks
+clock periods (1-24) that work for every library part: 6-24
+inputs taken at rest by every input: 4 of 4 (information only)

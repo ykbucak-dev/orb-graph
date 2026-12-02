@@ -1,0 +1,51 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+splitter: A AND NOT B #4, output cut into 3 + 3: A AND NOT B, 2 exits (A AND NOT B, A AND NOT B), 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, output cut into 3 + 3 (two exits)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1182 (counted per exit) (each should be 3 orbs); sizes out: 3 orbs (1182x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (1182x)
+  clean reset within the clock period: 1638/1764 events; settle time never (126 events never settled); keeps orbs in ground nodes n3 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): B: 0 (583x); AB: 0 (590x); A: 0 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 9, B 3, AB 6, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['n3'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+gain-2 buffer: A AND NOT B #4 with B never wired, 6 out: copy (gain 2), 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, B never wired (checked as copy)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 874 (each should be 6 orbs); sizes out: 6 orbs (874x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (874x)
+  clean reset within the clock period: 1638/1764 events; settle time never (126 events never settled); keeps orbs in ground nodes n3 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 4; wrong at gaps 1-3)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): A: 0 (874x); -: 0 (890x); per empty period of a wait: 0 (5303x)
+  orbs spent per event (clock 12, information only): A 9, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['n3'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3: copy, 2 exits (copy, copy), 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, B never wired (checked as copy), output cut into 3 + 3 (two exits)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1748 (counted per exit) (each should be 3 orbs); sizes out: 3 orbs (1748x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (1748x)
+  clean reset within the clock period: 1638/1764 events; settle time never (126 events never settled); keeps orbs in ground nodes n3 (the no-ground check)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 4; wrong at gaps 1-3)
+  clocks that work (1-24): none
+  drained orbs per event (in its clock period): A: 0 (874x); -: 0 (890x); per empty period of a wait: 0 (5303x)
+  orbs spent per event (clock 12, information only): A 9, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: clean reset
+  note: ground nodes ['n3'] keep orbs: fails the no-ground check (Kayra, 2026-12-02); a waste sink would drain them
+
+0 of 3 parts meet the standard
+parts passing each check: right answers 3, exactly m out 3, in one tick 3, fixed delay 3, clean reset 0, drain outputs 3
+library parts (all six checks, m = 3): 0 of 3
+inputs taken at rest by every input: 3 of 3 (information only)

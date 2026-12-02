@@ -1,0 +1,175 @@
+Orbs spent per operation (Kayra, 2026-12-01; information only, it decides nothing).
+orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).
+
+Per event kind: spent = taken - answer. taken = inputs + wells (accepted). Where the spent orbs went: grounds (ground nodes, threshold 0), drained (refused packets sent to a drain), elsewhere (still inside: not back at rest, or a memory now holding a 1).
+
+composed A AND NOT B: (A XOR B) AND A, refill buffer, AND by refusal  [A AND NOT B; 10 nodes; clock 12; parts/composed.json #5]
+  A        spent     4  (inputs 3 + wells 4 - answer 3; went to grounds 0, drained 4, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  AB       spent    10  (inputs 6 + wells 4 - answer 0; went to grounds 0, drained 10, elsewhere 0)
+  idle     0 per clock period
+
+XOR grow-wells-boot/xor-on #6, scaled x3  [XOR; 3 nodes; clock 12; parts/derived.json #8]
+  A        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  B        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  AB       spent     6  (inputs 6 + wells 0 - answer 0; went to grounds 0, drained 6, elsewhere 0)
+  idle     0 per clock period
+
+memory cell, busy sink (hand)  [memory; 7 nodes; clock 12; parts/hand-built.json #4]
+  S on 0   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 1, elsewhere 2)
+  S on 1   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  R on 0   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  R on 1   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 5, elsewhere -2)
+  Rd on 0  spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  Rd on 1  spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  idle     0 per clock period
+
+AND by refusal (hand)  [AND; 5 nodes; clock 12; parts/hand-built.json #2]
+  A        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  AB       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12  [NOT; 3 nodes; clock 12; parts/not-family.json #0]
+  A        spent     3  (inputs 0 + wells 0 - answer -3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15  [NOT; 3 nodes; clock 15; parts/not-family.json #1]
+  A        spent     3  (inputs 0 + wells 0 - answer -3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18  [NOT; 3 nodes; clock 18; parts/not-family.json #2]
+  A        spent     3  (inputs 0 + wells 0 - answer -3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21  [NOT; 3 nodes; clock 21; parts/not-family.json #3]
+  A        spent     3  (inputs 0 + wells 0 - answer -3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24  [NOT; 3 nodes; clock 24; parts/not-family.json #4]
+  A        spent     3  (inputs 0 + wells 0 - answer -3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+A AND NOT B grow-wells-small/on #4, scaled x3, waste sink  [gain 2; 4 nodes; clock 12; parts/waste-sinks.json #3]
+  A        spent     9  (inputs 3 + wells 12 - answer 6; went to grounds 0, drained 9, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  AB       spent     6  (inputs 6 + wells 0 - answer 0; went to grounds 0, drained 6, elsewhere 0)
+  idle     0 per clock period
+
+gain-2 buffer, circulating refill (hand)  [copy / splitter; 2 nodes; clock 12; parts/hand-built.json #1]
+  A        spent     1  (inputs 3 + wells 4 - answer 6; went to grounds 0, drained 1, elsewhere 0)
+  idle     0 per clock period
+
+OR by refusal (Kayra's design)  [OR; 4 nodes; clock 12; parts/hand-built.json #3]
+  A        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  B        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  AB       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+half adder by refusal (Kayra's design)  [half adder; 5 nodes; clock 12; parts/hand-built.json #5]
+  A        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  B        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  AB       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay)  [OR (older, not canonical); 17 nodes; clock 12; parts/composed.json #0]
+  A        spent    18  (inputs 3 + wells 18 - answer 3; went to grounds 18, drained 0, elsewhere 0)
+  B        spent    12  (inputs 3 + wells 12 - answer 3; went to grounds 12, drained 0, elsewhere 0)
+  AB       spent    33  (inputs 6 + wells 30 - answer 3; went to grounds 27, drained 6, elsewhere 0)
+  idle     0 per clock period
+
+AND grow-standard-small #15, output port, scaled x3  [AND (with a ground, before the waste sink); 4 nodes; clock 12; results/grow-standard-small/hits.json #15]
+  A        spent     9  (inputs 3 + wells 6 - answer 0; went to grounds 9, drained 0, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 3, drained 0, elsewhere 0)
+  AB       spent     9  (inputs 6 + wells 6 - answer 3; went to grounds 9, drained 0, elsewhere 0)
+  idle     0 per clock period
+
+gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3  [copy / splitter (with a ground, before the waste sink); 4 nodes; clock 12; parts/fanout.json #2]
+  A        spent     9  (inputs 3 + wells 12 - answer 6; went to grounds 9, drained 0, elsewhere 0)
+  idle     0 per clock period
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay  [OR (with grounds, before the waste sinks); 16 nodes; clock 12; parts/composed.json #1]
+  A        spent    18  (inputs 3 + wells 18 - answer 3; went to grounds 18, drained 0, elsewhere 0)
+  B        spent    12  (inputs 3 + wells 12 - answer 3; went to grounds 12, drained 0, elsewhere 0)
+  AB       spent    33  (inputs 6 + wells 30 - answer 3; went to grounds 27, drained 6, elsewhere 0)
+  idle     0 per clock period
+
+gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink  [copy / splitter (waste sink, before the refill buffer); 4 nodes; clock 12; parts/waste-sinks.json #1]
+  A        spent     9  (inputs 3 + wells 12 - answer 6; went to grounds 0, drained 9, elsewhere 0)
+  idle     0 per clock period
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks  [OR (waste sinks, before the refill buffer); 16 nodes; clock 12; parts/composed.json #3]
+  A        spent    18  (inputs 3 + wells 18 - answer 3; went to grounds 0, drained 18, elsewhere 0)
+  B        spent    12  (inputs 3 + wells 12 - answer 3; went to grounds 0, drained 12, elsewhere 0)
+  AB       spent    33  (inputs 6 + wells 30 - answer 3; went to grounds 0, drained 33, elsewhere 0)
+  idle     0 per clock period
+
+A AND NOT B grow-wells-small/on #2, output port, scaled x3  [A AND NOT B (hit 2, before the stopgap); 4 nodes; clock 12; parts/derived.json #3]
+  A        spent    18  (inputs 3 + wells 18 - answer 3; went to grounds 6, drained 12, elsewhere 0)
+  B        spent     9  (inputs 3 + wells 6 - answer 0; went to grounds 3, drained 6, elsewhere 0)
+  AB       spent    18  (inputs 6 + wells 12 - answer 0; went to grounds 6, drained 12, elsewhere 0)
+  idle     0 per clock period
+
+AND grow-standard-small #15, output port, scaled x3, waste sink  [AND (waste sink, before the AND by refusal); 4 nodes; clock 12; parts/waste-sinks.json #0]
+  A        spent     9  (inputs 3 + wells 6 - answer 0; went to grounds 0, drained 9, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 0, drained 3, elsewhere 0)
+  AB       spent     9  (inputs 6 + wells 6 - answer 3; went to grounds 0, drained 9, elsewhere 0)
+  idle     0 per clock period
+
+composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, refill buffers  [OR (refill buffers, before the OR by refusal); 12 nodes; clock 12; parts/composed.json #4]
+  A        spent    10  (inputs 3 + wells 10 - answer 3; went to grounds 0, drained 10, elsewhere 0)
+  B        spent     4  (inputs 3 + wells 4 - answer 3; went to grounds 0, drained 4, elsewhere 0)
+  AB       spent    17  (inputs 6 + wells 14 - answer 3; went to grounds 0, drained 17, elsewhere 0)
+  idle     0 per clock period
+
+memory cell, output port  [memory (with a ground, before the no-ground check); 7 nodes; clock 12; parts/derived.json #0]
+  S on 0   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 1, drained 0, elsewhere 2)
+  S on 1   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 1, drained 2, elsewhere 0)
+  R on 0   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 3, drained 0, elsewhere 0)
+  R on 1   spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 3, drained 2, elsewhere -2)
+  Rd on 0  spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 3, drained 0, elsewhere 0)
+  Rd on 1  spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  idle     0 per clock period
+
+A AND NOT B grow-wells-small/on #4, scaled x3  [gain 2 (with a ground, before the no-ground check); 4 nodes; clock 12; parts/derived.json #4]
+  A        spent     9  (inputs 3 + wells 12 - answer 6; went to grounds 9, drained 0, elsewhere 0)
+  B        spent     3  (inputs 3 + wells 0 - answer 0; went to grounds 3, drained 0, elsewhere 0)
+  AB       spent     6  (inputs 6 + wells 0 - answer 0; went to grounds 6, drained 0, elsewhere 0)
+  idle     0 per clock period
+
+full adder: two half adders by refusal and the OR by refusal  [full adder (composed, not canonical); 16 nodes; clock 12; parts/composed.json #6]
+  A        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  B        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  C        spent     0  (inputs 3 + wells 0 - answer 3; went to grounds 0, drained 0, elsewhere 0)
+  AB       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  AC       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  BC       spent     3  (inputs 6 + wells 0 - answer 3; went to grounds 0, drained 3, elsewhere 0)
+  ABC      spent     3  (inputs 9 + wells 0 - answer 6; went to grounds 0, drained 3, elsewhere 0)
+  idle     0 per clock period
+
+Worst event per part, most expensive first:
+   33  composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay)
+   33  composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay
+   33  composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks
+   18  A AND NOT B grow-wells-small/on #2, output port, scaled x3
+   17  composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, refill buffers
+   10  composed A AND NOT B: (A XOR B) AND A, refill buffer, AND by refusal
+    9  A AND NOT B grow-wells-small/on #4, scaled x3, waste sink
+    9  AND grow-standard-small #15, output port, scaled x3
+    9  gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3
+    9  gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink
+    9  AND grow-standard-small #15, output port, scaled x3, waste sink
+    9  A AND NOT B grow-wells-small/on #4, scaled x3
+    6  XOR grow-wells-boot/xor-on #6, scaled x3
+    3  memory cell, busy sink (hand)
+    3  AND by refusal (hand)
+    3  NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12
+    3  NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15
+    3  NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18
+    3  NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21
+    3  NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24
+    3  OR by refusal (Kayra's design)
+    3  half adder by refusal (Kayra's design)
+    3  memory cell, output port
+    3  full adder: two half adders by refusal and the OR by refusal
+    1  gain-2 buffer, circulating refill (hand)

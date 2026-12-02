@@ -1,0 +1,1 @@
+gain-2 buffer, circulating refill (hand) | copy | hand-built | 2 nodes | 2 exits: copy, copy | m 3 | clock 12 | delay 0 | settle 3 | cycle 3 | clocks that work: 3-24 | checks: all six | library part: yes | inputs at rest: all taken | blind-controlled (orbs fed) | pushback+fit+inlet | drained per event: A 1, - 0; idle 0 per period | orbs spent: A 1, idle 0 per period

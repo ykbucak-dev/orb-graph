@@ -1,0 +1,5 @@
+results/grow-base-rate-restarts: 24 runs of 75 generations (seed 1000 + run), counted as 6 groups of 4 restarts (300 generations per group)
+A AND NOT B: 3 of 6 groups gave a part ready to chain (6 gave a hit, 10 distinct hits)
+XOR: 3 of 6 groups gave a part ready to chain (6 gave a hit, 15 distinct hits)
+NOT: 0 of 6 groups gave a part ready to chain (6 gave a hit, 3 distinct hits); 5 of 6 gave a NOT that passes with the NOT recipe
+AND: 6 of 6 groups gave a part ready to chain (6 gave a hit, 18 distinct hits)

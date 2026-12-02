@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "1.0",
+  "format": 1,
+  "about": "The library: one canonical part per function (Kayra, 2026-11-30). Every part that passes stays in the catalogue (results/part-check/catalogue*, results/part-check/not-family*) as an alternate with its card. tools/library.py reads this file and writes results/part-check/library.txt.",
+  "decided": "Kayra, 2026-11-30",
+  "versions": "The library has its own version (Kayra, 2026-12-02), apart from v1 (which freezes the rules and the file format only). Library 1.0 is the nine functions as picked on 2026-12-02. Adding a function or swapping a canonical part raises the library version (1.1, ...); it never changes v1."
+ },
+ "parts": [
+  {
+   "function": "A AND NOT B",
+   "name": "composed A AND NOT B: (A XOR B) AND A, refill buffer, AND by refusal",
+   "why": "a stopgap until there is a direct design: spends 4 / 3 / 10 (hit 2 spends 18 / 9 / 18), 10 nodes, delay 3, clocks 5-24 (Kayra's pick 2026-12-02; hit 2 stays in the catalogue)"
+  },
+  {
+   "function": "XOR",
+   "name": "XOR grow-wells-boot/xor-on #6, scaled x3",
+   "why": "settle 2, clocks 2-24"
+  },
+  {
+   "function": "memory",
+   "name": "memory cell, busy sink (hand)",
+   "why": "no ground (the no-ground check, Kayra 2026-12-02): the old memory cell with its ground replaced by a busy sink that throws its own packet of 2 at itself, so every dump is refused and drains; same costs (3 per op, a read of 1 spends 0), delay 2, clocks 4-24 (the memory cell with its ground stays in the catalogue)"
+  },
+  {
+   "function": "AND",
+   "name": "AND by refusal (hand)",
+   "why": "spends 3 / 3 / 3 (the floor; hit 15 with a waste sink spends 9 / 3 / 9), no wells, delay 2, clocks 4-24 (Kayra's pick 2026-12-02; hit 15 stays in the catalogue)"
+  },
+  {
+   "function": "NOT",
+   "family": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand)",
+   "why": "the NOT family: well matched to P = 3k (1 orb every k ticks)"
+  },
+  {
+   "function": "gain 2",
+   "name": "A AND NOT B grow-wells-small/on #4, scaled x3, waste sink",
+   "why": "the gain-2 part (6 orbs for A) with its ground made a waste sink, for the no-ground check (Kayra 2026-12-02): same costs 9 / 3 / 6, delay 2, clocks 6-24; the part with its ground stays in the catalogue"
+  },
+  {
+   "function": "copy / splitter",
+   "name": "gain-2 buffer, circulating refill (hand)",
+   "why": "1 orb spent per input (the waste-sink buffer spends 9), delay 0, settle 3, clocks 3-24: the hand-built refill buffer (Kayra's pick 2026-12-01; the A AND NOT B #4 buffers stay in the catalogue)"
+  },
+  {
+   "function": "OR",
+   "name": "OR by refusal (Kayra's design)",
+   "why": "Kayra's design (2026-12-02): one collision node does XOR and AND at once, so no copies: 4 nodes, no wells, spends 0 / 0 / 3 (the floor), delay 2, clocks 3-24; the composed ORs stay in the catalogue"
+  },
+  {
+   "function": "half adder",
+   "name": "half adder by refusal (Kayra's design)",
+   "why": "Kayra's design (2026-12-02): the OR by refusal's collision node with sum on exit 0 (A XOR B) and carry on exit 1 (A AND B), both at delay 2; 5 nodes, no wells, spends 0 / 0 / 3 (the floor), clocks 3-24; passes check_parts and check_hits (each exit by its own truth table)"
+  }
+ ]
+}

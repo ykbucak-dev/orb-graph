@@ -1,0 +1,35 @@
+check_hits results/part-check/waste-sinks-check-hits-parts.json: 300 fresh scripts per setting (seed 7000), protocol boot 64 (NOT hits made with the old power test: power warm-up 64), boot scan 0-120
+
+hit 0: AND, 4 nodes, pulse 3, runs on wells: False, rules pushback+fit+inlet, run ?; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-10
+  verdict: PASSES the checker
+
+hit 1: AND, 4 nodes, pulse 3, runs on wells: False, rules pushback+fit+inlet, run ?; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-10
+  verdict: PASSES the checker
+
+hit 2: OR, 16 nodes, pulse 3, runs on wells: False, rules pushback+fit+inlet, run ?; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-3, 5, 7, 9
+  verdict: PASSES the checker
+
+hit 3: OR, 16 nodes, pulse 3, runs on wells: False, rules pushback+fit+inlet, run ?; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-3, 5, 7, 9
+  verdict: PASSES the checker
+
+4 of 4 hits pass the checker: [0, 1, 2, 3]

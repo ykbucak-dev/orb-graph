@@ -1,0 +1,1400 @@
+{
+ "meta": {
+  "format": 1,
+  "about": "Library candidates derived from found parts: output ports, scaling to m = 3, retuned wells. Made by tools/derive_parts.py; the originals are unchanged.",
+  "library_m": 3
+ },
+ "hits": [
+  {
+   "name": "memory cell, output port",
+   "origin": "derived",
+   "designed": "2026-11-26 (README, The hand-built memory cell)",
+   "target": "memory",
+   "N": 7,
+   "pulse": 3,
+   "nodes": [
+    "S",
+    "R",
+    "Rd",
+    "M",
+    "G",
+    "R2",
+    "O"
+   ],
+   "inputs": {
+    "S": 0,
+    "R": 1,
+    "Rd": 2
+   },
+   "weights": [
+    [
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "rears": [
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": false,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "derived_from": {
+    "file": "parts/hand-built.json",
+    "hit": 0,
+    "name": "memory cell",
+    "origin": "hand-built"
+   },
+   "steps": [
+    "output port"
+   ]
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 5,
+   "K": 2,
+   "pulse": 3,
+   "generation": 160,
+   "weights": [
+    [
+     0,
+     6,
+     3,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     0,
+     -2,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     -2,
+     1,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 0,
+   "seed": 0,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-small/on/hits.json",
+    "hit": 0,
+    "name": "A AND NOT B grow-wells-small/on #0",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "scaled x3"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #0, output port, scaled x3"
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 5,
+   "K": 2,
+   "pulse": 3,
+   "generation": 183,
+   "weights": [
+    [
+     0,
+     0,
+     3,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": false,
+   "rears": [
+    [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 1,
+   "seed": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-small/on/hits.json",
+    "hit": 1,
+    "name": "A AND NOT B grow-wells-small/on #1",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "scaled x3"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #1, output port, scaled x3"
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 144,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 2,
+   "seed": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-small/on/hits.json",
+    "hit": 2,
+    "name": "A AND NOT B grow-wells-small/on #2",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "scaled x3"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #2, output port, scaled x3"
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-small/on/hits.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "scaled x3"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #4, scaled x3"
+  },
+  {
+   "target": "XOR",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 15,
+   "weights": [
+    [
+     6,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 0,
+   "rears": [
+    [
+     -2,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 0,
+   "seed": 0,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-boot/xor-on/hits.json",
+    "hit": 1,
+    "name": "XOR grow-wells-boot/xor-on #1",
+    "origin": "found by search"
+   },
+   "steps": [
+    "scaled x3"
+   ],
+   "name": "XOR grow-wells-boot/xor-on #1, scaled x3"
+  },
+  {
+   "target": "XOR",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     6,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 2,
+   "rears": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    [
+     0,
+     -2,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 1,
+   "seed": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-boot/xor-on/hits.json",
+    "hit": 3,
+    "name": "XOR grow-wells-boot/xor-on #3",
+    "origin": "found by search"
+   },
+   "steps": [
+    "scaled x3"
+   ],
+   "name": "XOR grow-wells-boot/xor-on #3, scaled x3"
+  },
+  {
+   "target": "XOR",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     6,
+     6,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 2,
+   "rears": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    [
+     0,
+     -2,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 1,
+   "seed": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-boot/xor-on/hits.json",
+    "hit": 4,
+    "name": "XOR grow-wells-boot/xor-on #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "scaled x3"
+   ],
+   "name": "XOR grow-wells-boot/xor-on #4, scaled x3"
+  },
+  {
+   "target": "XOR",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 4,
+   "weights": [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 0,
+   "rears": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": false,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-wells-boot/xor-on/hits.json",
+    "hit": 6,
+    "name": "XOR grow-wells-boot/xor-on #6",
+    "origin": "found by search"
+   },
+   "steps": [
+    "scaled x3"
+   ],
+   "name": "XOR grow-wells-boot/xor-on #6, scaled x3",
+   "found_as": [
+    "XOR grow-wells-boot/xor-on #6 (wells on)",
+    "XOR grow-wells-boot/xor-off #5 (wells off)"
+   ],
+   "also_derived_from": [
+    {
+     "file": "results/grow-wells-boot/xor-off/hits.json",
+     "hit": 5,
+     "name": "XOR grow-wells-boot/xor-off #5",
+     "origin": "found by search"
+    }
+   ]
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 2,
+   "generation": 3,
+   "weights": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port"
+   ],
+   "name": "NOT grow-not-quiet #4, output port"
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 2,
+   "generation": 3,
+   "weights": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "well retuned (node 1: 1 orb every 6 ticks, was every 4)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, well retuned for P = 12"
+  },
+  {
+   "target": "NOT",
+   "N": 3,
+   "K": 2,
+   "pulse": 3,
+   "generation": 3,
+   "weights": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "boot": 64,
+   "boot_out": 13,
+   "not_test": "quiet",
+   "rears": [
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 3,
+   "seed": 3,
+   "origin": "derived, with a hand step",
+   "derived_from": {
+    "file": "results/grow-not-quiet/hits.json",
+    "hit": 4,
+    "name": "NOT grow-not-quiet #4",
+    "origin": "found by search"
+   },
+   "steps": [
+    "output port",
+    "node 0 and port sized to m = 3 (hand)"
+   ],
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand)"
+  }
+ ]
+}

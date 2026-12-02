@@ -1,0 +1,2285 @@
+{
+ "protocol": {
+  "boot": 64,
+  "window": 12,
+  "not_window": 8,
+  "scripts": "official + held-out 20 + 100 fresh (waits up to 99, seed 9000)",
+  "clock": 12,
+  "boot_on_clock": 72,
+  "cycle": "gaps 1 to 40, 24 sequences per gap",
+  "rest_phases": 64,
+  "clocks_tried": "1 to 24, official + held-out scripts",
+  "library_m": 3
+ },
+ "parts": [
+  {
+   "file": "parts/hand-built.json",
+   "hit": 0,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "memory",
+    "pulse": 3,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 438,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 4,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      2,
+      3
+     ]
+    ],
+    "out_sizes": {
+     "3": 438
+    },
+    "delays": {
+     "Rd": {
+      "1": 438
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 2,
+   "cycle_bad_gaps": [
+    1
+   ],
+   "cycle_time": 4,
+   "accepts": {
+    "bit 0": {
+     "S": [
+      64,
+      64
+     ],
+     "R": [
+      64,
+      64
+     ],
+     "Rd": [
+      64,
+      64
+     ]
+    },
+    "bit 1": {
+     "S": [
+      64,
+      64
+     ],
+     "R": [
+      64,
+      64
+     ],
+     "Rd": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 0,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 591,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 1173,
+    "settle_time": 6,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      0,
+      2
+     ]
+    ],
+    "out_sizes": {
+     "1": 591
+    },
+    "delays": {
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 9,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cycle_time": 9,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 591,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 2354,
+    "settle_time": 9,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      2,
+      0
+     ]
+    ],
+    "out_sizes": {
+     "1": 591
+    },
+    "delays": {
+     "A": {
+      "2": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 2,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 9,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cycle_time": 9,
+   "accepts": {
+    "rest": {
+     "A": [
+      0,
+      64
+     ],
+     "B": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 2,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 591,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 4,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      0,
+      0
+     ]
+    ],
+    "out_sizes": {
+     "1": 591
+    },
+    "delays": {
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": 4,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 591,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 188,
+    "spread": 188,
+    "unclean": 577,
+    "refused_inputs": 0,
+    "settle_time": null,
+    "never_settled": 577,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      0,
+      1
+     ]
+    ],
+    "out_sizes": {
+     "1": 403,
+     "2": 188
+    },
+    "delays": {
+     "A": {
+      "3": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": false
+    },
+    "delay": 3,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 7,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 591,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 591,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 6,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "2": 591
+    },
+    "delays": {
+     "A": {
+      "2": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 2,
+    "meets": false,
+    "gain_seen": 2
+   },
+   "gap_time": 5,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "cycle_time": 6,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-small/on/hits.json",
+   "hit": 5,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "A AND NOT B",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 59,
+    "events": 1764,
+    "on_answers": 524,
+    "wrong_answers": 67,
+    "loud_waits": 0,
+    "not_m": 524,
+    "spread": 0,
+    "unclean": 1695,
+    "refused_inputs": 2346,
+    "settle_time": null,
+    "never_settled": 1695,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      0,
+      1
+     ]
+    ],
+    "out_sizes": {
+     "1": 524
+    },
+    "delays": {
+     "A": {
+      "1": 524
+     }
+    },
+    "checks": {
+     "right": false,
+     "exact_m": false,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": false
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": null,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 0,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 9,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 1174
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": true,
+    "gain_seen": null
+   },
+   "gap_time": 11,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "cycle_time": 11,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 2,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 583,
+    "spread": 583,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 8,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 591,
+     "2": 583
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 10,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cycle_time": 10,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 6,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 1174
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": true,
+    "gain_seen": null
+   },
+   "gap_time": 5,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "cycle_time": 6,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 6,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 1174
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": true,
+    "gain_seen": null
+   },
+   "gap_time": 5,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "cycle_time": 6,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 5,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 6,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 2,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 1174
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": true,
+    "gain_seen": null
+   },
+   "gap_time": 2,
+   "cycle_bad_gaps": [
+    1
+   ],
+   "cycle_time": 2,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 7,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-on/hits.json",
+   "hit": 8,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 0,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 1198,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "2": 865,
+     "4": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 2,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 309,
+    "spread": 309,
+    "unclean": 1076,
+    "refused_inputs": 599,
+    "settle_time": null,
+    "never_settled": 1076,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 865,
+     "2": 309
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": false,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 3,
+   "cycle_bad_gaps": [
+    1,
+    2
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-wells-boot/xor-off/hits.json",
+   "hit": 5,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "XOR",
+    "pulse": 1,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 1174,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 0,
+    "spread": 0,
+    "unclean": 0,
+    "refused_inputs": 0,
+    "settle_time": 2,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [],
+    "out_sizes": {
+     "1": 1174
+    },
+    "delays": {
+     "B": {
+      "1": 583
+     },
+     "A": {
+      "1": 591
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": true,
+     "one_tick": true,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": true
+    },
+    "delay": 1,
+    "meets": true,
+    "gain_seen": null
+   },
+   "gap_time": 2,
+   "cycle_bad_gaps": [
+    1
+   ],
+   "cycle_time": 2,
+   "accepts": {
+    "rest": {
+     "A": [
+      64,
+      64
+     ],
+     "B": [
+      64,
+      64
+     ]
+    }
+   },
+   "accepts_all": true,
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 0,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "NOT",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 0,
+    "events": 1764,
+    "on_answers": 875,
+    "wrong_answers": 889,
+    "loud_waits": 0,
+    "not_m": 875,
+    "spread": 875,
+    "unclean": 0,
+    "refused_inputs": 1778,
+    "settle_time": 5,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      1,
+      0
+     ]
+    ],
+    "out_sizes": {
+     "3": 875
+    },
+    "delays": {
+     "-": {
+      "0": 875
+     }
+    },
+    "checks": {
+     "right": false,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 0,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 8,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cycle_time": 8,
+   "accepts": {
+    "rest": {
+     "A": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 1,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "NOT",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 0,
+    "events": 1764,
+    "on_answers": 875,
+    "wrong_answers": 889,
+    "loud_waits": 0,
+    "not_m": 875,
+    "spread": 875,
+    "unclean": 0,
+    "refused_inputs": 1778,
+    "settle_time": 5,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      1,
+      0
+     ]
+    ],
+    "out_sizes": {
+     "3": 875
+    },
+    "delays": {
+     "-": {
+      "0": 875
+     }
+    },
+    "checks": {
+     "right": false,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 0,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 8,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cycle_time": 8,
+   "accepts": {
+    "rest": {
+     "A": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 2,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "NOT",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 126,
+    "events": 1764,
+    "on_answers": 875,
+    "wrong_answers": 0,
+    "loud_waits": 0,
+    "not_m": 403,
+    "spread": 472,
+    "unclean": 1086,
+    "refused_inputs": 1778,
+    "settle_time": null,
+    "never_settled": 928,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      1,
+      1
+     ]
+    ],
+    "out_sizes": {
+     "1": 403,
+     "2": 472
+    },
+    "delays": {
+     "-": {
+      "3": 472,
+      "7": 403
+     }
+    },
+    "checks": {
+     "right": true,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": false,
+     "clean": false,
+     "drain_out": false
+    },
+    "delay": null,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": null,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "NOT",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 2,
+    "events": 1764,
+    "on_answers": 875,
+    "wrong_answers": 409,
+    "loud_waits": 0,
+    "not_m": 470,
+    "spread": 405,
+    "unclean": 0,
+    "refused_inputs": 818,
+    "settle_time": 8,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      1,
+      1
+     ]
+    ],
+    "out_sizes": {
+     "1": 470,
+     "2": 405
+    },
+    "delays": {
+     "-": {
+      "3": 405,
+      "7": 470
+     }
+    },
+    "checks": {
+     "right": false,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": false,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": null,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": null,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "cycle_time": null,
+   "accepts": {
+    "rest": {
+     "A": [
+      16,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  },
+  {
+   "file": "results/grow-not-quiet/hits.json",
+   "hit": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "standard": {
+    "target": "NOT",
+    "pulse": 2,
+    "gain": 1,
+    "clock": 12,
+    "scripts": 126,
+    "scripts_right": 0,
+    "events": 1764,
+    "on_answers": 875,
+    "wrong_answers": 889,
+    "loud_waits": 0,
+    "not_m": 875,
+    "spread": 875,
+    "unclean": 0,
+    "refused_inputs": 1778,
+    "settle_time": 5,
+    "never_settled": 0,
+    "window": 12,
+    "bounce_outputs": [
+     [
+      1,
+      0
+     ]
+    ],
+    "out_sizes": {
+     "3": 875
+    },
+    "delays": {
+     "-": {
+      "0": 875
+     }
+    },
+    "checks": {
+     "right": false,
+     "exact_m": false,
+     "one_tick": false,
+     "fixed_delay": true,
+     "clean": true,
+     "drain_out": false
+    },
+    "delay": 0,
+    "meets": false,
+    "gain_seen": null
+   },
+   "gap_time": 8,
+   "cycle_bad_gaps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cycle_time": 8,
+   "accepts": {
+    "rest": {
+     "A": [
+      0,
+      64
+     ]
+    }
+   },
+   "accepts_all": false,
+   "clocks": []
+  }
+ ]
+}

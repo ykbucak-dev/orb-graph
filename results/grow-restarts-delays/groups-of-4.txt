@@ -1,0 +1,4 @@
+results/grow-restarts-delays: 24 runs of 75 generations (seed 1000 + run), counted as 6 groups of 4 restarts (300 generations per group)
+A AND NOT B: 3 of 6 groups gave a part ready to chain (5 gave a hit, 13 distinct hits)
+XOR: 2 of 6 groups gave a part ready to chain (6 gave a hit, 16 distinct hits)
+AND: 5 of 6 groups gave a part ready to chain (5 gave a hit, 16 distinct hits)

@@ -1,0 +1,77 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks; parts with a clock of their own use it (12, 15, 18, 21, 24), with the boot rounded up to their clock
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12: NOT, 3 nodes, m 3, rules pushback+fit+inlet, derived, with a hand step, runs on wells: True
+  derived from NOT grow-not-quiet #4: output port, node 0 and port sized to m = 3 (hand), well matched to P = 12 (node 1: 1 orb every 4 ticks)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 3 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 0
+  delay of the first orb out: -: 1 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 10
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): 12
+  drained orbs per event (in its clock period): A: 3 (889x); -: 0 (875x); per empty period of a wait: 0 (5302x)
+  orbs spent per event (clock 12, information only): A 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 2667 (allowed)
+  verdict: MEETS the standard, delay 1; LIBRARY PART (m = 3)
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15: NOT, 3 nodes, m 3, rules pushback+fit+inlet, derived, with a hand step, runs on wells: True
+  derived from NOT grow-not-quiet #4: output port, node 0 and port sized to m = 3 (hand), well matched to P = 15 (node 1: 1 orb every 5 ticks)
+  on a clock of 15 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 3 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 0
+  delay of the first orb out: -: 1 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 12
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): 15
+  drained orbs per event (in its clock period): A: 3 (889x); -: 0 (875x); per empty period of a wait: 0 (4046x)
+  orbs spent per event (clock 15, information only): A 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 2667 (allowed)
+  verdict: MEETS the standard, delay 1; LIBRARY PART (m = 3)
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18: NOT, 3 nodes, m 3, rules pushback+fit+inlet, derived, with a hand step, runs on wells: True
+  derived from NOT grow-not-quiet #4: output port, node 0 and port sized to m = 3 (hand), well matched to P = 18 (node 1: 1 orb every 6 ticks)
+  on a clock of 18 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 3 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 0
+  delay of the first orb out: -: 1 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 14
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): 18
+  drained orbs per event (in its clock period): A: 3 (889x); -: 0 (875x); per empty period of a wait: 0 (3229x)
+  orbs spent per event (clock 18, information only): A 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 2667 (allowed)
+  verdict: MEETS the standard, delay 1; LIBRARY PART (m = 3)
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21: NOT, 3 nodes, m 3, rules pushback+fit+inlet, derived, with a hand step, runs on wells: True
+  derived from NOT grow-not-quiet #4: output port, node 0 and port sized to m = 3 (hand), well matched to P = 21 (node 1: 1 orb every 7 ticks)
+  on a clock of 21 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 3 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 0
+  delay of the first orb out: -: 1 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 16
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): 21
+  drained orbs per event (in its clock period): A: 3 (889x); -: 0 (875x); per empty period of a wait: 0 (2694x)
+  orbs spent per event (clock 21, information only): A 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 2667 (allowed)
+  verdict: MEETS the standard, delay 1; LIBRARY PART (m = 3)
+
+NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24: NOT, 3 nodes, m 3, rules pushback+fit+inlet, derived, with a hand step, runs on wells: True
+  derived from NOT grow-not-quiet #4: output port, node 0 and port sized to m = 3 (hand), well matched to P = 24 (node 1: 1 orb every 8 ticks)
+  on a clock of 24 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 3 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 0
+  delay of the first orb out: -: 1 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 18
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): 24
+  drained orbs per event (in its clock period): A: 3 (889x); -: 0 (875x); per empty period of a wait: 0 (2260x)
+  orbs spent per event (clock 24, information only): A 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 2667 (allowed)
+  verdict: MEETS the standard, delay 1; LIBRARY PART (m = 3)
+
+5 of 5 parts meet the standard: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24
+parts passing each check: right answers 5, exactly m out 5, in one tick 5, fixed delay 5, clean reset 5, drain outputs 5
+library parts (all six checks, m = 3): 5 of 5: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21; NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24
+no clock common to every part is reported: some parts are made for one clock each
+inputs taken at rest by every input: 0 of 5 (information only)

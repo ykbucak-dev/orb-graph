@@ -1,0 +1,37 @@
+Growing search, 2026-11-26: {'targets': 'XOR', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.0, 'well_k': 4, 'out': 'results/grow-wells-boot/xor-off', 'quiet': True, 'boot': 64, 'p_cross': 0.5}
+
+XOR          pushback+fit+inlet hit in 5/6 runs, best scores [1.0, 1.0, 0.946, 1.0, 1.0, 1.0], 358,400 graphs, 43.8 s (122.2 us/graph); grew at generations [[], [], [72, 132, 192, 252], [], [], []]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+Hits (pruned to the smallest weights that still pass):
+
+XOR N=3 pushback+fit+inlet pulse 2 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 2], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 0], to exit 2, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 0']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'node 1']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']
+
+XOR N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 1: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
+  node 2: to nodes [0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender']

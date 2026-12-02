@@ -1,0 +1,16 @@
+Growing search, 2026-11-26: {'targets': 'A AND NOT B', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.0, 'well_k': 4, 'out': 'results/grow-wells-small/off', 'quiet': True, 'p_cross': 0.5}
+
+A AND NOT B  pushback+fit+inlet hit in 0/6 runs, best scores [0.876, 0.946, 0.908, 0.881, 0.899, 0.897], 1,843,200 graphs, 138.9 s (75.3 us/graph); grew at generations [[176, 236, 296], [98, 158, 218, 278], [145, 221], [112, 172, 232], [114, 174, 234], [122, 182, 242]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+A AND NOT B pushback+fit+inlet: score 0.946, 3 nodes, pulse 2
+  A (should answer): 27/29
+  B (should be silent): 30/30
+  AB (should be silent): 22/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 2, 0], to exit 0, rears ['sender', 'exit', 'node 2']
+  node 1: to nodes [0, 2, 0], to exit 0, rears ['node 1', 'node 2', 'node 1']
+  node 2: to nodes [0, 2, 0], to exit 0, rears ['node 1', 'drain', 'drain']
+
+Hits (pruned to the smallest weights that still pass):

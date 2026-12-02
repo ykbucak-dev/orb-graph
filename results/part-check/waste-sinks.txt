@@ -1,0 +1,67 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+AND grow-standard-small #15, output port, scaled x3, waste sink: AND, 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from AND grow-standard-small #15, output port, scaled x3: output port, scaled x3, ground made a waste sink (self-loop 1, drain rears)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 590 (each should be 3 orbs); sizes out: 3 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: AB: 2 (590x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: yes
+  cycle time: 4 (all answers right from a gap of 4; wrong at gaps 1-3)
+  clocks that work (1-24): 4-24
+  sinks: waste sinks n2 (must stay empty); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): B: 3 (583x); AB: 9 (590x); A: 9 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 9, B 3, AB 9, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 2; LIBRARY PART (m = 3)
+
+gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink: copy, 2 exits (copy, copy), 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3: scaled x3, B never wired (checked as copy), output cut into 3 + 3 (two exits), ground made a waste sink (self-loop 1, drain rears)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1748 (counted per exit) (each should be 3 orbs); sizes out: 3 orbs (1748x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (1748x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 4; wrong at gaps 1-3)
+  clocks that work (1-24): 6-24
+  sinks: waste sinks n3 (must stay empty); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): A: 9 (874x); -: 0 (890x); per empty period of a wait: 0 (5303x)
+  orbs spent per event (clock 12, information only): A 9, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 2; LIBRARY PART (m = 3)
+
+A AND NOT B grow-wells-small/on #2, output port, scaled x3, waste sink: A AND NOT B, 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #2, output port, scaled x3: output port, scaled x3, ground made a waste sink (self-loop 1, drain rears)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 3 orbs); sizes out: 3 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: yes
+  cycle time: 4 (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): 4-24
+  sinks: waste sinks n2 (must stay empty); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): B: 9 (583x); AB: 18 (590x); A: 18 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 18, B 9, AB 18, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 2; LIBRARY PART (m = 3)
+
+A AND NOT B grow-wells-small/on #4, scaled x3, waste sink: A AND NOT B (gain 2), 4 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, ground made a waste sink (self-loop 1, drain rears)
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 6 orbs); sizes out: 6 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): 6-24
+  sinks: waste sinks n3 (must stay empty); left their state on 0 ticks (must be 0)
+  drained orbs per event (in its clock period): B: 3 (583x); AB: 6 (590x); A: 9 (591x); per empty period of a wait: 0 (5401x)
+  orbs spent per event (clock 12, information only): A 9, B 3, AB 6, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 2; LIBRARY PART (m = 3)
+
+4 of 4 parts meet the standard: AND grow-standard-small #15, output port, scaled x3, waste sink; gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink; A AND NOT B grow-wells-small/on #2, output port, scaled x3, waste sink; A AND NOT B grow-wells-small/on #4, scaled x3, waste sink
+parts passing each check: right answers 4, exactly m out 4, in one tick 4, fixed delay 4, clean reset 4, drain outputs 4
+library parts (all six checks, m = 3): 4 of 4: AND grow-standard-small #15, output port, scaled x3, waste sink; gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink; A AND NOT B grow-wells-small/on #2, output port, scaled x3, waste sink; A AND NOT B grow-wells-small/on #4, scaled x3, waste sink
+clock periods (1-24) that work for every library part: 6-24
+inputs taken at rest by every input: 4 of 4 (information only)

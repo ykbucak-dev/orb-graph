@@ -1,0 +1,1174 @@
+check_parts: official + held-out + 100 fresh scripts (waits up to 99, seed 9000), after the protocol boot of 64 ticks
+
+results/evolve-small/hits.json hit 0: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 1: OR, 5 nodes, pulse 2, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 2: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 3: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 4: OR, 5 nodes, pulse 2, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 5: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 6: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 7: OR, 5 nodes, pulse 1, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 8: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 9: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 10: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 11: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 12: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 2 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 13: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 14: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 15: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 16: OR, 5 nodes, pulse 2, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 17: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 18: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 19: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 20: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 21: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 22: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 23: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 24: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 25: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 26: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 27: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 3 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 28: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 29: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 30: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 31: OR, 5 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 32: OR, 5 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 33: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 34: OR, 5 nodes, pulse 2, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 35: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 36: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 37: OR, 5 nodes, pulse 2, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 38: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 39: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 40: OR, 5 nodes, pulse 1, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 41: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 42: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 43: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 44: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 45: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 2 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 46: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 47: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 48: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 49: OR, 5 nodes, pulse 2, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 50: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 51: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 52: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 53: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 54: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 55: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 56: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 57: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 58: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 59: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 60: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 3 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 61: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 62: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 63: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 64: OR, 5 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 65: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 66: OR, 5 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 67: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 68: OR, 5 nodes, pulse 2, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 69: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 70: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 71: OR, 5 nodes, pulse 2, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 72: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 73: OR, 5 nodes, pulse 1, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 74: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 75: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 76: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 77: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 2 (583x); AB: 2 (590x); A: 2 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 78: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 79: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 80: OR, 5 nodes, pulse 2, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 81: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 82: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 83: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 84: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 85: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 86: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 87: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 88: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 89: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 90: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 91: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 92: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 93: OR, 5 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 94: OR, 5 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 95: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 96: OR, 6 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 97: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 98: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 99: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 100: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 101: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 102: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 103: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 104: OR, 6 nodes, pulse 2, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 105: OR, 6 nodes, pulse 3, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 106: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 107: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 108: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 109: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 110: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 111: OR, 6 nodes, pulse 2, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 112: OR, 6 nodes, pulse 4, rules pushback, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 113: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 114: OR, 6 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 115: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 116: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 117: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 118: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 119: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 120: OR, 6 nodes, pulse 2, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 121: OR, 6 nodes, pulse 3, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 3 orbs (1174x), 6 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 122: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 123: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 124: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 2 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 125: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 126: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 127: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 128: OR, 6 nodes, pulse 2, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 2 orbs (1174x), 4 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 129: OR, 6 nodes, pulse 4, rules no-pushback-keep, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 4 orbs (1174x), 8 orbs (590x); spread over more than one tick: 1764
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick
+
+results/evolve-small/hits.json hit 130: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 131: OR, 6 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 132: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 133: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 134: OR, 6 nodes, pulse 2, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 135: OR, 6 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 136: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 137: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 138: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 139: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 140: OR, 6 nodes, pulse 3, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 0
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/evolve-small/hits.json hit 141: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 0 (583x); AB: 0 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 142: OR, 6 nodes, pulse 2, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1174x), 2 orbs (590x); spread over more than one tick: 590
+  delay of the first orb out: B: 1 (583x); AB: 0 (590x); A: 0 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out, in one tick, fixed delay
+
+results/evolve-small/hits.json hit 143: OR, 6 nodes, pulse 4, rules no-pushback-spill, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 1764; sizes out: 1 orbs (1764x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); AB: 1 (590x); A: 1 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/grow-fit-anotb/hits.json hit 0: A AND NOT B, 4 nodes, pulse 4, rules pushback+fit, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (241x), 4 orbs (350x); spread over more than one tick: 350
+  delay of the first orb out: A: 2 (591x)
+  clean reset: 0/1764 events
+  verdict: misses: exactly m out, in one tick, clean reset
+
+results/grow-fit-anotb/hits.json hit 1: A AND NOT B, 4 nodes, pulse 4, rules pushback+fit, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (268x), 4 orbs (323x); spread over more than one tick: 323
+  delay of the first orb out: A: 2 (591x)
+  clean reset: 0/1764 events
+  verdict: misses: exactly m out, in one tick, clean reset
+
+results/grow-fit-not-memory/hits.json hit 1: memory, 5 nodes, pulse 3, rules pushback+fit, found by search, runs on wells: False
+  right answers: 29/126 scripts (245 wrong answers, 0 noisy waits)
+  'on' answers: 353; sizes out: 2 orbs (263x), 4 orbs (49x), 6 orbs (41x); spread over more than one tick: 90
+  delay of the first orb out: Rd: 1 (343x), 2 (10x)
+  clean reset: 82/1764 events
+  verdict: misses: right answers, exactly m out, in one tick, fixed delay, clean reset
+
+results/grow-fit-not-memory/hits.json hit 2: memory, 4 nodes, pulse 3, rules pushback+fit, found by search, runs on wells: False
+  right answers: 26/126 scripts (229 wrong answers, 0 noisy waits)
+  'on' answers: 350; sizes out: 2 orbs (306x), 4 orbs (44x); spread over more than one tick: 44
+  delay of the first orb out: Rd: 1 (305x), 3 (28x), 5 (17x)
+  clean reset: 116/1764 events
+  verdict: misses: right answers, exactly m out, in one tick, fixed delay, clean reset
+
+results/gradual-repair/hits.json hit 0: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/gradual-repair/hits.json hit 1: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/plain-repair/hits.json hit 0: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/plain-repair/hits.json hit 1: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 0: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 1: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 2: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 1 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 3: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 4: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 5: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 6: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 1 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker/hits.json hit 7: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise4/hits.json hit 0: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise4/hits.json hit 1: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise4/hits.json hit 2: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise4/hits.json hit 3: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise6/hits.json hit 0: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-all, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise6/hits.json hit 1: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+results/seed-blocker-noise6/hits.json hit 2: A AND NOT B, 7 nodes, pulse 3, rules no-pushback-spill+leak4-one, found by search, runs on wells: False
+  right answers: 126/126 scripts
+  'on' answers: 591; sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 4 (591x)
+  clean reset: 1764/1764 events
+  verdict: misses: exactly m out
+
+Skipped (NOT: its new quiet-boot test is not built yet): results/grow-fit-not-memory/hits.json hit 0
+0 of 167 parts meet the standard
+parts passing each check: right answers 165, exactly m out 0, in one tick 38, fixed delay 77, clean reset 163

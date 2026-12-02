@@ -1,0 +1,1382 @@
+{
+ "protocol": {
+  "boot": 64,
+  "orbs_spent": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01).",
+  "starts": 6,
+  "ticks": 64,
+  "idle_periods": 24
+ },
+ "parts": [
+  {
+   "function": "A AND NOT B",
+   "name": "composed A AND NOT B: (A XOR B) AND A, refill buffer, AND by refusal",
+   "file": "parts/composed.json",
+   "hit": 5,
+   "nodes": 10,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 4,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 4,
+      "elsewhere": 0,
+      "spent": 4
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 4,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 10,
+      "elsewhere": 0,
+      "spent": 10
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 10
+  },
+  {
+   "function": "XOR",
+   "name": "XOR grow-wells-boot/xor-on #6, scaled x3",
+   "file": "parts/derived.json",
+   "hit": 8,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 6,
+      "elsewhere": 0,
+      "spent": 6
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 6
+  },
+  {
+   "function": "memory",
+   "name": "memory cell, busy sink (hand)",
+   "file": "parts/hand-built.json",
+   "hit": 4,
+   "nodes": 7,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "S on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 1,
+      "elsewhere": 2,
+      "spent": 3
+     },
+     "S on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "R on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "R on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 5,
+      "elsewhere": -2,
+      "spent": 3
+     },
+     "Rd on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "Rd on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "AND",
+   "name": "AND by refusal (hand)",
+   "file": "parts/hand-built.json",
+   "hit": 2,
+   "nodes": 5,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "NOT",
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12",
+   "file": "parts/not-family.json",
+   "hit": 0,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 0,
+      "wells": 0,
+      "answer": -3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 72,
+     "answer": 72,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "NOT",
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15",
+   "file": "parts/not-family.json",
+   "hit": 1,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 15,
+    "per_event": {
+     "A": {
+      "inputs": 0,
+      "wells": 0,
+      "answer": -3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 72,
+     "answer": 72,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "NOT",
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18",
+   "file": "parts/not-family.json",
+   "hit": 2,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 18,
+    "per_event": {
+     "A": {
+      "inputs": 0,
+      "wells": 0,
+      "answer": -3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 72,
+     "answer": 72,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "NOT",
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21",
+   "file": "parts/not-family.json",
+   "hit": 3,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 21,
+    "per_event": {
+     "A": {
+      "inputs": 0,
+      "wells": 0,
+      "answer": -3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 72,
+     "answer": 72,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "NOT",
+   "name": "NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24",
+   "file": "parts/not-family.json",
+   "hit": 4,
+   "nodes": 3,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 24,
+    "per_event": {
+     "A": {
+      "inputs": 0,
+      "wells": 0,
+      "answer": -3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 72,
+     "answer": 72,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "gain 2",
+   "name": "A AND NOT B grow-wells-small/on #4, scaled x3, waste sink",
+   "file": "parts/waste-sinks.json",
+   "hit": 3,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 6,
+      "grounds": 0,
+      "drained": 9,
+      "elsewhere": 0,
+      "spent": 9
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 6,
+      "elsewhere": 0,
+      "spent": 6
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "copy / splitter",
+   "name": "gain-2 buffer, circulating refill (hand)",
+   "file": "parts/hand-built.json",
+   "hit": 1,
+   "nodes": 2,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 4,
+      "answer": 6,
+      "grounds": 0,
+      "drained": 1,
+      "elsewhere": 0,
+      "spent": 1
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 1
+  },
+  {
+   "function": "OR",
+   "name": "OR by refusal (Kayra's design)",
+   "file": "parts/hand-built.json",
+   "hit": 3,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "half adder",
+   "name": "half adder by refusal (Kayra's design)",
+   "file": "parts/hand-built.json",
+   "hit": 5,
+   "nodes": 5,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "OR (older, not canonical)",
+   "name": "composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay)",
+   "file": "parts/composed.json",
+   "hit": 0,
+   "nodes": 17,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 18,
+      "answer": 3,
+      "grounds": 18,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 18
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 3,
+      "grounds": 12,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 12
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 30,
+      "answer": 3,
+      "grounds": 27,
+      "drained": 6,
+      "elsewhere": 0,
+      "spent": 33
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 33
+  },
+  {
+   "function": "AND (with a ground, before the waste sink)",
+   "name": "AND grow-standard-small #15, output port, scaled x3",
+   "file": "results/grow-standard-small/hits.json",
+   "hit": 15,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 6,
+      "answer": 0,
+      "grounds": 9,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 9
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 6,
+      "answer": 3,
+      "grounds": 9,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 9
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "copy / splitter (with a ground, before the waste sink)",
+   "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3",
+   "file": "parts/fanout.json",
+   "hit": 2,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 6,
+      "grounds": 9,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 9
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "OR (with grounds, before the waste sinks)",
+   "name": "composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay",
+   "file": "parts/composed.json",
+   "hit": 1,
+   "nodes": 16,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 18,
+      "answer": 3,
+      "grounds": 18,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 18
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 3,
+      "grounds": 12,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 12
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 30,
+      "answer": 3,
+      "grounds": 27,
+      "drained": 6,
+      "elsewhere": 0,
+      "spent": 33
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 33
+  },
+  {
+   "function": "copy / splitter (waste sink, before the refill buffer)",
+   "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink",
+   "file": "parts/waste-sinks.json",
+   "hit": 1,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 6,
+      "grounds": 0,
+      "drained": 9,
+      "elsewhere": 0,
+      "spent": 9
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "OR (waste sinks, before the refill buffer)",
+   "name": "composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, no relay, waste sinks",
+   "file": "parts/composed.json",
+   "hit": 3,
+   "nodes": 16,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 18,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 18,
+      "elsewhere": 0,
+      "spent": 18
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 12,
+      "elsewhere": 0,
+      "spent": 12
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 30,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 33,
+      "elsewhere": 0,
+      "spent": 33
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 33
+  },
+  {
+   "function": "A AND NOT B (hit 2, before the stopgap)",
+   "name": "A AND NOT B grow-wells-small/on #2, output port, scaled x3",
+   "file": "parts/derived.json",
+   "hit": 3,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 18,
+      "answer": 3,
+      "grounds": 6,
+      "drained": 12,
+      "elsewhere": 0,
+      "spent": 18
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 6,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 6,
+      "elsewhere": 0,
+      "spent": 9
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 12,
+      "answer": 0,
+      "grounds": 6,
+      "drained": 12,
+      "elsewhere": 0,
+      "spent": 18
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 18
+  },
+  {
+   "function": "AND (waste sink, before the AND by refusal)",
+   "name": "AND grow-standard-small #15, output port, scaled x3, waste sink",
+   "file": "parts/waste-sinks.json",
+   "hit": 0,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 6,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 9,
+      "elsewhere": 0,
+      "spent": 9
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 6,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 9,
+      "elsewhere": 0,
+      "spent": 9
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "OR (refill buffers, before the OR by refusal)",
+   "name": "composed OR with delays: XOR wire delay 1, wire out of AND's port delay 0, refill buffers",
+   "file": "parts/composed.json",
+   "hit": 4,
+   "nodes": 12,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 10,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 10,
+      "elsewhere": 0,
+      "spent": 10
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 4,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 4,
+      "elsewhere": 0,
+      "spent": 4
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 14,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 17,
+      "elsewhere": 0,
+      "spent": 17
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 17
+  },
+  {
+   "function": "memory (with a ground, before the no-ground check)",
+   "name": "memory cell, output port",
+   "file": "parts/derived.json",
+   "hit": 0,
+   "nodes": 7,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "S on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 1,
+      "drained": 0,
+      "elsewhere": 2,
+      "spent": 3
+     },
+     "S on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 1,
+      "drained": 2,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "R on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "R on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 2,
+      "elsewhere": -2,
+      "spent": 3
+     },
+     "Rd on 0": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "Rd on 1": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  },
+  {
+   "function": "gain 2 (with a ground, before the no-ground check)",
+   "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+   "file": "parts/derived.json",
+   "hit": 4,
+   "nodes": 4,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 12,
+      "answer": 6,
+      "grounds": 9,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 9
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 3,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 0,
+      "grounds": 6,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 6
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 9
+  },
+  {
+   "function": "full adder (composed, not canonical)",
+   "name": "full adder: two half adders by refusal and the OR by refusal",
+   "file": "parts/composed.json",
+   "hit": 6,
+   "nodes": 16,
+   "rule_set": "pushback+fit+inlet",
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "orbs_spent": {
+    "clock": 12,
+    "per_event": {
+     "A": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "B": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "C": {
+      "inputs": 3,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 0,
+      "elsewhere": 0,
+      "spent": 0
+     },
+     "AB": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "AC": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "BC": {
+      "inputs": 6,
+      "wells": 0,
+      "answer": 3,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     },
+     "ABC": {
+      "inputs": 9,
+      "wells": 0,
+      "answer": 6,
+      "grounds": 0,
+      "drained": 3,
+      "elsewhere": 0,
+      "spent": 3
+     }
+    },
+    "idle_per_period": 0.0,
+    "idle": {
+     "inputs": 0,
+     "wells": 0,
+     "answer": 0,
+     "grounds": 0,
+     "drained": 0,
+     "elsewhere": 0
+    },
+    "how": "orbs spent = orbs taken from the reservoir (inputs and well pumps the graph accepted; a refused packet goes straight back and isn't taken) minus orbs given out of the exits (every exit is an answer). Orbs into a ground node or a drain are both spent. Per event kind: a run with the event on a clock tick after the boot, minus the same run with no event, over the event's tick and the next 63 ticks, tried on 6 successive clock ticks. Idle: an empty run of 24 clock periods after the boot, per period. Information only (Kayra, 2026-12-01)."
+   },
+   "worst": 3
+  }
+ ]
+}

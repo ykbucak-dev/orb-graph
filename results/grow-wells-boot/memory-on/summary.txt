@@ -1,0 +1,20 @@
+Growing search, 2026-11-26: {'targets': 'memory', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.3, 'well_k': 4, 'out': 'results/grow-wells-boot/memory-on', 'quiet': True, 'boot': 64, 'p_cross': 0.5}
+
+memory       pushback+fit+inlet hit in 0/6 runs, best scores [0.993, 0.983, 0.987, 0.983, 0.977, 0.988], 1,843,200 graphs, 175.9 s (95.4 us/graph); grew at generations [[102, 162, 222], [142, 242], [105, 199, 259], [73, 161, 243], [127, 196, 256], [136, 227]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+memory pushback+fit+inlet: score 0.993, 6 nodes, pulse 1
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 18/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 2, 0, 0, 0, 0], to exit 0, rears ['node 1', 'node 2', 'node 3', 'sender', 'sender', 'sender'], well 2 orbs every 4 ticks
+  node 1: to nodes [0, 1, 0, 2, 0, 0], to exit 0, rears ['node 0', 'drain', 'sender', 'node 3', 'sender', 'node 0']
+  node 2: to nodes [0, 2, 0, 2, 0, 1], to exit 0, rears ['node 3', 'exit', 'exit', 'node 0', 'sender', 'exit']
+  node 3: to nodes [1, 1, 0, 0, 0, 0], to exit 0, rears ['exit', 'sender', 'node 2', 'node 3', 'sender', 'sender'], well 2 orbs every 2 ticks
+  node 4: to nodes [0, 2, 0, 0, 0, 0], to exit 1, rears ['sender', 'sender', 'sender', 'sender', 'sender', 'node 2']
+  node 5: to nodes [0, 0, 2, 2, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender', 'sender']
+
+Hits (pruned to the smallest weights that still pass):

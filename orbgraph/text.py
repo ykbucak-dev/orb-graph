@@ -1,0 +1,535 @@
+"""The text format (roadmap step 4, decided by Kayra 2026-11-30): a part as a small plain text file.
+
+It is a second spelling of a part's JSON, not a model of its own: `read` turns a text into exactly the
+dict a part file holds (weights, rears, wells, delays, inputs, ...), `write` turns such a dict into
+text, and the simulator never sees the text. See README "The text format".
+
+    part "memory cell"
+    function memory
+    origin hand-built
+    rules pushback+fit+inlet
+    m 3
+
+    nodes S R Rd M G R2
+    inputs S R Rd
+
+    S  2-> M   rear drain
+    Rd 3-> M   rear exit
+
+One edge per line, the weight in the arrow; extras after an edge (rear, delay) or a well (every) are
+keyword pairs in any order. Defaults are left out: weight 0, rear back to the sender, delay 1.
+"""
+
+import hashlib
+import json
+import re
+import shlex
+
+from . import fileformat as F
+from . import controllers as C
+from . import sim
+
+NAME = re.compile(r"^[A-Za-z_][A-Za-z0-9_.]*$")
+ARROW = re.compile(r"^(\d+)->$")
+PLAIN = re.compile(r"^[A-Za-z0-9_.+/=,:()-]+$")  # a word written without quotes
+RESERVED = {"exit", "drain", "back"}
+FLAGS = ("orbs_fed", "settings_edited", "agent")
+DF_KEYS = ("name", "file", "hit", "origin")
+# keys the format spells with its own lines; every other key of a part is a `meta` line
+OWN = {"name", "target", "origin", "designed", "derived_from", "steps", "rule_set", "rules", "pulse", "clock",
+       "gain", "label", "outside", "N", "nodes", "inputs", "outputs", "weights", "rears", "wells", "delays"}
+
+
+class FormatError(ValueError):
+    """A text that can't be read, with the line number."""
+
+
+# ---- the graph, filled in --------------------------------------------------------------------
+
+def exits_of(h):
+    return len(h["weights"][0]) - len(h["weights"])
+
+
+def graph(h):
+    """A part's graph with every default filled in: (weights, rears, wells, delays), plain lists.
+    A part with no "rears" has every rear 0, no "wells" no wells, no "delays" every delay 1."""
+    N = len(h["weights"])
+    E = exits_of(h)
+    W = [list(map(int, r)) for r in h["weights"]]
+    R = [list(map(int, r)) for r in h["rears"]] if h.get("rears") is not None else [[0] * N for _ in range(N)]
+    wl = [list(map(int, r)) for r in h["wells"]] if h.get("wells") is not None else [[0, 0] for _ in range(N)]
+    D = [list(map(int, r)) for r in h["delays"]] if h.get("delays") is not None else [[1] * (N + E) for _ in range(N)]
+    return W, R, wl, D
+
+
+def fingerprint(h):
+    """A short code for the graph alone (Kayra, 2026-11-30): weights, rears, wells, delays and the
+    number of exits. Names, comments and line order don't change it; reordering the nodes does (it
+    changes the arrays), and so does any change to an edge, rear, well or delay."""
+    W, R, wl, D = graph(h)
+    blob = json.dumps({"weights": W, "rears": R, "wells": wl, "delays": D, "exits": exits_of(h)},
+                      separators=(",", ":"))
+    return hashlib.sha256(blob.encode()).hexdigest()[:12]
+
+
+def same_part(a, b):
+    """Two part dicts are the same part: the same graph (defaults filled in) and the same other keys."""
+    if graph(a) != graph(b):
+        return False
+    rest = lambda h: {k: v for k, v in h.items() if k not in ("weights", "rears", "wells", "delays")}  # noqa: E731
+    return rest(a) == rest(b)
+
+
+# ---- writing -----------------------------------------------------------------------------------
+
+def q(s):
+    """A word as the text writes it: bare when it is plain, else in double quotes."""
+    s = str(s)
+    if s and PLAIN.match(s) and not s.startswith("-"):
+        return s
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def default_names(h):
+    """Node names: the part's own, else the input names and n<row> for the rest."""
+    N = len(h["weights"])
+    if h.get("nodes"):
+        return list(h["nodes"])
+    names = [f"n{i}" for i in range(N)]
+    for k, i in (h.get("inputs") or {}).items():
+        if NAME.match(k) and k not in RESERVED and k not in names:
+            names[i] = k
+    return names
+
+
+def write(h, generated=None, card=None, names=None, order=None):
+    """The text of a part. `generated`: (file, hit, key) of the JSON this text is made from, which
+    puts a "generated, don't edit" line on top. `card`: a checker card (dict) for the card block.
+    `names` overrides the node names; `order` lists the rows in the order to write them (the nodes
+    line follows it, so the arrays read back are permuted the same way)."""
+    W, R, wl, D = graph(h)
+    N, E = len(W), exits_of(h)
+    nm = list(names) if names is not None else default_names(h)
+    order = list(range(N)) if order is None else list(order)
+    if sorted(order) != list(range(N)):
+        raise ValueError("order must list every row once")
+    _check_names(nm)
+    out = []
+    if generated:
+        f, hit, key = generated
+        out.append("generated from " + q(f) + f" hit {hit}" + (f" key {q(key)}" if key else ""))
+        out.append("# generated by tools/orb_text.py: don't edit this file, edit the JSON and run it again")
+    out.append(f"format {F.FORMAT}")  # the file format's version (Kayra, 2026-12-02); missing = 1
+    if "name" in h:
+        out.append("part " + q(h["name"]))
+    if "target" in h:
+        out.append("function " + q(h["target"]))
+    if "gain" in h:
+        out.append(f"gain {int(h['gain'])}")
+    if "origin" in h:
+        out.append("origin " + q(h["origin"]))
+    if "designed" in h:
+        out.append("designed " + q(h["designed"]))
+    df = h.get("derived_from")
+    meta = {k: v for k, v in h.items() if k not in OWN}
+    if df is not None:
+        if isinstance(df, dict) and "name" in df and set(df) <= set(DF_KEYS) \
+                and all(isinstance(df[k], str) for k in df if k != "hit") and isinstance(df.get("hit", 0), int):
+            out.append("derived from " + q(df["name"]) + "".join(f" {k} {q(df[k])}" for k in DF_KEYS[1:] if k in df))
+        else:
+            meta["derived_from"] = df
+    if "steps" in h:
+        out.append("steps" + "".join(" " + q(s) for s in h["steps"]))
+    if "rule_set" in h and sim.rule_set(h["rule_set"]) == h.get("rules"):
+        out.append("rules " + q(h["rule_set"]))
+    else:
+        for k in ("rule_set", "rules"):
+            if k in h:
+                meta[k] = h[k]
+    if "pulse" in h:
+        out.append(f"m {int(h['pulse'])}" + (f"   clock {int(h['clock'])}" if "clock" in h else ""))
+    elif "clock" in h:
+        meta["clock"] = h["clock"]
+    if "label" in h or "outside" in h:
+        o = h.get("outside")
+        flags = [k for k in FLAGS if isinstance(o, dict) and o.get(k)]
+        if isinstance(o, dict) and C.record(**{k: True for k in flags}) == {"label": h.get("label"), "outside": o}:
+            out.append("label " + q(h["label"]) + "".join(" " + k.replace("_", "-") for k in flags))
+        else:
+            for k in ("label", "outside"):
+                if k in h:
+                    meta[k] = h[k]
+    for k, v in meta.items():
+        out.append(f"meta {k} " + json.dumps(v, separators=(", ", ": ")))
+    out.append("")
+    out.append("nodes " + " ".join(nm[i] for i in order))
+    ins = h.get("inputs") or {}
+    out.append("inputs " + " ".join(k if nm[i] == k else f"{k}={nm[i]}" for k, i in ins.items()))
+    if "outputs" in h or E > 1:
+        outs = h.get("outputs")
+        for e in range(E):
+            out.append(f"exit {e}" + (" target " + q(outs[e]) if outs is not None else ""))
+    for i in order:
+        if wl[i] != [0, 0]:
+            out.append(f"well {nm[i]} {wl[i][0]} every {wl[i][1]}")
+    T = [sum(r) for r in W]
+    sinks = set(sinks_of(h))
+    out.append("# thresholds: " + ", ".join(f"{nm[i]} {T[i]}" + (" (ground)" if T[i] == 0 else " (waste sink)" if i in sinks
+                                                                 else "") for i in order))
+    if sinks:  # a comment, worked out from the graph like the thresholds (orbgraph/sinks.py)
+        out.append("# waste sinks: " + ", ".join(nm[i] for i in order if i in sinks)
+                   + ": room 1, so every dump packet (2 orbs or more) is refused and drains back to the reservoir")
+    out.append("")
+    width = max(len(nm[i]) for i in range(N))
+    tw = max([len(nm[j]) for j in range(N)] + [len("exit") + (len(f" {E - 1}") if E > 1 else 0)])
+    cols = [*order, *range(N, N + E)]
+    for i in order:
+        for j in cols:
+            rear = R[i][j] if j < N else 0
+            if W[i][j] == 0 and rear == 0 and D[i][j] == 1:
+                continue
+            tgt = nm[j] if j < N else ("exit" if E == 1 else f"exit {j - N}")
+            line = f"{nm[i]:<{width}} {W[i][j]}-> {tgt:<{tw}}"
+            extra = []
+            if rear:
+                extra.append("rear " + ("exit" if rear == -1 else "drain" if rear == -2 else nm[rear - 1]))
+            if D[i][j] != 1:
+                extra.append(f"delay {D[i][j]}")
+            out.append((line + "   " + "   ".join(extra)).rstrip())
+    if card is not None:
+        out.append("")
+        out.extend(card_lines(card, fingerprint(h)))
+    return "\n".join(out) + "\n"
+
+
+def sinks_of(h):
+    """The part's waste sinks (orbgraph/sinks.py), found from the graph: node numbers."""
+    from .sinks import waste_sinks
+    W, R, wl, _ = graph(h)
+    ins = h.get("inputs") or {}
+    return waste_sinks(W, R, wl, ins.values() if isinstance(ins, dict) else ins)
+
+
+def _check_names(nm):
+    seen = set()
+    for n in nm:
+        if not NAME.match(n) or n in RESERVED:
+            raise ValueError(f"bad node name {n!r}: letters, digits, _ and ., not starting with a digit, "
+                             f"and not one of {sorted(RESERVED)}")
+        if n in seen:
+            raise ValueError(f"node name {n!r} used twice")
+        seen.add(n)
+
+
+# ---- the card block ------------------------------------------------------------------------------
+
+def _ranges(xs):
+    out, i = [], 0
+    while i < len(xs):
+        j = i
+        while j + 1 < len(xs) and xs[j + 1] == xs[j] + 1:
+            j += 1
+        out.append(str(xs[i]) if i == j else f"{xs[i]}-{xs[j]}")
+        i = j + 1
+    return ", ".join(out)
+
+
+def card_lines(c, fp):
+    """The card block: what the checker measured, as `key value` lines under `card`. `fp` is the
+    fingerprint of the graph the card was measured on."""
+    from .standard import CHECK_NAMES, CHECKS
+    checks = c.get("checks", {})
+    passed = [CHECK_NAMES[k] for k in CHECKS if checks.get(k)]
+    cl = c.get("clocks_that_work")
+    rows = [("fingerprint", fp),
+            ("from", f"{c['_from']}" if c.get("_from") else None),
+            ("target", c.get("target") + (f" ({c['kind']})" if c.get("kind", "plain") != "plain" else "")),
+            ("outputs", ", ".join(c["outputs"]) if c.get("exits", 1) > 1 else None),
+            ("checks", "all six" if c.get("meets") else (", ".join(passed) or "none")),
+            ("library part", "yes" if c.get("library_part") else "no"),
+            ("m", c.get("m")), ("clock", c.get("clock")),
+            ("delay", c["delay"] if c.get("delay") is not None else "varies"),
+            ("settle", c["settle_time"] if c.get("settle_time") is not None else "never"),
+            ("cycle", c["cycle_time"] if c.get("cycle_time") is not None else "unknown"),
+            ("clocks that work", "not measured" if cl is None else _ranges(cl) if cl else "none"),
+            ("inputs at rest", "all taken" if c.get("inputs_taken_at_rest") else "some refused (allowed)"),
+            ("waste sinks", (", ".join(c["waste_sinks"]) + (" (stayed empty)" if not c.get("sink_filled")
+                                                            else f" (FILLED on {c['sink_filled']} ticks)"))
+             if c.get("waste_sinks") else None),
+            ("drained", _drained_text(c)),
+            ("rules", c.get("rule_set")),
+            ("protocol", _protocol_text(c.get("protocol"))),
+            ("notes", "; ".join(c["notes"]) if c.get("notes") else None)]
+    out = ["card   # written from the checker's card file; edits here are overwritten"]
+    for k, v in rows:
+        if v is not None:
+            out.append(f"  {k:<18}{v}")
+    return out
+
+
+def _drained_text(c):
+    """Drained orbs per event kind (each kind's counts seen), and per empty period of a wait."""
+    d = c.get("drained")
+    if d is None:
+        return None
+    kinds = ", ".join(f"{e} " + "/".join(str(v) for v in per) for e, per in d.items())
+    idle = "/".join(str(v) for v in (c.get("drained_idle") or {0: 0}))
+    return f"{kinds}; idle {idle} per period"
+
+
+def _protocol_text(p):
+    if not p:
+        return None
+    bits = [f"boot {p['boot']}" if "boot" in p else None, f"window {p['window']}" if "window" in p else None,
+            p.get("scripts")]
+    if p.get("reading"):
+        bits.append("pipelined reading")
+    return ", ".join(b for b in bits if b)
+
+
+# ---- reading -------------------------------------------------------------------------------------
+
+def _words(s, n):
+    try:
+        return shlex.split(s, comments=True, posix=True)
+    except ValueError as e:
+        raise FormatError(f"line {n}: {e}") from None
+
+
+def _pairs(words, n, allowed, what):
+    """Keyword extras: `key value` pairs in any order, each key at most once."""
+    if len(words) % 2:
+        raise FormatError(f"line {n}: extras after {what} come in pairs (keyword value), got {' '.join(words)!r}")
+    out = {}
+    for k, v in zip(words[::2], words[1::2]):
+        if k not in allowed:
+            raise FormatError(f"line {n}: unknown keyword {k!r} after {what} (known: {', '.join(allowed)})")
+        if k in out:
+            raise FormatError(f"line {n}: {k!r} given twice")
+        out[k] = v
+    return out
+
+
+def _one(w, n):
+    if len(w) != 2:
+        raise FormatError(f"line {n}: {w[0]!r} takes one value (put text with spaces in double quotes)")
+    return w[1]
+
+
+def _int(v, n, what, low=0):
+    if not re.fullmatch(r"\d+", v) or int(v) < low:
+        raise FormatError(f"line {n}: {what} must be a whole number {low} or more, got {v!r}")
+    return int(v)
+
+
+def read(text):
+    """A text -> (part dict, info). info: {"generated": (file, hit, key) or None, "card": dict or None,
+    "names": node names}. The part dict is what a part file holds; it never contains the card."""
+    h, meta = {}, {}
+    nodes = None
+    inputs_raw = None
+    exits = {}
+    wells = {}
+    edges = []
+    generated = None
+    card = None
+    seen = set()
+    lines = text.splitlines()
+    n = 0
+    while n < len(lines):
+        raw = lines[n]
+        n += 1
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        if raw[0].isspace():
+            raise FormatError(f"line {n}: only card lines are indented")
+        head = raw.split(None, 1)[0]
+        if head == "meta":  # meta KEY JSON: the rest of the line is JSON
+            parts = raw.split(None, 2)
+            if len(parts) < 3:
+                raise FormatError(f"line {n}: meta needs a key and a JSON value")
+            try:
+                meta[parts[1]] = json.loads(parts[2])
+            except json.JSONDecodeError as e:
+                raise FormatError(f"line {n}: meta {parts[1]}: bad JSON ({e})") from None
+            continue
+        if head == "card":
+            if card is not None:
+                raise FormatError(f"line {n}: a second card block")
+            card = {}
+            while n < len(lines) and (not lines[n].strip() or lines[n][0].isspace()):
+                body = lines[n].strip()
+                n += 1
+                if body and not body.startswith("#"):
+                    key, *val = re.split(r"\s{2,}", body, maxsplit=1)
+                    card[key] = val[0] if val else ""
+            continue
+        w = _words(raw, n)
+        if not w:
+            continue
+        if len(w) >= 3 and re.fullmatch(r"-\d+->", w[1]):
+            raise FormatError(f"line {n}: write the weight before the arrow, {w[1][1:]} (not {w[1]})")
+        if len(w) >= 3 and ARROW.match(w[1]):
+            edges.append((n, w))
+            continue
+        key = w[0]
+        once = {"part", "function", "gain", "origin", "designed", "derived", "steps", "rules", "m", "label",
+                "nodes", "inputs", "generated", "format"}
+        if key in once:
+            if key in seen:
+                raise FormatError(f"line {n}: {key!r} given twice")
+            seen.add(key)
+        if key == "format":  # the file format's version: a newer one than this code knows is refused
+            try:
+                F.check({"format": _int(_one(w, n), n, "format", 1)}, f"line {n}")
+            except ValueError as e:
+                raise FormatError(str(e)) from None
+        elif key == "part":
+            h["name"] = _one(w, n)
+        elif key == "function":
+            h["target"] = _one(w, n)
+        elif key == "gain":
+            h["gain"] = _int(_one(w, n), n, "gain", 1)
+        elif key == "origin":
+            h["origin"] = _one(w, n)
+        elif key == "designed":
+            h["designed"] = _one(w, n)
+        elif key == "derived":
+            if len(w) < 3 or w[1] != "from":
+                raise FormatError(f"line {n}: write `derived from \"name\" file ... hit ...`")
+            df = {"name": w[2]}
+            for k, v in _pairs(w[3:], n, DF_KEYS[1:], "derived from").items():
+                df[k] = _int(v, n, "hit") if k == "hit" else v
+            h["derived_from"] = df
+        elif key == "steps":
+            h["steps"] = w[1:]
+        elif key == "rules":
+            name = _one(w, n)
+            try:
+                h["rules"] = sim.rule_set(name)
+            except ValueError as e:
+                raise FormatError(f"line {n}: {e}") from None
+            h["rule_set"] = name
+        elif key == "m":
+            if len(w) < 2:
+                raise FormatError(f"line {n}: m needs a number")
+            h["pulse"] = _int(w[1], n, "m", 1)
+            for k, v in _pairs(w[2:], n, ("clock",), "m").items():
+                h["clock"] = _int(v, n, "clock", 1)
+        elif key == "label":
+            if len(w) < 2:
+                raise FormatError(f"line {n}: label needs a name")
+            flags = {}
+            for f in w[2:]:
+                k = f.replace("-", "_")
+                if k not in FLAGS:
+                    raise FormatError(f"line {n}: unknown label flag {f!r} (known: orbs-fed, settings-edited, agent)")
+                flags[k] = True
+            rec = C.record(**flags)
+            if rec["label"] != w[1]:
+                raise FormatError(f"line {n}: label {w[1]!r} doesn't match its flags (they make {rec['label']!r})")
+            h.update(rec)
+        elif key == "generated":
+            if len(w) < 2 or w[1] != "from" or len(w) < 3:
+                raise FormatError(f"line {n}: write `generated from FILE hit N`")
+            p = _pairs(w[3:], n, ("hit", "key"), "generated from")
+            generated = (w[2], _int(p["hit"], n, "hit") if "hit" in p else None, p.get("key"))
+        elif key == "nodes":
+            nodes = w[1:]
+            try:
+                _check_names(nodes)
+            except ValueError as e:
+                raise FormatError(f"line {n}: {e}") from None
+        elif key == "inputs":
+            inputs_raw = (n, w[1:])
+        elif key == "exit":
+            if len(w) < 2:
+                raise FormatError(f"line {n}: exit needs its number")
+            e = _int(w[1], n, "an exit number")
+            if e in exits:
+                raise FormatError(f"line {n}: exit {e} given twice")
+            exits[e] = _pairs(w[2:], n, ("target",), f"exit {e}").get("target")
+        elif key == "well":
+            if len(w) < 3:
+                raise FormatError(f"line {n}: write `well NODE n every k`")
+            node = w[1]
+            if node in wells:
+                raise FormatError(f"line {n}: a second well on {node!r}")
+            p = _pairs(w[3:], n, ("every",), "a well")
+            if "every" not in p:
+                raise FormatError(f"line {n}: a well needs `every k`")
+            wells[node] = (n, [_int(w[2], n, "a well's pump"), _int(p["every"], n, "a well's every", 1)])
+        else:
+            raise FormatError(f"line {n}: don't know {key!r}")
+    if nodes is None:
+        raise FormatError("no `nodes` line")
+    idx = {name: i for i, name in enumerate(nodes)}
+    N = len(nodes)
+
+    def node_at(name, n):
+        if name not in idx:
+            raise FormatError(f"line {n}: unknown node {name!r}")
+        return idx[name]
+
+    # exits: numbered 0..E-1; the count is the most any line uses (at least 1)
+    used = [int(w[3]) for _, w in edges if w[2] == "exit" and len(w) > 3 and re.fullmatch(r"\d+", w[3])]
+    E = max([1] + [e + 1 for e in exits] + [e + 1 for e in used])
+    if exits and sorted(exits) != list(range(E)):
+        raise FormatError(f"exit lines must name every exit 0 to {E - 1}")
+    W = [[0] * (N + E) for _ in range(N)]
+    R = [[0] * N for _ in range(N)]
+    D = [[1] * (N + E) for _ in range(N)]
+    written = set()
+    for n, w in edges:
+        i = node_at(w[0], n)
+        wt = int(ARROW.match(w[1]).group(1))
+        rest = w[3:]
+        if w[2] == "exit":
+            e = 0
+            if rest and re.fullmatch(r"\d+", rest[0]):
+                e, rest = int(rest[0]), rest[1:]
+            elif E > 1:
+                raise FormatError(f"line {n}: this part has {E} exits, so say which: `exit 0`, `exit 1`, ...")
+            j = N + e
+        else:
+            j = node_at(w[2], n)
+        if (i, j) in written:
+            raise FormatError(f"line {n}: the edge {w[0]} -> {' '.join(w[2:3])} is written twice")
+        written.add((i, j))
+        W[i][j] = wt
+        for k, v in _pairs(rest, n, ("rear", "delay"), "an edge").items():
+            if k == "rear":
+                if j >= N:
+                    raise FormatError(f"line {n}: an edge into an exit has no rear (nothing refuses it)")
+                R[i][j] = -1 if v == "exit" else -2 if v == "drain" else 0 if v == "back" else node_at(v, n) + 1
+            else:
+                D[i][j] = _int(v, n, "a delay")
+    wl = [[0, 0] for _ in range(N)]
+    for name, (n, v) in wells.items():
+        wl[node_at(name, n)] = v
+    inputs = {}
+    if inputs_raw is not None:
+        n, ws = inputs_raw
+        for s in ws:
+            k, _, name = s.partition("=")
+            if k in inputs:
+                raise FormatError(f"line {n}: input {k!r} given twice")
+            inputs[k] = node_at(name or k, n)
+    h["N"] = N
+    if nodes != default_names({"weights": W, "inputs": inputs}):
+        h["nodes"] = list(nodes)
+    h["inputs"] = inputs
+    if exits and any(t is not None for t in exits.values()):
+        if any(t is None for t in exits.values()):
+            raise FormatError("give every exit a target, or none")
+        h["outputs"] = [exits[e] for e in range(E)]
+    h["weights"] = W
+    h["rears"] = R
+    h["wells"] = wl
+    if any(d != 1 for row in D for d in row):
+        h["delays"] = D
+    for k, v in meta.items():
+        if k in h:
+            raise FormatError(f"meta {k} is spelled by its own line; don't give it twice")
+        h[k] = v
+    return h, {"generated": generated, "card": card, "names": list(nodes)}

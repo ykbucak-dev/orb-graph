@@ -1,0 +1,392 @@
+[
+ {
+  "name": "AND grow-delays-wide #0",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 0
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-delays-wide #0, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 0
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 0,
+   "name": "AND grow-delays-wide #0",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-delays-wide #1",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 1
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-delays-wide #1, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 1
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 1,
+   "name": "AND grow-delays-wide #1",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ],
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "AND grow-delays-wide #2",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 2
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 3,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-delays-wide #2, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 2
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 4,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-delays-wide/hits.json",
+   "hit": 2,
+   "name": "AND grow-delays-wide #2",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ }
+]

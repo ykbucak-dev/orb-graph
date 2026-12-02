@@ -1,0 +1,42 @@
+Growing search, 2026-11-25: {'targets': 'A AND NOT B', 'K': 2, 'rules': 'pushback,no-pushback-keep,no-pushback-spill', 'runs': 2, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'out': 'results/grow-small-anotb', 'quiet': False, 'p_cross': 0.5, 'immigrants': 0.03}
+
+A AND NOT B  pushback           hit in 0/2 runs, best scores [0.867, 0.868], 614,400 graphs, 23.1 s (37.5 us/graph); grew at generations [[68, 143, 228, 288], [62, 148, 208, 280]]
+A AND NOT B  no-pushback-keep   hit in 0/2 runs, best scores [0.861, 0.867], 614,400 graphs, 13.1 s (21.3 us/graph); grew at generations [[60, 120, 255], [60, 120, 180, 298]]
+A AND NOT B  no-pushback-spill  hit in 0/2 runs, best scores [0.899, 0.894], 614,400 graphs, 12.3 s (20.0 us/graph); grew at generations [[60, 191, 251], [60, 140, 206]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+A AND NOT B pushback: score 0.868, 5 nodes, pulse 4
+  A (should answer): 26/29
+  B (should be silent): 30/30
+  AB (should be silent): 13/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 2, 2, 1, 0], to exit 1
+  node 1: to nodes [0, 0, 1, 0, 1], to exit 0
+  node 2: to nodes [0, 0, 0, 0, 0], to exit 0
+  node 3: to nodes [0, 0, 1, 2, 0], to exit 0
+  node 4: to nodes [0, 1, 2, 2, 2], to exit 0
+
+A AND NOT B no-pushback-keep: score 0.867, 6 nodes, pulse 2
+  A (should answer): 27/29
+  B (should be silent): 29/30
+  AB (should be silent): 11/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 0, 2, 0, 0, 0], to exit 1
+  node 1: to nodes [0, 2, 1, 1, 2, 1], to exit 0
+  node 2: to nodes [2, 0, 0, 0, 1, 0], to exit 1
+  node 3: to nodes [0, 1, 0, 0, 0, 0], to exit 0
+  node 4: to nodes [0, 0, 0, 0, 0, 0], to exit 0
+  node 5: to nodes [0, 2, 2, 0, 0, 0], to exit 0
+
+A AND NOT B no-pushback-spill: score 0.899, 4 nodes, pulse 4
+  A (should answer): 26/29
+  B (should be silent): 26/30
+  AB (should be silent): 21/25
+  waits (should be silent): 80/80
+  node 0: to nodes [0, 1, 2, 1], to exit 0
+  node 1: to nodes [2, 1, 2, 0], to exit 0
+  node 2: to nodes [1, 1, 0, 0], to exit 0
+  node 3: to nodes [0, 2, 0, 1], to exit 2
+
+Hits (pruned to the smallest weights that still pass):

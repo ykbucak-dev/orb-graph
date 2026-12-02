@@ -1,0 +1,5 @@
+numpy
+numba
+pytest
+# for the GPU score (orbgraph/gpu.py), NVIDIA cards only:
+# numba-cuda[cu12]

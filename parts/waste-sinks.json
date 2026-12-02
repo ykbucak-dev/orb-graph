@@ -1,0 +1,469 @@
+{
+ "meta": {
+  "format": 1,
+  "about": "Library parts with their ground nodes made waste sinks (Kayra, 2026-12-01): spent orbs drain back to the reservoir instead of piling up. Made by tools/derive_sinks.py; the originals stay in the catalogue.",
+  "library_m": 3
+ },
+ "hits": [
+  {
+   "N": 4,
+   "pulse": 3,
+   "weights": [
+    [
+     3,
+     6,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "rears": [
+    [
+     0,
+     -2,
+     -2,
+     0
+    ],
+    [
+     0,
+     4,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     4
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "steps": [
+    "output port",
+    "scaled x3",
+    "ground made a waste sink (self-loop 1, drain rears)"
+   ],
+   "derived_from": {
+    "file": "results/grow-standard-small/hits.json",
+    "hit": 15,
+    "name": "AND grow-standard-small #15, output port, scaled x3",
+    "origin": "derived (found by search)"
+   },
+   "origin": "derived",
+   "name": "AND grow-standard-small #15, output port, scaled x3, waste sink",
+   "target": "AND",
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet"
+  },
+  {
+   "target": "copy",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     3,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 1,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/fanout.json",
+    "hit": 2,
+    "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "B never wired (checked as copy)",
+    "output cut into 3 + 3 (two exits)",
+    "ground made a waste sink (self-loop 1, drain rears)"
+   ],
+   "name": "gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3, waste sink",
+   "outputs": [
+    "copy",
+    "copy"
+   ]
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 144,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 2,
+   "seed": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 3,
+    "name": "A AND NOT B grow-wells-small/on #2, output port, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "output port",
+    "scaled x3",
+    "ground made a waste sink (self-loop 1, drain rears)"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #2, output port, scaled x3, waste sink"
+  },
+  {
+   "target": "A AND NOT B",
+   "N": 4,
+   "K": 2,
+   "pulse": 3,
+   "generation": 185,
+   "weights": [
+    [
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     3,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "inputs": {
+    "A": 0,
+    "B": 1
+   },
+   "exact_official": true,
+   "exact_held_out": true,
+   "rears": [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "wells": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "runs_on_wells": true,
+   "label": "blind-controlled",
+   "outside": {
+    "orbs_fed": true,
+    "settings_edited": false,
+    "agent": false
+   },
+   "rules": {
+    "pushback": true,
+    "keep_excess": true,
+    "inputs": "inlet",
+    "overflow": "fit"
+   },
+   "rule_set": "pushback+fit+inlet",
+   "run": 4,
+   "seed": 4,
+   "gain": 2,
+   "origin": "derived",
+   "derived_from": {
+    "file": "parts/derived.json",
+    "hit": 4,
+    "name": "A AND NOT B grow-wells-small/on #4, scaled x3",
+    "origin": "derived (found by search, scaled x3)"
+   },
+   "steps": [
+    "scaled x3",
+    "ground made a waste sink (self-loop 1, drain rears)"
+   ],
+   "name": "A AND NOT B grow-wells-small/on #4, scaled x3, waste sink"
+  }
+ ]
+}

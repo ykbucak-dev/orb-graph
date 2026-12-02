@@ -1,0 +1,327 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+memory cell: memory, 6 nodes, m 3, rules pushback+fit+inlet, hand-built, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 438 (each should be 3 orbs); sizes out: 3 orbs (438x); spread over more than one tick: 0
+  delay of the first orb out: Rd: 1 (438x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: no, answers by a bounce on edges [[2, 3]]
+  cycle time: 4 (all answers right from a gap of 2; wrong at gaps 1)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): bit 0: S 64/64, R 64/64, Rd 64/64; bit 1: S 64/64, R 64/64, Rd 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+A AND NOT B grow-wells-small/on #0: A AND NOT B, 4 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 1 orbs); sizes out: 1 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: no, answers by a bounce on edges [[0, 2]]
+  cycle time: 9 (all answers right from a gap of 9; wrong at gaps 1-8)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 0/64; refused during the scripts: 1173 (allowed)
+  verdict: misses: drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+A AND NOT B grow-wells-small/on #1: A AND NOT B, 4 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 1 orbs); sizes out: 1 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 9
+  drain outputs: no, answers by a bounce on edges [[2, 0]]
+  cycle time: 9 (all answers right from a gap of 9; wrong at gaps 1-8)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 0/64, B 0/64; refused during the scripts: 2354 (allowed)
+  verdict: misses: drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+A AND NOT B grow-wells-small/on #2: A AND NOT B, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 1 orbs); sizes out: 1 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: no, answers by a bounce on edges [[0, 0]]
+  cycle time: 4 (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+A AND NOT B grow-wells-small/on #3: A AND NOT B, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 1 orbs); sizes out: 1 orbs (403x), 2 orbs (188x); spread over more than one tick: 188
+  delay of the first orb out: A: 3 (591x)
+  clean reset within the clock period: 1187/1764 events; settle time never (577 events never settled)
+  drain outputs: no, answers by a bounce on edges [[0, 1]]
+  cycle time: unknown (all answers right from a gap of 7; wrong at gaps 1-6)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset, drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+A AND NOT B grow-wells-small/on #4: A AND NOT B, 4 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 591 (each should be 1 orbs); sizes out: 2 orbs (591x); spread over more than one tick: 0
+  delay of the first orb out: A: 2 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: exactly m out
+  note: gain candidate: puts out 2 x m in one tick (a gain-2 part)
+
+A AND NOT B grow-wells-small/on #5: A AND NOT B, 5 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 59/126 scripts (67 wrong answers, 0 noisy waits)
+  'on' answers: 524 (each should be 2 orbs); sizes out: 1 orbs (524x); spread over more than one tick: 0
+  delay of the first orb out: A: 1 (524x)
+  clean reset within the clock period: 69/1764 events; settle time never (1695 events never settled)
+  drain outputs: no, answers by a bounce on edges [[0, 1]]
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 0/64; refused during the scripts: 2346 (allowed)
+  verdict: misses: right answers, exactly m out, clean reset, drain outputs
+  note: wrong answers on the clock of 12
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+XOR grow-wells-boot/xor-on #0: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-on #1: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (1174x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 9
+  drain outputs: yes
+  cycle time: 11 (all answers right from a gap of 11; wrong at gaps 1-10)
+  clocks that work (1-24): 10, 12-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 1
+  note: meets the checks, but at m = 1, not the library's m = 3
+
+XOR grow-wells-boot/xor-on #2: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (591x), 2 orbs (583x); spread over more than one tick: 583
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 8
+  drain outputs: yes
+  cycle time: 10 (all answers right from a gap of 10; wrong at gaps 1-9)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: misses: exactly m out, in one tick
+
+XOR grow-wells-boot/xor-on #3: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (1174x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 1
+  note: meets the checks, but at m = 1, not the library's m = 3
+
+XOR grow-wells-boot/xor-on #4: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (1174x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 6
+  drain outputs: yes
+  cycle time: 6 (all answers right from a gap of 5; wrong at gaps 1-4)
+  clocks that work (1-24): 6-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 1
+  note: meets the checks, but at m = 1, not the library's m = 3
+
+XOR grow-wells-boot/xor-on #5: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-on #6: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (1174x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 2
+  drain outputs: yes
+  cycle time: 2 (all answers right from a gap of 2; wrong at gaps 1)
+  clocks that work (1-24): 2-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 1
+  note: meets the checks, but at m = 1, not the library's m = 3
+
+XOR grow-wells-boot/xor-on #7: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-on #8: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #0: XOR, 3 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 2 orbs); sizes out: 2 orbs (865x), 4 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 1198 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #1: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #2: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #3: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #4: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (865x), 2 orbs (309x); spread over more than one tick: 309
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 688/1764 events; settle time never (1076 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of 3; wrong at gaps 1-2)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 599 (allowed)
+  verdict: misses: exactly m out, in one tick, clean reset
+
+XOR grow-wells-boot/xor-off #5: XOR, 3 nodes, m 1, rules pushback+fit+inlet, found by search, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 1174 (each should be 1 orbs); sizes out: 1 orbs (1174x); spread over more than one tick: 0
+  delay of the first orb out: B: 1 (583x); A: 1 (591x)
+  clean reset within the clock period: 1764/1764 events; settle time 2
+  drain outputs: yes
+  cycle time: 2 (all answers right from a gap of 2; wrong at gaps 1)
+  clocks that work (1-24): 2-24
+  inputs taken at rest (phases): rest: A 64/64, B 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 1
+  note: meets the checks, but at m = 1, not the library's m = 3
+
+NOT grow-not-quiet #0: NOT, 2 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (889 wrong answers, 0 noisy waits)
+  'on' answers: 875 (each should be 2 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 875
+  delay of the first orb out: -: 0 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 5
+  drain outputs: no, answers by a bounce on edges [[1, 0]]
+  cycle time: 8 (all answers right from a gap of 8; wrong at gaps 1-7)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 1778 (allowed)
+  verdict: misses: right answers, exactly m out, in one tick, drain outputs
+  note: wrong answers on the clock of 12
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+NOT grow-not-quiet #1: NOT, 2 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (889 wrong answers, 0 noisy waits)
+  'on' answers: 875 (each should be 2 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 875
+  delay of the first orb out: -: 0 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 5
+  drain outputs: no, answers by a bounce on edges [[1, 0]]
+  cycle time: 8 (all answers right from a gap of 8; wrong at gaps 1-7)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 1778 (allowed)
+  verdict: misses: right answers, exactly m out, in one tick, drain outputs
+  note: wrong answers on the clock of 12
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+NOT grow-not-quiet #2: NOT, 2 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 875 (each should be 2 orbs); sizes out: 1 orbs (403x), 2 orbs (472x); spread over more than one tick: 472
+  delay of the first orb out: -: 3 (472x), 7 (403x)
+  clean reset within the clock period: 678/1764 events; settle time never (928 events never settled)
+  drain outputs: no, answers by a bounce on edges [[1, 1]]
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 1778 (allowed)
+  verdict: misses: exactly m out, in one tick, fixed delay, clean reset, drain outputs
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+NOT grow-not-quiet #3: NOT, 2 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 2/126 scripts (409 wrong answers, 0 noisy waits)
+  'on' answers: 875 (each should be 2 orbs); sizes out: 1 orbs (470x), 2 orbs (405x); spread over more than one tick: 405
+  delay of the first orb out: -: 3 (405x), 7 (470x)
+  clean reset within the clock period: 1764/1764 events; settle time 8
+  drain outputs: no, answers by a bounce on edges [[1, 1]]
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 16/64; refused during the scripts: 818 (allowed)
+  verdict: misses: right answers, exactly m out, in one tick, fixed delay, drain outputs
+  note: wrong answers on the clock of 12
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+NOT grow-not-quiet #4: NOT, 2 nodes, m 2, rules pushback+fit+inlet, found by search, runs on wells: True
+  on a clock of 12 ticks: right answers 0/126 scripts (889 wrong answers, 0 noisy waits)
+  'on' answers: 875 (each should be 2 orbs); sizes out: 3 orbs (875x); spread over more than one tick: 875
+  delay of the first orb out: -: 0 (875x)
+  clean reset within the clock period: 1764/1764 events; settle time 5
+  drain outputs: no, answers by a bounce on edges [[1, 0]]
+  cycle time: 8 (all answers right from a gap of 8; wrong at gaps 1-7)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 0/64; refused during the scripts: 1778 (allowed)
+  verdict: misses: right answers, exactly m out, in one tick, drain outputs
+  note: wrong answers on the clock of 12
+  note: answers with a bounce out of the exit: needs an output port to drain
+
+Skipped (NOT hits made with the old power test; they count only when found again with the quiet test): results/grow-wells-boot/not-on/hits.json hit 0, results/grow-wells-boot/not-on/hits.json hit 1, results/grow-wells-boot/not-on/hits.json hit 2, results/grow-wells-boot/not-off/hits.json hit 0, results/grow-wells-boot/not-off/hits.json hit 1
+5 of 27 parts meet the standard: XOR grow-wells-boot/xor-on #1; XOR grow-wells-boot/xor-on #3; XOR grow-wells-boot/xor-on #4; XOR grow-wells-boot/xor-on #6; XOR grow-wells-boot/xor-off #5
+parts passing each check: right answers 22, exactly m out 9, in one tick 11, fixed delay 25, clean reset 15, drain outputs 16
+library parts (all six checks, m = 3): 0 of 27
+inputs taken at rest by every input: 19 of 27 (information only)
+gain candidates: A AND NOT B grow-wells-small/on #4

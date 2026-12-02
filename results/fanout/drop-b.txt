@@ -1,0 +1,32 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+buffer without B's node: hit 4 minus node 1, 6 out: copy (gain 2), 3 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, B never wired (checked as copy), node 1 (B's node) removed
+  on a clock of 12 ticks: right answers 0/126 scripts (471 wrong answers, 0 noisy waits)
+  'on' answers: 403 (each should be 6 orbs); sizes out: 6 orbs (403x); spread over more than one tick: 0
+  delay of the first orb out: A: 1 (403x)
+  clean reset within the clock period: 885/1764 events; settle time never (879 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64; refused during the scripts: 1209 (allowed)
+  verdict: misses: right answers, clean reset
+  note: wrong answers on the clock of 12
+
+buffer without B's node: hit 4 minus node 1, 3 + 3: copy, 2 exits (copy, copy), 3 nodes, m 3, rules pushback+fit+inlet, derived, runs on wells: True
+  derived from A AND NOT B grow-wells-small/on #4, scaled x3: scaled x3, B never wired (checked as copy), node 1 (B's node) removed, output cut into 3 + 3 (two exits)
+  on a clock of 12 ticks: right answers 0/126 scripts (942 wrong answers, 0 noisy waits)
+  'on' answers: 806 (counted per exit) (each should be 3 orbs); sizes out: 3 orbs (806x); spread over more than one tick: 0
+  delay of the first orb out: A: 1 (806x)
+  clean reset within the clock period: 885/1764 events; settle time never (879 events never settled)
+  drain outputs: yes
+  cycle time: unknown (all answers right from a gap of more than 40; wrong at gaps 1-40)
+  clocks that work (1-24): none
+  inputs taken at rest (phases): rest: A 64/64; refused during the scripts: 1209 (allowed)
+  verdict: misses: right answers, clean reset
+  note: wrong answers on the clock of 12
+
+0 of 2 parts meet the standard
+parts passing each check: right answers 0, exactly m out 2, in one tick 2, fixed delay 2, clean reset 0, drain outputs 2
+library parts (all six checks, m = 3): 0 of 2
+inputs taken at rest by every input: 2 of 2 (information only)

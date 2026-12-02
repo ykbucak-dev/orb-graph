@@ -1,0 +1,2914 @@
+[
+ {
+  "part": "parts/hand-built.json #0: memory cell",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #0: memory cell, output port",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #1: A AND NOT B grow-wells-small/on #0, output port, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #2: A AND NOT B grow-wells-small/on #1, output port, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 3,
+   "settle_time": 9,
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 3,
+   "settle_time": 9,
+   "clean_judged": "the whole part",
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #3: A AND NOT B grow-wells-small/on #2, output port, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #4: A AND NOT B grow-wells-small/on #4, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #5: XOR grow-wells-boot/xor-on #1, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clean_judged": "the whole part",
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #6: XOR grow-wells-boot/xor-on #3, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #7: XOR grow-wells-boot/xor-on #4, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #8: XOR grow-wells-boot/xor-on #6, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 2,
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 2,
+   "clean_judged": "the whole part",
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #9: XOR grow-wells-boot/xor-off #5, scaled x3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 2,
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 2,
+   "clean_judged": "the whole part",
+   "clocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #10: NOT grow-not-quiet #4, output port",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 6,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "exact_m"
+  ]
+ },
+ {
+  "part": "parts/derived.json #11: NOT grow-not-quiet #4, output port, well retuned for P = 12",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 8,
+   "clocks": [
+    12
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 8,
+   "clean_judged": "the whole part",
+   "clocks": [
+    12
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/derived.json #12: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand)",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clocks": [
+    12
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clean_judged": "the whole part",
+   "clocks": [
+    12
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/fanout.json #0: splitter: A AND NOT B #4, output cut into 3 + 3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/fanout.json #1: gain-2 buffer: A AND NOT B #4 with B never wired, 6 out",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/fanout.json #2: gain-2 buffer: A AND NOT B #4 with B never wired, 3 + 3",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/not-family.json #0: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 12",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/not-family.json #1: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 15",
+  "clock": 15,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 12,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 12,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/not-family.json #2: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 18",
+  "clock": 18,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 14,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 14,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/not-family.json #3: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 21",
+  "clock": 21,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 16,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 16,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/not-family.json #4: NOT grow-not-quiet #4, output port, node 0 and port sized to m = 3 (hand), well matched to P = 24",
+  "clock": 24,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 18,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 18,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "parts/composed.json #0: composed OR: XOR + AND into one port (buffers on A and B, XOR padded by one relay)",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 6,
+   "settle_time": 8,
+   "clocks": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 6,
+   "settle_time": 6,
+   "clean_judged": "every part inside",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": [
+   "clocks that work"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #0 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #0 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #1 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #1 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #2 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #2 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 2,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 2,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #3 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #4 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #4 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #5 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clean_judged": "the whole part",
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #5 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 9,
+   "clean_judged": "the whole part",
+   "clocks": [
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #6 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 8,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 8,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #6 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 8,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 8,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "exact_m"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #7 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #7 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #8 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #8 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 6,
+   "clean_judged": "the whole part",
+   "clocks": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #9 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 0,
+   "settle_time": 5,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 0,
+   "settle_time": 5,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #9 not recipe",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clocks": [
+    12
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 1,
+   "settle_time": 10,
+   "clean_judged": "the whole part",
+   "clocks": [
+    12
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #10 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #10 not recipe",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "one_tick"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #11 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 8,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": false,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 8,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #11 not recipe",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "one_tick"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #12 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 40,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "one_tick"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #12 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": 40,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "one_tick"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #13 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 10,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 10,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #13 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 10,
+   "clocks": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 10,
+   "clean_judged": "the whole part",
+   "clocks": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #14 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 3,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 3,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #14 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 3,
+   "clocks": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 3,
+   "clean_judged": "the whole part",
+   "clocks": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #15 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": 1,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #15 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "pipelined": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": true,
+    "clean": true,
+    "drain_out": true
+   },
+   "meets": true,
+   "delay": 2,
+   "settle_time": 4,
+   "clean_judged": "the whole part",
+   "clocks": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "changed": []
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #16 as found",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": false
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "one_tick"
+  ]
+ },
+ {
+  "part": "results/grow-standard-small/hits.json #16 library",
+  "clock": 12,
+  "window": {
+   "checks": {
+    "right": true,
+    "exact_m": true,
+    "one_tick": true,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clocks": null
+  },
+  "pipelined": {
+   "checks": {
+    "right": false,
+    "exact_m": true,
+    "one_tick": false,
+    "fixed_delay": false,
+    "clean": false,
+    "drain_out": true
+   },
+   "meets": false,
+   "delay": null,
+   "settle_time": null,
+   "clean_judged": "the whole part",
+   "clocks": null
+  },
+  "changed": [
+   "right",
+   "one_tick"
+  ]
+ }
+]

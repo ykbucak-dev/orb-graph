@@ -1,0 +1,27 @@
+Growing search, 2026-11-26: {'targets': 'NOT,memory', 'K': 2, 'rules': 'pushback+fit', 'runs': 3, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'out': 'results/grow-fit-not-memory', 'quiet': True, 'p_cross': 0.5}
+
+NOT          pushback+fit       hit in 1/3 runs, best scores [1.0, 0.988, 0.988], 887,808 graphs, 117.9 s (132.8 us/graph); grew at generations [[239], [84, 252], [65, 125, 185, 245]]
+memory       pushback+fit       hit in 2/3 runs, best scores [1.0, 0.988, 1.0], 497,664 graphs, 65.6 s (131.8 us/graph); grew at generations [[114], [185], []]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+Hits (pruned to the smallest weights that still pass):
+
+NOT N=4 pushback+fit pulse 4 inputs {'P': 0, 'A': 1} official=True held_out=False
+  node 0: to nodes [2, 0, 1, 0], to exit 0, rears ['drain', 'sender', 'node 2', 'sender']
+  node 1: to nodes [1, 1, 1, 0], to exit 0, rears ['node 2', 'node 1', 'sender', 'sender']
+  node 2: to nodes [0, 1, 0, 1], to exit 1, rears ['sender', 'drain', 'sender', 'sender']
+  node 3: to nodes [2, 1, 0, 2], to exit 0, rears ['node 2', 'sender', 'sender', 'sender']
+
+memory N=5 pushback+fit pulse 3 inputs {'S': 0, 'R': 1, 'Rd': 2} official=True held_out=False
+  node 0: to nodes [0, 0, 2, 0, 0], to exit 0, rears ['sender', 'sender', 'node 1', 'sender', 'sender']
+  node 1: to nodes [2, 2, 0, 1, 2], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender']
+  node 2: to nodes [2, 0, 1, 0, 1], to exit 0, rears ['exit', 'sender', 'node 0', 'sender', 'sender']
+  node 3: to nodes [2, 1, 0, 1, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender']
+  node 4: to nodes [0, 0, 0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'sender']
+
+memory N=4 pushback+fit pulse 3 inputs {'S': 0, 'R': 1, 'Rd': 2} official=True held_out=False
+  node 0: to nodes [2, 0, 0, 2], to exit 0, rears ['sender', 'sender', 'sender', 'node 3']
+  node 1: to nodes [0, 1, 0, 1], to exit 0, rears ['sender', 'drain', 'sender', 'node 0']
+  node 2: to nodes [2, 1, 0, 0], to exit 0, rears ['exit', 'sender', 'sender', 'sender']
+  node 3: to nodes [2, 1, 2, 1], to exit 0, rears ['node 0', 'sender', 'node 1', 'drain']

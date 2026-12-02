@@ -1,0 +1,27 @@
+check_hits results/grow-delays-wide/hits.json: 300 fresh scripts per setting (seed 7000), protocol boot 64 (NOT hits made with the old power test: power warm-up 64), boot scan 0-120
+
+hit 0: AND, 3 nodes, pulse 1, runs on wells: True, rules pushback+fit+inlet, run 0; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-1
+  verdict: PASSES the checker
+
+hit 1: AND, 3 nodes, pulse 1, runs on wells: True, rules pushback+fit+inlet, run 3; saved with boot 64: official True, held out False
+  with the protocol boot: official 6/6, held out 16/20; orbs out during the boot: 0
+  fresh scripts, waits up to 24: boot 64: 254/300, boot 80: 254/300, boot 120: 265/300
+  fresh scripts, waits up to 48: boot 64: 278/300, boot 80: 273/300, boot 120: 277/300
+  fresh scripts, waits up to 99: boot 64: 287/300, boot 80: 293/300, boot 120: 292/300
+  boot scan: first event wrong after boots 0-24
+  verdict: FAILS the checker (held out, fresh scripts)
+
+hit 2: AND, 3 nodes, pulse 1, runs on wells: True, rules pushback+fit+inlet, run 5; saved with boot 64: official True, held out True
+  with the protocol boot: official 6/6, held out 20/20; orbs out during the boot: 3
+  fresh scripts, waits up to 24: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 48: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  fresh scripts, waits up to 99: boot 64: 300/300, boot 80: 300/300, boot 120: 300/300
+  boot scan: first event wrong after boots 0-11
+  verdict: PASSES the checker
+
+2 of 3 hits pass the checker: [0, 2]

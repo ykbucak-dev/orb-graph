@@ -1,0 +1,21 @@
+Growing search, 2026-11-26: {'targets': 'memory', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.0, 'well_k': 4, 'out': 'results/grow-wells-boot/memory-off', 'quiet': True, 'boot': 64, 'p_cross': 0.5}
+
+memory       pushback+fit+inlet hit in 0/6 runs, best scores [0.956, 0.961, 0.956, 0.964, 0.947, 0.98], 1,843,200 graphs, 151.2 s (82.0 us/graph); grew at generations [[258], [97, 180, 245], [113, 196, 256], [188, 248], [115, 175, 235, 295], [106, 166, 234]]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+memory pushback+fit+inlet: score 0.980, 7 nodes, pulse 4
+  S (should be silent): 25/25
+  R (should be silent): 18/18
+  Rd (should be silent): 16/19
+  Rd (should answer): 22/22
+  waits (should be silent): 82/82
+  node 0: to nodes [1, 1, 2, 0, 0, 1, 0], to exit 0, rears ['drain', 'drain', 'node 0', 'node 2', 'sender', 'node 0', 'sender']
+  node 1: to nodes [1, 0, 0, 1, 0, 0, 2], to exit 0, rears ['sender', 'sender', 'node 2', 'node 0', 'sender', 'sender', 'sender']
+  node 2: to nodes [2, 0, 0, 2, 0, 0, 0], to exit 0, rears ['exit', 'node 1', 'sender', 'node 2', 'sender', 'sender', 'sender']
+  node 3: to nodes [0, 0, 0, 0, 0, 0, 0], to exit 0, rears ['drain', 'drain', 'node 1', 'sender', 'sender', 'sender', 'sender']
+  node 4: to nodes [0, 0, 0, 1, 0, 0, 0], to exit 0, rears ['node 0', 'sender', 'sender', 'node 0', 'sender', 'sender', 'sender']
+  node 5: to nodes [0, 0, 1, 0, 2, 0, 0], to exit 0, rears ['sender', 'sender', 'sender', 'sender', 'node 4', 'sender', 'sender']
+  node 6: to nodes [0, 2, 0, 0, 0, 0, 0], to exit 0, rears ['sender', 'node 1', 'sender', 'sender', 'sender', 'sender', 'sender']
+
+Hits (pruned to the smallest weights that still pass):

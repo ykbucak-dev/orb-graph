@@ -1,0 +1,20 @@
+check_parts: events on a system clock of 12 ticks; official + held-out + 100 fresh scripts (waits up to 99, seed 9000, moved onto the clock), after a boot of 72 ticks
+
+full adder: two half adders by refusal and the OR by refusal: SUM3, 2 exits (SUM3, CARRY3), 16 nodes, m 3, rules pushback+fit+inlet, composed, runs on wells: False
+  on a clock of 12 ticks: right answers 126/126 scripts
+  'on' answers: 2019 (counted per exit) (each should be 3 orbs); sizes out: 3 orbs (2019x); spread over more than one tick: 0
+  delay of the first orb out: B: 8 (261x); A: 8 (256x); AC: 8 (256x); AB: 8 (249x); C: 8 (231x); BC: 8 (256x); ABC: 8 (510x)
+  clean reset within the clock period: 1764/1764 events; settle time 4
+  drain outputs: yes
+  cycle time: 9 (all answers right from a gap of 9; wrong at gaps 1-8)
+  clocks that work (1-24): 4-24
+  drained orbs per event (in its clock period): B: 0 (261x); A: 0 (256x); AC: 3 (256x); AB: 3 (249x); C: 0 (231x); BC: 3 (256x); ABC: 3 (255x); per empty period of a wait: 0 (5309x)
+  orbs spent per event (clock 12, information only): A 0, B 0, C 0, AB 3, AC 3, BC 3, ABC 3, idle 0 per period
+  inputs taken at rest (phases): rest: A 64/64, B 64/64, C 64/64; refused during the scripts: 0 (allowed)
+  verdict: MEETS the standard, delay 8; LIBRARY PART (m = 3)
+
+1 of 1 parts meet the standard: full adder: two half adders by refusal and the OR by refusal
+parts passing each check: right answers 1, exactly m out 1, in one tick 1, fixed delay 1, clean reset 1, drain outputs 1
+library parts (all six checks, m = 3): 1 of 1: full adder: two half adders by refusal and the OR by refusal
+clock periods (1-24) that work for every library part: 4-24
+inputs taken at rest by every input: 1 of 1 (information only)

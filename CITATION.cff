@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use orb graph, please cite it as below."
+title: "orb graph"
+version: 1.0.0
+date-released: 2026-12-02
+license: Apache-2.0
+repository-code: "https://github.com/ykbucak-dev/orb-graph"
+abstract: "A tick-by-tick simulator of conserved orbs firing through weighted directed graphs, with a frozen v1 rule set, file format and a library of digital logic parts."
+authors:
+  - family-names: "Bucak"
+    given-names: "Yusuf Kayra"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - chip-firing
+  - sandpile
+  - unconventional computing
+  - digital logic
+  - simulation

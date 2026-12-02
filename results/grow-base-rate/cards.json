@@ -1,0 +1,3079 @@
+[
+ {
+  "name": "A AND NOT B grow-base-rate #0",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 0
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 4,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "gain candidate: puts out 2 x m in one tick (a gain-2 part)",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #0, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "gain 2",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 0
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 4,
+  "cycle_time": 9,
+  "clocks_that_work": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 0,
+   "name": "A AND NOT B grow-base-rate #0",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #1",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 1
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 4,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "gain candidate: puts out 2 x m in one tick (a gain-2 part)",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #1, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "gain 2",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 1
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 4,
+  "cycle_time": 9,
+  "clocks_that_work": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 1,
+   "name": "A AND NOT B grow-base-rate #1",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #2",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 2
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #2, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 2
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 2,
+   "name": "A AND NOT B grow-base-rate #2",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 3
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 4,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #4",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 4
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #4, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 4
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 6,
+  "cycle_time": 7,
+  "clocks_that_work": [
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 4,
+   "name": "A AND NOT B grow-base-rate #4",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #5",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 5
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #5, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 5
+  },
+  "nodes": 5,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 3,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 5,
+   "name": "A AND NOT B grow-base-rate #5",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #6",
+  "target": "A AND NOT B",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 6
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 7,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "gain candidate: puts out 2 x m in one tick (a gain-2 part)",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "A AND NOT B grow-base-rate #6, output port, scaled x3",
+  "target": "A AND NOT B",
+  "kind": "gain 2",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 6
+  },
+  "nodes": 5,
+  "exits": 1,
+  "outputs": [
+   "A AND NOT B"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 3,
+  "settle_time": 7,
+  "cycle_time": 7,
+  "clocks_that_work": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 6,
+   "name": "A AND NOT B grow-base-rate #6",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #7",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 7
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  }
+ },
+ {
+  "name": "XOR grow-base-rate #7, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 7
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 7,
+   "name": "XOR grow-base-rate #7",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #8",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 8
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 9,
+  "cycle_time": 11,
+  "clocks_that_work": [
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #8, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 8
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 9,
+  "cycle_time": 11,
+  "clocks_that_work": [
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 8,
+   "name": "XOR grow-base-rate #8",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #9",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 9
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 8,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  }
+ },
+ {
+  "name": "XOR grow-base-rate #9, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 9
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 8,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 9,
+   "name": "XOR grow-base-rate #9",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #10",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 10
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #10, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 10
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 10,
+   "name": "XOR grow-base-rate #10",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #11",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 11
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #11, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 11
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 6,
+  "cycle_time": 6,
+  "clocks_that_work": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 11,
+   "name": "XOR grow-base-rate #11",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #12",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 12
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 2,
+  "cycle_time": 2,
+  "clocks_that_work": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "meets the checks, but at m = 1, not the library's m = 3"
+  ]
+ },
+ {
+  "name": "XOR grow-base-rate #12, scaled x3",
+  "target": "XOR",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 12
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "XOR"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 2,
+  "cycle_time": 2,
+  "clocks_that_work": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": false,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 12,
+   "name": "XOR grow-base-rate #12",
+   "origin": "found by search"
+  },
+  "steps": [
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "NOT grow-base-rate #13",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 13
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": 0,
+  "settle_time": 5,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-base-rate #13, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 13
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 10,
+  "cycle_time": null,
+  "clocks_that_work": [
+   12
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 13,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet"
+ },
+ {
+  "name": "NOT grow-base-rate #14",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 14
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "not_test": "quiet",
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-base-rate #14, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 14
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 14,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "NOT grow-base-rate #15",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 15
+  },
+  "nodes": 2,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 2,
+  "clock": 12,
+  "delay": null,
+  "settle_time": 8,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": false,
+   "one_tick": false,
+   "fixed_delay": false,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12",
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "NOT grow-base-rate #15, NOT recipe for P = 12",
+  "target": "NOT",
+  "kind": "plain",
+  "origin": "derived by the NOT recipe",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 15
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "NOT"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": false,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 15,
+   "origin": "found by search"
+  },
+  "steps": [
+   "NOT recipe"
+  ],
+  "not_test": "quiet",
+  "notes": [
+   "wrong answers on the clock of 12"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #16",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 16
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #16, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 16
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 16,
+   "name": "AND grow-base-rate #16",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #17",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 17
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 10,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #17, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 17
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 10,
+  "cycle_time": 10,
+  "clocks_that_work": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 17,
+   "name": "AND grow-base-rate #17",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #18",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 18
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 3,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #18, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 18
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 3,
+  "cycle_time": 6,
+  "clocks_that_work": [
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 18,
+   "name": "AND grow-base-rate #18",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #19",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 19
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 4,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #19, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 19
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 4,
+  "cycle_time": 4,
+  "clocks_that_work": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 19,
+   "name": "AND grow-base-rate #19",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #20",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 20
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #20, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 20
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": null,
+  "settle_time": null,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": false,
+   "clean": false,
+   "drain_out": true
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": true,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 20,
+   "name": "AND grow-base-rate #20",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #21",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "found by search",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 21
+  },
+  "nodes": 3,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 1,
+  "clock": 12,
+  "delay": 1,
+  "settle_time": 7,
+  "cycle_time": null,
+  "clocks_that_work": null,
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": false
+  },
+  "meets": false,
+  "library_part": false,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "notes": [
+   "answers with a bounce out of the exit: needs an output port to drain"
+  ]
+ },
+ {
+  "name": "AND grow-base-rate #21, output port, scaled x3",
+  "target": "AND",
+  "kind": "plain",
+  "origin": "derived",
+  "source": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 21
+  },
+  "nodes": 4,
+  "exits": 1,
+  "outputs": [
+   "AND"
+  ],
+  "m": 3,
+  "clock": 12,
+  "delay": 2,
+  "settle_time": 7,
+  "cycle_time": 8,
+  "clocks_that_work": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "checks": {
+   "right": true,
+   "exact_m": true,
+   "one_tick": true,
+   "fixed_delay": true,
+   "clean": true,
+   "drain_out": true
+  },
+  "meets": true,
+  "library_part": true,
+  "inputs_taken_at_rest": false,
+  "runs_on_wells": true,
+  "label": "blind-controlled",
+  "outside": {
+   "orbs_fed": true,
+   "settings_edited": false,
+   "agent": false
+  },
+  "rule_set": "pushback+fit+inlet",
+  "rules": {
+   "pushback": true,
+   "keep_excess": true,
+   "inputs": "inlet",
+   "overflow": "fit"
+  },
+  "protocol": {
+   "boot": 64,
+   "window": 12,
+   "not_window": 8,
+   "scripts": "official + held-out 20 + 20 fresh (waits up to 99, seed 9000)",
+   "clock": 12,
+   "boot_on_clock": 72,
+   "cycle": "gaps 1 to 40, 24 sequences per gap; only for parts that meet the checks",
+   "clocks_tried": "1 to 24, official + held-out scripts; only for parts that meet the checks",
+   "rest_phases": 64,
+   "library_m": 3
+  },
+  "derived_from": {
+   "file": "results/grow-base-rate/hits.json",
+   "hit": 21,
+   "name": "AND grow-base-rate #21",
+   "origin": "found by search"
+  },
+  "steps": [
+   "output port",
+   "scaled x3"
+  ]
+ }
+]

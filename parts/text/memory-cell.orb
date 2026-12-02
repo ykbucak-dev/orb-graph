@@ -1,0 +1,38 @@
+format 1
+part "memory cell"
+function memory
+origin hand-built
+designed "2026-11-26 (README, The hand-built memory cell)"
+rules pushback+fit+inlet
+m 3
+label blind-controlled orbs-fed
+meta runs_on_wells false
+
+nodes S R Rd M G R2
+inputs S R Rd
+# thresholds: S 3, R 3, Rd 3, M 3, G 0 (ground), R2 1
+
+S  2-> M      rear drain
+S  1-> G
+R  2-> M      rear drain
+R  1-> R2
+Rd 3-> M      rear exit
+M  3-> G
+R2 1-> M
+
+card   # written from the checker's card file; edits here are overwritten
+  fingerprint       8dd9bb757f04
+  from              results/part-check/official-rules-cards.json
+  target            memory
+  checks            right answers, exactly m out, in one tick, fixed delay, clean reset
+  library part      no
+  m                 3
+  clock             12
+  delay             1
+  settle            4
+  cycle             4
+  clocks that work  none
+  inputs at rest    all taken
+  rules             pushback+fit+inlet
+  protocol          boot 64, window 12, official + held-out 20 + 100 fresh (waits up to 99, seed 9000)
+  notes             answers with a bounce out of the exit: needs an output port to drain

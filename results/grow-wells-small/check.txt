@@ -1,0 +1,6 @@
+hit 0: A AND NOT B, 4 nodes, runs on wells: True, official True, held out True; waits up to 24, boot 0: 300/300; waits up to 24, boot 40: 300/300; waits up to 48, boot 0: 300/300; waits up to 48, boot 40: 300/300
+hit 1: A AND NOT B, 4 nodes, runs on wells: True, official True, held out False; waits up to 24, boot 0: 239/300; waits up to 24, boot 40: 300/300; waits up to 48, boot 0: 268/300; waits up to 48, boot 40: 300/300
+hit 2: A AND NOT B, 3 nodes, runs on wells: True, official True, held out True; waits up to 24, boot 0: 300/300; waits up to 24, boot 40: 300/300; waits up to 48, boot 0: 300/300; waits up to 48, boot 40: 300/300
+hit 3: A AND NOT B, 3 nodes, runs on wells: True, official True, held out True; waits up to 24, boot 0: 300/300; waits up to 24, boot 40: 300/300; waits up to 48, boot 0: 300/300; waits up to 48, boot 40: 300/300
+hit 4: A AND NOT B, 4 nodes, runs on wells: True, official True, held out True; waits up to 24, boot 0: 300/300; waits up to 24, boot 40: 300/300; waits up to 48, boot 0: 300/300; waits up to 48, boot 40: 300/300
+hit 5: A AND NOT B, 5 nodes, runs on wells: True, official True, held out False; waits up to 24, boot 0: 253/300; waits up to 24, boot 40: 157/300; waits up to 48, boot 0: 255/300; waits up to 48, boot 40: 151/300

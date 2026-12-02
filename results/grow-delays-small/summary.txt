@@ -1,0 +1,35 @@
+Growing search, 2026-11-30: {'targets': 'AND', 'K': 2, 'rules': 'pushback+fit+inlet', 'runs': 6, 'seed': 0, 'pop': 1024, 'gens': 300, 'start_n': None, 'max_n': 8, 'patience': 60, 'p_grow': 0.03, 'levels': 8, 'max_species': 40, 'pressure': 2.0, 'seeds': [], 'seed_share': 0.5, 'seed_noise': 2, 'immigrants': 0.03, 'gradual': False, 'rears': 0.3, 'wells': 0.3, 'well_k': 4, 'delays': [0, 1, 2], 'p_delay': 0.3, 'out': 'results/grow-delays-small', 'quiet': True, 'boot': 64, 'not_test': 'quiet', 'no_standard': False, 'clock': 12, 'standard_fresh': 20, 'workers': 4, 'p_cross': 0.5}
+
+AND          pushback+fit+inlet hit in 4/6 runs, best scores [0.928, 1.0, 1.0, 1.0, 0.933, 1.0], 811,008 graphs, 184.7 s (227.8 us/graph); grew at generations [[123, 202, 262], [71], [], [], [62, 158, 246], []]
+
+Closest graph per search where nothing passed (right answers per kind of moment):
+
+The signal standard (clock 12; library candidate = output port if needed, scaled to m = 3, gain k if seen; cards in cards.txt):
+hit 0 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 4, cycle 6, clocks that work 6-24
+hit 1 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 6, clocks that work 6-24
+hit 2 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 2, cycle 5, clocks that work 4, 8, 12, 16, 20, 24
+hit 3 (AND, 3 nodes, m 1): as found misses drain outputs; library candidate (output port, scaled x3): READY TO CHAIN, delay 4, cycle 8, clocks that work 8-24
+4 of 4 hits are ready to chain (their library candidate meets the standard at m = 3); 0 meet the six checks as found
+AND pushback+fit+inlet: 4 of 6 runs gave a part ready to chain (4 distinct hits)
+
+Hits (pruned to the smallest weights that still pass):
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 2, 1], to exit 0, rears ['sender', 'drain', 'drain'], well 2 orbs every 1 tick
+  node 1: to nodes [1, 0, 2], to exit 0, rears ['exit', 'sender', 'sender'], delays [2, 1, 0, 1]
+  node 2: to nodes [0, 2, 1], to exit 0, rears ['sender', 'sender', 'node 0'], well 2 orbs every 4 ticks, delays [1, 0, 1, 1]
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 0, 1], to exit 0, rears ['drain', 'sender', 'sender']
+  node 1: to nodes [1, 1, 2], to exit 0, rears ['exit', 'sender', 'drain'], well 2 orbs every 4 ticks
+  node 2: to nodes [2, 0, 0], to exit 0, rears ['sender', 'sender', 'sender'], delays [0, 1, 1, 1]
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 0) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [1, 1, 0], to exit 0, rears ['exit', 'sender', 'sender']
+  node 1: to nodes [2, 1, 1], to exit 0, rears ['sender', 'sender', 'sender'], well 2 orbs every 4 ticks, delays [0, 1, 1, 1]
+  node 2: to nodes [0, 0, 0], to exit 0, rears ['sender', 'sender', 'sender']
+
+AND N=3 pushback+fit+inlet pulse 1 inputs {'A': 0, 'B': 1} official=True held_out=True boot 64 (orbs out during it: 1) label=blind-controlled (orbs fed: True, settings edited: False; it also runs on its own wells, but the test still feeds its inputs in, so it is not self-sustained)
+  node 0: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'sender']
+  node 1: to nodes [1, 0, 1], to exit 0, rears ['exit', 'sender', 'sender'], well 2 orbs every 2 ticks, delays [2, 1, 1, 1]
+  node 2: to nodes [0, 0, 1], to exit 0, rears ['sender', 'sender', 'drain']
