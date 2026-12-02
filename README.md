@@ -1,5 +1,7 @@
 # orb graph
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24758018.svg)](https://doi.org/10.5281/zenodo.24758018)
+
 The machine side of Persistent World: the same orb physics, with the map taken away. No visuals,
 no game, no server. It is built for computers to search, as fast and simple as possible.
 
@@ -10,7 +12,8 @@ Designed by Kayra; code written with Claude Code (Anthropic), under his design a
 ## How to cite
 
 If you use orb graph, please cite it with the metadata in [`CITATION.cff`](CITATION.cff) (GitHub's
-"Cite this repository" button reads it). A DOI will be added here once the release is archived.
+"Cite this repository" button reads it). The DOI is
+[10.5281/zenodo.24758018](https://doi.org/10.5281/zenodo.24758018) (archived on Zenodo).
 
 ## License
 

@@ -9,8 +9,8 @@ abstract: "A tick-by-tick simulator of conserved orbs firing through weighted di
 authors:
   - family-names: "Bucak"
     given-names: "Yusuf Kayra"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-# doi: "10.5281/zenodo.XXXXXXX"
+    orcid: "https://orcid.org/0009-0001-2792-9771"
+doi: "10.5281/zenodo.24758018"
 keywords:
   - chip-firing
   - sandpile
