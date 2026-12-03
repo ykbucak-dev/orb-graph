@@ -486,7 +486,7 @@ def grow(target, rules, K, seed=0, log=None, stop_early=True, max_hits=20, check
     that ready() accepts (run_grow.py passes "ready to chain"); exact graphs it turns down are kept as
     hits (up to max_hits) and the run goes on. The score is the same either way. Each distinct pruned
     graph is asked once.
-    credit: partial credit for the standard (Kayra, 2026-11-30, the README's next step after the stop
+    credit: partial credit for the standard (Kayra, 2026-11-30, the roadmap's next step after the stop
     rule). A function credit(hit) -> (share, ready): share in [0, 1] is how much of the standard the
     exact graph's library candidate meets, ready as above. Only exact graphs are asked; their score for
     selection becomes 1 + credit_step x share (graphs that aren't exact keep their score, so they stay

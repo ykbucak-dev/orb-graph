@@ -21,7 +21,7 @@ Words used in the run file (one dict per tick, see `tick_record`):
 
 - **wave**: -1 is the landing at the start of a tick (everything due, plus inputs and wells), before
   anything fires. Then waves 0, 2, 4, ... are firings and waves 1, 3, 5, ... the delay-0 packets
-  landing (README "Edge delays"). A tick without delay-0 edges has waves -1 and 0 only.
+  landing (docs/how-it-works.md "Edge delays"). A tick without delay-0 edges has waves -1 and 0 only.
 - an orb in flight (`flying`): {"kind", "n", "from", "to", "edge", "left", "total"}. kind is
   "packet" (fired along an edge), "echo" (refused, heading to its rear: the sender, a rear node,
   the exit or a drain) or "return" (a bounce its rear node refused, going back to the sender). from

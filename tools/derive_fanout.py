@@ -1,5 +1,5 @@
 """Make the fan-out parts from the gain-2 A AND NOT B (PR #10 hit 4, scaled to m = 3), Kayra's
-choices of 2026-11-30 (README, "Fan-out: the splitter and the gain-2 buffer").
+choices of 2026-11-30 (docs/signal-standard.md, "Fan-out: the splitter and the gain-2 buffer").
 
     python tools/derive_fanout.py           # writes parts/fanout.json
 

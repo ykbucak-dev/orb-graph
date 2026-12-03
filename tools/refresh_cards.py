@@ -11,7 +11,7 @@ tools/library.py's CARDS is measured again under today's checkers, with the sett
   `check_parts.hits_against_standard` on that run's hits, with the run's settings; only cards.json and
   cards.txt are rewritten (the "standard" records inside hits.json stay as the run saved them: history).
 
-Every other card file in the repo is history: made by the checkers of its day, never refreshed (README
+Every other card file in the repo is history: made by the checkers of its day, never refreshed (docs/signal-standard.md
 "Card files: what the library reads, what is history"). Prints, per file, which cards changed.
 """
 

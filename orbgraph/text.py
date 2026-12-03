@@ -2,7 +2,7 @@
 
 It is a second spelling of a part's JSON, not a model of its own: `read` turns a text into exactly the
 dict a part file holds (weights, rears, wells, delays, inputs, ...), `write` turns such a dict into
-text, and the simulator never sees the text. See README "The text format".
+text, and the simulator never sees the text. See docs/how-it-works.md "The text format".
 
     part "memory cell"
     function memory

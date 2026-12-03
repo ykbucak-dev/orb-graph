@@ -6,7 +6,7 @@ Every part with an output port (parts/derived.json and parts/not-family.json) is
 its system clock (its own `clock`, else 12), on the official and held-out scripts: as it is, and
 with every edge into the port given delay 0 (all other delays 1). The port then fires in the same
 tick as the node feeding it. An answer that reaches the port as a bounce (through a rear) gains
-nothing: an echo always takes at least one tick (README "Edge delays").
+nothing: an echo always takes at least one tick (docs/how-it-works.md "Edge delays").
 """
 
 import json

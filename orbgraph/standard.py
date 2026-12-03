@@ -1,5 +1,5 @@
 """The signal standard and the part checker (roadmap step 1). Decided by Kayra on 2026-11-30
-(README, "The signal standard", the "Decided" list).
+(docs/signal-standard.md, the "Decided" list).
 
 A part is fed pulses of m orbs (m = 3 for the whole library), with events only on ticks of a
 **system clock**: every P ticks, counted from tick 0, the tick every well counts from (so the wells of
