@@ -1,0 +1,11 @@
+# The full adder as a gate netlist (docs/compiler.md): compare parts/composed.json's hand-wired one.
+netlist "full adder"
+inputs A B C
+outputs S CO
+clock 12
+
+S1 = XOR A B
+S  = XOR S1 C
+C1 = AND A B
+C2 = AND S1 C
+CO = OR C1 C2

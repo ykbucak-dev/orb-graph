@@ -190,7 +190,9 @@ physics it was never told about?
    any of them changes. Then the repo is tagged `v1.0`. Before going public, Kayra reviews every commit
    author email, personal detail and link to a private repo, and picks the license.
 6. **The compiler:** any digital circuit becomes an orb graph, checked on random circuits (the
-   research goal's constructive proof).
+   research goal's constructive proof). **The composer is built** (2026-12-11, see [compiler.md](compiler.md)): a gate
+   netlist becomes one composed part on library 1.0, with an exact node-count formula, checked on
+   random circuits. Still open: the completeness lemma, the cost of NOT padding, delay-0 wires.
 7. **The necessity experiments:** remove each rule and see what breaks (the research goal's second
    part).
 8. **The paper.**

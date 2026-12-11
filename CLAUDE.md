@@ -119,6 +119,9 @@ Measure small first; run big searches only on the version Kayra likes.
   `results/v1-runs/` (one run file per library part, `tools/pin_v1.py`) and `tests/test_v1_pin.py`, which fails on any
   change. Never edit or re-make those run files; a meant change is a v2 with new ones. Cards the library reads are
   refreshed with `tools/refresh_cards.py`; every other card file is history.
+- The compiler (docs/compiler.md, Kayra's decisions 2026-12-10): `orbgraph/netlist.py` reads gate netlists
+  (`.net`), `tools/netlist.py` compiles them onto library 1.0 through `compose.compose` only (align rule, gain-2
+  splitters, NOT inputs on the clock) and checks them against their own truth tables. No rule of its own.
 - Persistent World is where this came from: read it for ideas, never change it.
 
 Run the tests with `python -m pytest -q`.

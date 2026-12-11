@@ -9,6 +9,7 @@ nothing rewritten. Older files (part origins, result files, run files) cite sect
 | [how-it-works.md](how-it-works.md) | The rules of orb graph in plain words, the file and text formats, run files, the viewer and the v1 pin. |
 | [signal-standard.md](signal-standard.md) | The signal standard every library part meets, the library and the catalogue, and every hand-built and composed part. |
 | [goals-and-roadmap.md](goals-and-roadmap.md) | What orb graph is for, the research goal, the order of work, ideas for later and decided designs not built yet. |
+| [compiler.md](compiler.md) | The compiler (roadmap step 6): the netlist format, the composer, its costs and its checks. |
 | [commands.md](commands.md) | Every command, and what each file in the repository is. |
 | [history.md](history.md) | Dated logs of the searches, measurements and rule changes, oldest first. |
 
@@ -66,6 +67,16 @@ nothing rewritten. Older files (part origins, result files, run files) cite sect
   - The v1 pin (Kayra, 2026-12-02): [how-it-works.md](how-it-works.md)
   - The viewer (planned with Kayra 2026-12-01): [how-it-works.md](how-it-works.md)
   - Where the rules live: [how-it-works.md](how-it-works.md)
+- The compiler: [compiler.md](compiler.md)
+  - The composer spec (Kayra's decisions of 2026-12-10, written 2026-12-11): [compiler.md](compiler.md)
+    - What Kayra decided: [compiler.md](compiler.md)
+    - The netlist format (`.net`): [compiler.md](compiler.md)
+    - Gates and their parts (library 1.0): [compiler.md](compiler.md)
+    - How it wires and lines up: [compiler.md](compiler.md)
+    - Costs (exact): [compiler.md](compiler.md)
+    - What the tests prove: [compiler.md](compiler.md)
+    - Built (2026-12-11): [compiler.md](compiler.md)
+    - Open questions for Kayra: [compiler.md](compiler.md)
 - Commands: [commands.md](commands.md)
 - Files: [commands.md](commands.md)
 - Scoring (2026-11-25): [history.md](history.md)

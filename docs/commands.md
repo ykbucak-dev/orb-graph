@@ -26,6 +26,8 @@ python tools/run_grow.py "A AND NOT B",XOR --rules pushback+fit+inlet --rears 0.
 python tools/run_grow.py "A AND NOT B",XOR --rules pushback+fit+inlet --rears 0.3 --wells 0.3 --runs 6 --gens 300 --seed 1000 --credit --out results/grow-credit   # + partial credit (~30 minutes)
 python tools/compose.py && python tools/check_parts.py parts/composed.json --clock 12 --out results/composed/or.txt   # the composed OR (a minute)
 python tools/compose.py --delays   # the composed OR with edge delays, eight variants (results/composed/or-delays.txt)
+python tools/netlist.py examples/full-adder.net   # compile a gate netlist into one orb graph and check it (docs/compiler.md)
+python tools/netlist.py --random 40 --seed 2      # compile and check 40 random circuits
 python tools/check_parts.py parts/hand-built.json results/grow-wells-boot/xor-on/hits.json --out results/part-check/x.txt   # the signal standard, cycle time, inputs at rest, which m, part cards (a minute or two)
 python tools/check_parts.py parts/derived.json --out results/part-check/catalogue.txt   # the catalogue (about 4 minutes)
 python tools/check_parts.py parts/not-family.json --out results/part-check/not-family.txt   # the NOT family, each variant on its own clock
